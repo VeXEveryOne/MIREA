@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import re
+import argparse
 from docx import Document
 from docx.shared import Cm, Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH as A
@@ -12,7 +13,11 @@ from docx.oxml.ns import qn
 ROOT = Path(__file__).resolve().parents[4]
 SUB = ROOT / '4' / 'ИСУРО'
 ASSETS = SUB / 'иллюстрации' / 'Практика_6'
-OUT = SUB / 'ИСУРО_6_АлбахтинИВ.docx'
+parser = argparse.ArgumentParser()
+parser.add_argument('--output', type=Path, default=SUB / 'ИСУРО_6_АлбахтинИВ.docx')
+parser.add_argument('--content', type=Path, default=Path(__file__).parent / 'содержание.json')
+args = parser.parse_args()
+OUT = args.output
 # Only the retained title page is a formatting reference.
 assert (Path(__file__).parent / 'artifact.md').exists()
 doc = Document(SUB / 'ИСУРО_1_АлбахтинИВ.docx')
@@ -77,7 +82,7 @@ def fig(file,title):
     doc.add_paragraph(f'Рисунок {num} – {title}','Подпись рисунка')
     figures.append({'number':num,'file':file,'caption':title,'width_cm':16.5})
 
-content=json.loads((Path(__file__).parent/'содержание.json').read_text(encoding='utf-8'))
+content=json.loads(args.content.read_text(encoding='utf-8-sig'))
 figure_numbers={item['file']:i+1 for i,item in enumerate(item for section in content for item in section['items'] if isinstance(item,dict))}
 for section in content:
     h(section['title'])
