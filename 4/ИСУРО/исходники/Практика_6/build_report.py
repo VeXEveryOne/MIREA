@@ -71,7 +71,9 @@ for name in ('Footer','Header'):
     style(name, A.CENTER, 0, 1).font.size=Pt(12)
 fp.style=doc.styles['Footer']
 
-def p(text): return doc.add_paragraph(text,'Основной текст отчёта')
+def p(text):
+    text = re.sub(r'(?<=\d) (?=\d{3}(?:[ ,.\u00a0]|$))', '\u00a0', text)
+    return doc.add_paragraph(text,'Основной текст отчёта')
 def h(text): return doc.add_paragraph(text,'Heading 1')
 figures=[]
 def fig(file,title):
