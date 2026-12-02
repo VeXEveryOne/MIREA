@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "status": "current_report_verified_practice_incomplete",
+  "docx": "ИСУРО_7_АлбахтинИВ.docx",
+  "pdf": "ИСУРО_7_АлбахтинИВ.pdf",
+  "docx_sha256": "6f3e566cb346aa6f6abb11a552b2beec6c921806a4c2169d560a4c5044f30689",
+  "pdf_sha256": "8e051dba18e205fca39e025c03601e0a3beaa6b8a1a93e19e71faf9ef8a18ffa",
+  "pages": 15,
+  "figures": 22,
+  "screenshot_width_cm": 16.5,
+  "full_uncropped_source_bytes_embedded": true,
+  "caption_numbers_sequential": true,
+  "image_caption_pairs_verified": true,
+  "visual_review": "Все 15 страниц current-render просмотрены; после двух правок заново растеризованы все 15 страниц. Изменились только страницы 5,13,14 — просмотрены повторно. Остальные 12 побайтно совпадают по пикселям с уже просмотренными.",
+  "export": "Word UI, Microsoft Print to PDF; растеризация пакетным render_docx.py через render_word_pdf.py",
+  "open_issue": "База 1С блокирует запись настройки себестоимости из-за незавершённого перехода регистра ПорядокОтраженияНаСчетахУчета на новую версию. Себестоимость31500/НДС5833.33 пока91.02; нужны90.02.1/90.03,повторноеотражение,актуализациязакрытияиснимков."
+}
