@@ -1,17 +1,29 @@
 {
   "status": "passed",
-  "verified_utc": "2026-10-25T22:06:18.204608+00:00",
-  "notebook_sha256": "ac21b5dbbe4b7e0acd42f65dd5527bc2b2bf9e829532bc76812190dc16a1ea25",
+  "verified_utc": "2026-12-06T08:08:12.522325+00:00",
+  "notebook_sha256": "f4ebafb03661e3ed4ccdd2c00b22e3484d8240718178fc37cf829bb4169be9ea",
   "checks": {
-    "retained_rows": 44868,
-    "test_rows": 9246,
-    "disjoint_groups": {
-      "train": 28,
-      "valid": 10,
-      "test": 10
+    "variant": 1,
+    "classes": [
+      0,
+      1,
+      8
+    ],
+    "cifar_split": {
+      "train": 4500,
+      "valid": 900,
+      "test": 900
     },
-    "test_metrics_recomputed": 4,
-    "train_medians_recomputed": true,
-    "google_colab": false
+    "test_source_labels_match": true,
+    "test_probabilities_recomputed": 900,
+    "model_parameters": 9843,
+    "five_epoch_histories_checked": 4,
+    "blood_train_per_class": 600,
+    "metrics_recomputed": [
+      "MNIST",
+      "Blood Linear",
+      "Blood CNN",
+      "CIFAR CNN"
+    ]
   }
 }

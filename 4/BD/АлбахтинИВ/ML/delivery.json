@@ -1,5 +1,5 @@
 {
-  "verified_utc": "2026-11-08T13:55:57.211868+00:00",
+  "verified_utc": "2026-12-06T13:46:25.527174+00:00",
   "reports": {
     "5": {
       "pages": 14,
@@ -30,148 +30,167 @@
       "structure_status": "passed"
     },
     "6": {
-      "pages": 9,
-      "figures": 5,
-      "tables": 5,
+      "pages": 17,
+      "figures": 7,
+      "tables": 7,
       "toc": {
         "1 Цель и задание": 3,
-        "2 Данные и подготовка": 3,
-        "3 KMeans и выбор k": 4,
-        "4 Иерархическая кластеризация": 5,
-        "5 DBSCAN": 6,
-        "6 Визуализация и сравнение": 7,
-        "7 Выводы и воспроизводимость": 9,
-        "Источники": 9
+        "2 RuReviews: данные и разбиение": 3,
+        "3 Представления текста и классификация отзывов": 4,
+        "4 Literature: очистка и независимые произведения": 6,
+        "5 Literature: сравнение моделей и тест": 8,
+        "6 Ошибки и значимые слова": 9,
+        "7 Цепи Маркова первого и второго порядка": 11,
+        "8 Выводы": 12,
+        "Ответы на контрольные вопросы": 13,
+        "Источники": 17
       },
       "teacher": "Приходько Н.А.",
-      "notebook_code_cells": 6,
+      "department": "Кафедра прикладной математики",
+      "toc_targets_verified": true,
+      "all_pages_visually_reviewed": true,
+      "docx_sha256": "8aecb38c39c8bc1755d18a43dacf2908879188699eb463fc4d092b2a36808106",
+      "pdf_sha256": "eab55bf30507443c16f43c0453b05c55840005edf247e457220f5be91d1a2562",
+      "notebook_code_cells": 33,
       "errors": 0,
-      "docx_sha256": "6f3f8b40bcda0972588963381889696f80cdd9ca346396658e2c53762c3e79cc",
-      "pdf_sha256": "030f6d97c29c4e2eea4f9d372c4b71dd238b6ccbfac4a771440c1ba075dff02e",
-      "notebook_sha256": "11de89c09f88f4b09b36a49462c7b9f888b4bb5216f0667cce555d7c596007c3",
+      "notebook_sha256": "d9621fef4f7aee1d737c065edcd6aca7febcc3dfc84e6e1aa24434a2397ccb55",
+      "notebook_pdf_pages": 71,
+      "notebook_pdf_sha256": "95cd0d1fb62c8a2ddac6bbf67d6565ce1b6d06bb5e2a1a0f19b72a4defe80547",
       "structure_status": "passed"
     },
     "7": {
-      "pages": 10,
-      "figures": 3,
-      "tables": 8,
+      "pages": 14,
+      "figures": 7,
+      "tables": 7,
       "toc": {
-        "1 Цель и задание": 3,
-        "2 Среда и данные": 3,
-        "3 Разбиение без пересечения подкастов": 4,
-        "4 Бэггинг и бустинг": 5,
-        "5 Качество на test": 6,
-        "6 Время обучения": 7,
-        "7 Полный запуск в Google Colab": 7,
-        "8 Сохранение и выводы": 9,
-        "Источники": 10
+        "1 Цель и выполненные задания": 3,
+        "2 Тензоры, слои и автоматические производные": 3,
+        "3 MNIST: линейный классификатор": 4,
+        "4 Свёртки, pooling и BatchNorm": 5,
+        "5 BloodMNIST: Linear и CNN": 5,
+        "6 Самостоятельная CNN: вариант 1 CIFAR-10": 7,
+        "7 Выводы и сохранённые результаты": 11,
+        "Ответы на контрольные вопросы": 11,
+        "Источники": 14
       },
       "teacher": "Приходько Н.А.",
-      "notebook_code_cells": 5,
+      "department": "Кафедра прикладной математики",
+      "toc_targets_verified": true,
+      "all_pages_visually_reviewed": true,
+      "docx_sha256": "6d387da8af2f05f289c925b87d4feea3b765e368834be22a221523329fc10a30",
+      "pdf_sha256": "db1ad4a6c1e6058e4caa9c750ac3ec48b7031ede798253c8faeb80fd88b15083",
+      "notebook_code_cells": 71,
       "errors": 0,
-      "docx_sha256": "ba8f0522cd9f3b3e43261a33ce96c733009b98b63a2aa870c2e13e44e2f19f6b",
-      "pdf_sha256": "96f6ca8f032bd988bec218e52f3c26d638b9a3e33f943bcb015b3aff0d623fc5",
-      "notebook_sha256": "ac21b5dbbe4b7e0acd42f65dd5527bc2b2bf9e829532bc76812190dc16a1ea25",
-      "structure_status": "passed",
-      "google_colab": "passed"
+      "notebook_sha256": "f4ebafb03661e3ed4ccdd2c00b22e3484d8240718178fc37cf829bb4169be9ea",
+      "notebook_pdf_pages": 62,
+      "notebook_pdf_sha256": "29e9afa0eff0ee4b4e1408408dcce303e0d428842e544cb13713dcb096f9d5c2",
+      "structure_status": "passed"
     }
   },
   "files": {
-    "AGENTS.md": {
-      "bytes": 5233,
-      "sha256": "0622957b34972c3ad92295fde38050ee8d14585b686e4fb4bc1d1b1956c3773d"
-    },
-    "ml_labs/README.md": {
-      "bytes": 1336,
-      "sha256": "76520bb543ce242ae1f85c9ac11b6bd554d24c209f144a8510381c7a22e7ed18"
-    },
-    "ml_labs/assignment/Практика №5.docx": {
-      "bytes": 11028171,
-      "sha256": "a691a187df37dad39a731d18278186c742b662d272eedbaf72ccde7ad84d47ee"
-    },
-    "ml_labs/assignment/Практика №5.pdf": {
-      "bytes": 2371422,
-      "sha256": "c2d4bee50f113d6436027e9ab4c7c95a12ea939bd88fd25f839c1ad041efa576"
-    },
-    "ml_labs/assignment/Практика №6.pdf": {
-      "bytes": 757399,
-      "sha256": "f2e95cf106b6f5761acd8139ff96eccd4d87c611d562d30aaa49375d08554707"
-    },
-    "ml_labs/assignment/Практика №7.pdf": {
-      "bytes": 876232,
-      "sha256": "b0c0f9b81910cebd7f3daa3f49cd4b9cab78792f2c23ad8093ab9204d66b2e59"
-    },
-    "scripts/export_notebook_pdf.py": {
-      "bytes": 10194,
-      "sha256": "e34a30464c56f9b235095a355a2e133f023e673610672496df2efea1e3de42e7"
-    },
-    "scripts/print_notebook.mjs": {
-      "bytes": 1064,
-      "sha256": "f5870958ad4357a6de5b8f57f232ca133fdafc61915c60c1ed75133c0e50ed90"
-    },
     "АлбахтинИВ/ML/.gitignore": {
-      "bytes": 148,
-      "sha256": "218a4b762ec1a95541412897619df4d2fed959097c3f699184ca4cd1996ce242"
+      "bytes": 315,
+      "sha256": "67b22aec4a879a68b30ade8e0bae68e9ebc9e4255be3cd7f984fa303366e1452"
     },
-    "АлбахтинИВ/ML/Practice_5.ipynb": {
-      "bytes": 878559,
-      "sha256": "1a1c92a9f322a63373bc0d784faff009a95490d77ec1ddebe23e8f5f0bda0be5"
-    },
-    "АлбахтинИВ/ML/Practice_5.pdf": {
-      "bytes": 2426414,
-      "sha256": "0d3aea7b624bc86ae2bd29ad2bb6ef0252b624e2e5e088b0107b7bf59e64b876"
-    },
-    "АлбахтинИВ/ML/Practice_6.ipynb": {
-      "bytes": 1376437,
-      "sha256": "11de89c09f88f4b09b36a49462c7b9f888b4bb5216f0667cce555d7c596007c3"
-    },
-    "АлбахтинИВ/ML/Practice_7.ipynb": {
-      "bytes": 527347,
-      "sha256": "ac21b5dbbe4b7e0acd42f65dd5527bc2b2bf9e829532bc76812190dc16a1ea25"
-    },
-    "АлбахтинИВ/ML/README.md": {
-      "bytes": 10425,
-      "sha256": "db830e195d31821983b1c31d2b5cda006a93869696a1fc1d748c33ae717510fb"
+    "АлбахтинИВ/ML/audit_current_reports.py": {
+      "bytes": 7083,
+      "sha256": "89532f9040b38dbc54940c90d02873afb88346bb02b67480b37f9bf42b37d5a3"
     },
     "АлбахтинИВ/ML/audit_reports.py": {
-      "bytes": 6646,
-      "sha256": "3b2dcc00ffcfabc86cbc8ed4cee3919aa17503284482bb1124fca627040bd3bb"
+      "bytes": 73,
+      "sha256": "e347a55310e13c8b55f935c16fce7e736b6e64e22b3161495cab72627fef1e7e"
     },
     "АлбахтинИВ/ML/build_notebooks.py": {
-      "bytes": 1230,
-      "sha256": "bba0aa38950b53218a3aee1fb61cc55cf6097e413732930831c4f222f231e1aa"
+      "bytes": 322,
+      "sha256": "a2dbd9db077be15b5db3761c2a6be84fb38c93f3a03ad56170dede9289c28224"
     },
     "АлбахтинИВ/ML/build_pr5_notebook.py": {
       "bytes": 1226,
       "sha256": "72a42b5878ac04f21fd17697f7c3f1769c27afe2e2f0beb95dbad4d6b54e4e54"
     },
-    "АлбахтинИВ/ML/colab_export.py": {
-      "bytes": 1957,
-      "sha256": "081d6572cff76591408281858664b6990843f6d2d165060c0312e504d6a68157"
+    "АлбахтинИВ/ML/build_pr6_notebook.py": {
+      "bytes": 10951,
+      "sha256": "fb5ed6093196f4ccd5a8e02925595413c35d0e14dfa1b737b8107f1202ca9dad"
+    },
+    "АлбахтинИВ/ML/build_pr7_notebook.py": {
+      "bytes": 25269,
+      "sha256": "f89523e6a26d252b054fdfd89fba191c4336bd72cceae590dedc547744171ac9"
     },
     "АлбахтинИВ/ML/export_pr5.py": {
-      "bytes": 925,
-      "sha256": "0e549a9877e0a4f57610b203b5e44e5a0c3074af5ba792ec88548fdcac159a9f"
+      "bytes": 952,
+      "sha256": "92459f10b2cc32d1432e49a5ca6aefe25c7a86dccfdbc3e442040c64c1de92de"
+    },
+    "АлбахтинИВ/ML/export_pr6.py": {
+      "bytes": 643,
+      "sha256": "c441df75a862ce6aeed3006211b6bec0b34a216135615cfc0319518ec381356e"
+    },
+    "АлбахтинИВ/ML/export_pr7.py": {
+      "bytes": 625,
+      "sha256": "a138b971ab36dd8f153bf701a48234cef0828b63e45f33620943ee7efa12a08b"
+    },
+    "АлбахтинИВ/ML/literature_error_notes.csv": {
+      "bytes": 2573,
+      "sha256": "5cc5cba4a14fdcd74020a6386057772b6554e6fa36b7b045a9278398939a6e61"
+    },
+    "АлбахтинИВ/ML/literature_review.csv": {
+      "bytes": 45036,
+      "sha256": "eb2b507fccbeca463ca6437cd4ab13eef920f56546b497869bcd39994c331dd2"
+    },
+    "АлбахтинИВ/ML/pr6_literature.py": {
+      "bytes": 23129,
+      "sha256": "e0ca25997fad3b5d2db7299bfae9fb843d8e307155885e902ef46ddee3986056"
     },
     "АлбахтинИВ/ML/practice5.py": {
       "bytes": 25044,
       "sha256": "c4d0851e4dac2617019ffb2193635a84ab9acdf2919e2c89230a2948588c8cce"
     },
     "АлбахтинИВ/ML/practice6.py": {
-      "bytes": 11473,
-      "sha256": "2ad056e7a4d822fa8d24d163e85098b0b483c37dd89e32a2759b111d69614993"
+      "bytes": 185,
+      "sha256": "94dfecd5e0347faafde239c9f4f33c068eb664fae6367301f74e250f4907046d"
     },
     "АлбахтинИВ/ML/practice7.py": {
-      "bytes": 12039,
-      "sha256": "390ed6f98b0d4cd927baf8dbfedd7d4aec7cd7a2d8d9541557cb1469401f5bb0"
+      "bytes": 185,
+      "sha256": "b0e19e5ce451cb055d0be7522db7f46add1edd8364e0ab863255b1a4bba3fbef"
+    },
+    "АлбахтинИВ/ML/Practice_5.ipynb": {
+      "bytes": 878559,
+      "sha256": "1a1c92a9f322a63373bc0d784faff009a95490d77ec1ddebe23e8f5f0bda0be5"
+    },
+    "АлбахтинИВ/ML/Practice_6.ipynb": {
+      "bytes": 1078253,
+      "sha256": "d9621fef4f7aee1d737c065edcd6aca7febcc3dfc84e6e1aa24434a2397ccb55"
+    },
+    "АлбахтинИВ/ML/Practice_6.pdf": {
+      "bytes": 9046651,
+      "sha256": "95cd0d1fb62c8a2ddac6bbf67d6565ce1b6d06bb5e2a1a0f19b72a4defe80547"
+    },
+    "АлбахтинИВ/ML/Practice_7.ipynb": {
+      "bytes": 1048125,
+      "sha256": "f4ebafb03661e3ed4ccdd2c00b22e3484d8240718178fc37cf829bb4169be9ea"
+    },
+    "АлбахтинИВ/ML/Practice_7.pdf": {
+      "bytes": 7848671,
+      "sha256": "29e9afa0eff0ee4b4e1408408dcce303e0d428842e544cb13713dcb096f9d5c2"
     },
     "АлбахтинИВ/ML/prepare_data.py": {
-      "bytes": 1809,
-      "sha256": "e85f18216f8d9de63e0674b1c17f17c975066bd25f2b8b2814cc659213f5e9cb"
+      "bytes": 1141,
+      "sha256": "424a3da5ac2e92175e6c32fdbff127b1af7ae13197ac91b9250b8f8203e1f65b"
+    },
+    "АлбахтинИВ/ML/prepare_literature.py": {
+      "bytes": 4788,
+      "sha256": "68a62ffb74475f938babb370bdb3e8f1d9c9914e17f10765143e614d3f08b097"
+    },
+    "АлбахтинИВ/ML/README.md": {
+      "bytes": 9983,
+      "sha256": "9dbb2de1d5c4dd6c653d84da374a953c2584408f6608d415b992210312daeada"
     },
     "АлбахтинИВ/ML/requirements-ml.txt": {
       "bytes": 241,
-      "sha256": "36a0701d02e33dcb911c47c724dd9d17f3722a29ca268aeb6132903bcb08f69d"
+      "sha256": "f45cc739057218eea5a914ee41c100e6787a8c95fedc8a503d267daebbccc82a"
+    },
+    "АлбахтинИВ/ML/requirements-torch.txt": {
+      "bytes": 259,
+      "sha256": "461fe67f40058bcf8d32b48aebd96f28faeb8279feb818f31694f7650cf39600"
     },
     "АлбахтинИВ/ML/results/pr5/classification_test.png": {
       "bytes": 55998,
@@ -253,217 +272,457 @@
       "bytes": 802,
       "sha256": "18042aae35ead1f90daead8745e9df2bf9a204c594e916c72438b37737d494e5"
     },
-    "АлбахтинИВ/ML/results/pr6/assignments.csv": {
-      "bytes": 522347,
-      "sha256": "34a3a7451a506a2b98f2e82db35b5ac0cb8c2f10d7cab319c0ba435531ed0355"
+    "АлбахтинИВ/ML/results/pr6/clock_observation.json": {
+      "bytes": 325,
+      "sha256": "40cda118f0caa921a85d212b77c11586557f75264f69567077f6f1d58c3e5bf2"
     },
-    "АлбахтинИВ/ML/results/pr6/clusters_tsne.png": {
-      "bytes": 759518,
-      "sha256": "98afeaef1b2acbd497fd6f1669300f35cb495933239dfa00e1984891c6d270b6"
+    "АлбахтинИВ/ML/results/pr6/coefficient_contrast.csv": {
+      "bytes": 650,
+      "sha256": "9a86c3c36ecc042c1b7f46b8606da510b399327b5a82b1ed25b1acfa6ea807ea"
     },
-    "АлбахтинИВ/ML/results/pr6/comparison.csv": {
-      "bytes": 308,
-      "sha256": "c320d31dc2124ba991b14b4f9cdba6d3c6a4f9f46cfbeb9c047796bd2b79080c"
+    "АлбахтинИВ/ML/results/pr6/error_examples.csv": {
+      "bytes": 8924,
+      "sha256": "01eaabc51de12282fea9f88985d9f5ab5f35da2204c65118c78bbd284d62ff2d"
     },
-    "АлбахтинИВ/ML/results/pr6/dbscan_neighbors.png": {
-      "bytes": 40799,
-      "sha256": "09261637e41b66dee77747eeaaa068c5d78a9a3290cdfa162bcb615143c95841"
-    },
-    "АлбахтинИВ/ML/results/pr6/dbscan_profiles.csv": {
-      "bytes": 1722,
-      "sha256": "9754edf170e2f4d65721671018fc9108a88a2ba71b7c7347d955315a81fcb1b0"
-    },
-    "АлбахтинИВ/ML/results/pr6/dbscan_selection.csv": {
-      "bytes": 1246,
-      "sha256": "eba44caedd267b801e067c4619e4d9ad4af24c32eb94f593c9008d2d94ca2ca1"
-    },
-    "АлбахтинИВ/ML/results/pr6/dendrogram.png": {
-      "bytes": 68709,
-      "sha256": "5e3451c6152d395763900da3584ec32d0539cc8092e4291ea0d37ed8a02c1034"
+    "АлбахтинИВ/ML/results/pr6/excluded_empty_reviews.csv": {
+      "bytes": 23,
+      "sha256": "41f9563a62b192c9c414438c2a61ea2617485b459489a3d24d4ef3619b5a1fb7"
     },
     "АлбахтинИВ/ML/results/pr6/execution.json": {
-      "bytes": 401,
-      "sha256": "38c4fb8a7d7693dcb1d703f4ba114b9d118b7985c271018df48c0e969934d370"
+      "bytes": 768,
+      "sha256": "50b1f3e53901f018f789f9e605b7be32100e2bef8752b90d7c88c97d3dd57794"
     },
-    "АлбахтинИВ/ML/results/pr6/hierarchy_linkage.csv": {
-      "bytes": 521563,
-      "sha256": "a9f6089e7dba53cd54d6f16bceaee0ab8e4b99a229bd735586310fea7c27f64e"
+    "АлбахтинИВ/ML/results/pr6/figures.json": {
+      "bytes": 1991,
+      "sha256": "30ba1ba5ffc784ec0a06efaa664c44810ca555ff56c26c86491b6010cfcf859f"
     },
-    "АлбахтинИВ/ML/results/pr6/kmeans_profiles.csv": {
-      "bytes": 1703,
-      "sha256": "687bd5879fc7ea2d073e8a42cadda8fa1c639a1953d3b00b122cc6ee64ea853a"
+    "АлбахтинИВ/ML/results/pr6/literature_baseline_valid.json": {
+      "bytes": 85,
+      "sha256": "58804995857ebd15c9f883288eb77bf4d6d1a4cd6ca99f4fe06482036ed01e50"
     },
-    "АлбахтинИВ/ML/results/pr6/kmeans_selection.csv": {
-      "bytes": 660,
-      "sha256": "5b86e5bbea9a56c9307890bd2ea6872f331ca4444388d3b8d0ac130718e0e698"
+    "АлбахтинИВ/ML/results/pr6/literature_coefficients.csv": {
+      "bytes": 643,
+      "sha256": "7530561d3e0de99a95ecf92cf3345c22d8c1c36ac66210b4c8ef4758652d8f68"
     },
-    "АлбахтинИВ/ML/results/pr6/kmeans_selection.png": {
-      "bytes": 68436,
-      "sha256": "4b7726ec6147ec9bf8057360baa3e8189eaf59f4c02799a066c6dda3ac1e5a38"
+    "АлбахтинИВ/ML/results/pr6/literature_coefficients_14.png": {
+      "bytes": 46690,
+      "sha256": "e781f43ac83f4b4625b265132d26ee82d97ce17e155d4d45cb83fa55bc33d2ca"
     },
-    "АлбахтинИВ/ML/results/pr6/scaling.csv": {
-      "bytes": 721,
-      "sha256": "6b3fbe9a6e88d80569fffc94e9e209fbf7432d03ba2ea925574329d95efa337b"
+    "АлбахтинИВ/ML/results/pr6/literature_config.json": {
+      "bytes": 2521,
+      "sha256": "f97c734936b58c10201962d90330ddb924136f088671ab3cec82401ec5bb73b7"
     },
-    "АлбахтинИВ/ML/results/pr6/scaling.png": {
-      "bytes": 80112,
-      "sha256": "8ee2c1c421c57fcb1ec0bf851701b1f5e146fc9dfb4a9f1fb92e5cc96395b20c"
+    "АлбахтинИВ/ML/results/pr6/literature_confusion_13.png": {
+      "bytes": 26231,
+      "sha256": "31f8b8025c64548d0a1a1bedc7072101dfa713b75d1a615cebeeb936758ee733"
     },
-    "АлбахтинИВ/ML/results/pr6/summary.json": {
-      "bytes": 54489,
-      "sha256": "8479007681449fe930d9c7a839698e9cad2629f584cc9b597648a69867238716"
+    "АлбахтинИВ/ML/results/pr6/literature_corpus_11.png": {
+      "bytes": 31607,
+      "sha256": "8858a1ea18043e5a28ad5dfdc9ebf91c53c075a0f18bc50cc5354a9ee551f277"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_errors.csv": {
+      "bytes": 4173,
+      "sha256": "7e6300fd6c966d3c98df36a64b1bf01156a4ee17deaf9a4735086e6ed12ca504"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_generated.csv": {
+      "bytes": 939,
+      "sha256": "c8e9516b8b5d182e0112f0f0ca3f500c1b59ac7f25dc4dd901371a757bf25fe3"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_inventory.csv": {
+      "bytes": 48142,
+      "sha256": "741e40ad0ab319ce7565270a48d9126f472d6a1fd6eff82d2be0f29e00e0c6bf"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_markov_15.png": {
+      "bytes": 26999,
+      "sha256": "299a02f25c8074df41e14156d0effd8fa6e96b8c71626135908ed6c60240fcb3"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_markov_edges.json": {
+      "bytes": 14272764,
+      "sha256": "4169f6ae51dd44353f460ba8e6c708eb9c580b1c52cc12deefd582f088cec122"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_overlap_audit.json": {
+      "bytes": 248,
+      "sha256": "2cfdf0f74f1f26cef4b2bc0b8f944009c1687b22da678f7ba950711a081cb783"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_split_fragments.csv": {
+      "bytes": 124747,
+      "sha256": "4d734084d21eab3701cfa67a2fa45d30cef122bf4accb37c322f2f56898fd9d2"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_split_works.csv": {
+      "bytes": 9280,
+      "sha256": "f56add284652d7e649e311b44c7f1c21d3534657f26567398228db05357fd27d"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_test_predictions.csv": {
+      "bytes": 69638,
+      "sha256": "f1dc1b7ae9ac863cbc7072429104e565a15ac9e807ad74e2dfaee0d02ca4a034"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_test_works.csv": {
+      "bytes": 2028,
+      "sha256": "1296bbd5e773749347a24d8db26ae75f9110c5edf35698de549df5b131cc4fae"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_by_author.csv": {
+      "bytes": 2554,
+      "sha256": "e191522bb116764698bac0d66232d26e80a39af82e563096a31de9c5d7d49e29"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_LR_BOW_KEEP.csv": {
+      "bytes": 45751,
+      "sha256": "cfd71fec7ad5bb1e4bbd3d0ba65b4c03ca205bcb02280bddf7adfe2644d29bb8"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_LR_BOW_STOP.csv": {
+      "bytes": 45136,
+      "sha256": "55f9c8eb04ebe972d52752b3c95fe2c3024a5b0cdb1360c40be7841849276f56"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_LR_TFIDF_KEEP.csv": {
+      "bytes": 44855,
+      "sha256": "e70f95d6431c455e062fa4255081092023556079fc3ca64be47cbe83b128ae57"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_LR_TFIDF_STOP.csv": {
+      "bytes": 44865,
+      "sha256": "c1c2a3033eb5633270917a65b9289a1dc83862ba2f2adafb2e69cd9bfe566cbe"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_NB_BOW_KEEP.csv": {
+      "bytes": 45367,
+      "sha256": "fc32c7941bea90d1be2e93571f73c412d0774b3903d1289367141cc1e26f1f52"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_NB_BOW_STOP.csv": {
+      "bytes": 46248,
+      "sha256": "dd4481dc9a590d4ee11e0b93f738981d62463522e01ee0652b9526ff5912b583"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_works_LR_BOW_KEEP.csv": {
+      "bytes": 1931,
+      "sha256": "9f4845975cfa29157e9f6d64dd5de3e95ccba089bc7b13aef9234721c5b47f31"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_works_LR_BOW_STOP.csv": {
+      "bytes": 1922,
+      "sha256": "5d5e98adca905a76b7cf17e3e2281dbf6ea6b90c5209ee8058d6f105d9653d30"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_works_LR_TFIDF_KEEP.csv": {
+      "bytes": 1898,
+      "sha256": "b8cbc4f8eacc9caa52e40cd860a81c7efac998c019f3e1b4f22c5c8e6dbb0b9b"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_works_LR_TFIDF_STOP.csv": {
+      "bytes": 1900,
+      "sha256": "46f400149e897e4271ab1c4f97bab588dc9b6555d5858ed0cddd2c569599f142"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_works_NB_BOW_KEEP.csv": {
+      "bytes": 1954,
+      "sha256": "b3092e855dfec2c318a1c49e90665e8e7f0804c2c27ca938cb2895d9c7e7f57b"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_valid_works_NB_BOW_STOP.csv": {
+      "bytes": 1981,
+      "sha256": "5ab7d4ae35d5a53691be7cca2ca1581999b94cd6b89b7ccabe0e6108fae89498"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_validation.csv": {
+      "bytes": 643,
+      "sha256": "d513c475327f477ad85501907b27a65df36c57bb3c4606340adecc27421fc62c"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_word_profile.csv": {
+      "bytes": 1006,
+      "sha256": "12e1bc161559886ef8b350f2042208a8f87a8f01e585bec3a0d2bfc39f5834c1"
+    },
+    "АлбахтинИВ/ML/results/pr6/literature_words_12.png": {
+      "bytes": 37313,
+      "sha256": "abd8f3b7f06e35c77999fd825156364fbbc9ae3378b5f995fb77f9f06d1edca8"
+    },
+    "АлбахтинИВ/ML/results/pr6/markov_edges.json": {
+      "bytes": 7573856,
+      "sha256": "76ed42298a0646bd38adc241feefd61b3c35430e8be1d506e9f4f46f52d9c779"
+    },
+    "АлбахтинИВ/ML/results/pr6/model_config.json": {
+      "bytes": 683,
+      "sha256": "ef19c91852b83c34db500d8c795728eaa76cf9b47ce1ce43d3c94c127e21a584"
+    },
+    "АлбахтинИВ/ML/results/pr6/notebook_export.json": {
+      "bytes": 1515,
+      "sha256": "d9eb84feed82e295e9c69029bb0682cd82cb07c859ce61f92c672984cde84315"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_06_01.png": {
+      "bytes": 30766,
+      "sha256": "1d270d878c04462536c840c5ecb9e0a603137ff7f5e5b412ec9dce28a006245f"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_06_02.png": {
+      "bytes": 42060,
+      "sha256": "2428ce02259f84a93d862cba28e4ed935e8467f7ae1babd669dc76eeb7e71b19"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_07_03.png": {
+      "bytes": 47698,
+      "sha256": "5da6ed8c33c0032cce1c93e227ae260afd55707f62668b6e3128d9b4886b5ebe"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_07_04.png": {
+      "bytes": 35319,
+      "sha256": "e68602a477d21dc2716718c4b695149385bebfb19a005131f3275bb69049c892"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_08_05.png": {
+      "bytes": 63734,
+      "sha256": "b7182c3d8d71e9a3cdbbd1639b2188cf17b8fe92c1c757ddc1851bc8f3754b25"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_09_06.png": {
+      "bytes": 16624,
+      "sha256": "b331165f0ba0824c4e1a614d53e98c0eeb5fdabe121b38f234fbb952c704f93c"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_14_07.png": {
+      "bytes": 36382,
+      "sha256": "32182ae0ab7ba544c9e1743d7f39d8ce2bf7452dd58031624460e7e59c8c07b1"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_16_08.png": {
+      "bytes": 83723,
+      "sha256": "5441c1d13a8aa2969e120f92d5569745a89b9669c7d19d3b2950f2013c7a902e"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_18_09.png": {
+      "bytes": 51766,
+      "sha256": "ff4b2f780aa6233dbf95f571343a0fd6ed8dd21b940b46f8c8e196f94459e7ad"
+    },
+    "АлбахтинИВ/ML/results/pr6/rureviews_23_10.png": {
+      "bytes": 26298,
+      "sha256": "e58eb8c7a508e307a755ceab2868691979df13fd9039b9965e4a05bca015f563"
+    },
+    "АлбахтинИВ/ML/results/pr6/sentiment_split.csv": {
+      "bytes": 6976970,
+      "sha256": "4c994a3287aeeb951b90335e6dea5695fa7b5ecfd4af0ebcc2b5e68ecf29ddfa"
+    },
+    "АлбахтинИВ/ML/results/pr6/sentiment_test_predictions.json": {
+      "bytes": 1193948,
+      "sha256": "8f842e28909f3eed4dc83366d61e67c3fbed3513b58eab711520cd8ba59b7d36"
+    },
+    "АлбахтинИВ/ML/results/pr6/test_baseline.json": {
+      "bytes": 108,
+      "sha256": "2f43054d21d189e177f357bb4138c3aa152006c011e3eea1595ce4ca0543de05"
+    },
+    "АлбахтинИВ/ML/results/pr6/test_by_class.csv": {
+      "bytes": 226,
+      "sha256": "75a67e49315e5b73843dc1a984f15888422fa33c161cca14912d9c0ac2f14198"
+    },
+    "АлбахтинИВ/ML/results/pr6/test_metrics.json": {
+      "bytes": 141,
+      "sha256": "c5a730e5eae7919c7dd22792d1a42b0f2a1a2e9a2c1ea37f10445e157e05ae91"
+    },
+    "АлбахтинИВ/ML/results/pr6/validation.csv": {
+      "bytes": 496,
+      "sha256": "1dea6edc273119b24363e2f1d0b6b739723e44158f0aa54a50ce2190481a7d2a"
     },
     "АлбахтинИВ/ML/results/pr6/verification.json": {
-      "bytes": 367,
-      "sha256": "cd9ea1cbc9969622dbc780961d95ce62c838156202ddd932695134d7d0594968"
+      "bytes": 671,
+      "sha256": "ad3e17c78aa03a138aea6bd24509f25951d2a8bb7604f36834ea3777dfb6b7d4"
     },
-    "АлбахтинИВ/ML/results/pr6/ward_profiles.csv": {
-      "bytes": 1707,
-      "sha256": "9edc81ad6d205fefdb93efc80daa219360a112dd16fe7c3dbd4319d06d3196c0"
+    "АлбахтинИВ/ML/results/pr7/blood_cnn_history.csv": {
+      "bytes": 342,
+      "sha256": "ed0ca39a1aec019c2f8ae244c846c4b2fc77475f974501dfb84fab78e3a99b00"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/cloud_execution.json": {
-      "bytes": 1039,
-      "sha256": "20dcc76ce8c61ca563b1736fbe6f6ca9f17837c93550632f170cf23eb8baae51"
+    "АлбахтинИВ/ML/results/pr7/blood_cnn_test_predictions.csv": {
+      "bytes": 13701,
+      "sha256": "3e83786d5d000850d93aaf3596c666744af506069d36d4219954a3e3a4cee6b2"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/comparison.png": {
-      "bytes": 311986,
-      "sha256": "c6ba698f94a5e3a2e8c407a546d42bfebfbcb03f34b6943c1915b3e0cf3f9d24"
+    "АлбахтинИВ/ML/results/pr7/blood_linear_history.csv": {
+      "bytes": 344,
+      "sha256": "379648102589c6882931ac4c673fe7339a6a92091932680ed5ebe6b48ed9e178"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/data_split.png": {
-      "bytes": 44825,
-      "sha256": "7b9d356c46f85d3778c581ff9aaa4677a020960bd26482d56a8f5ce5bc4d7ec4"
+    "АлбахтинИВ/ML/results/pr7/blood_linear_test_predictions.csv": {
+      "bytes": 13701,
+      "sha256": "5f8d023db0f4ca0f270528dc2b92ed0400fe30501b86644accafdaeda4e65156"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/origin.json": {
-      "bytes": 410,
-      "sha256": "6efd61e899dc0bd6548e272ab15187d36c5e545b8165c7dca13113f63baa7f4e"
+    "АлбахтинИВ/ML/results/pr7/blood_train_indices.csv": {
+      "bytes": 33951,
+      "sha256": "5efd4be66e124118ce28d62486cbec6bb135dc1445e95b8d9209e55e92535681"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/run_all.png": {
-      "bytes": 113678,
-      "sha256": "171ce3c9db8d2bec0b1c89229548f92fc673e0e1a822beff0cbc85573cdacaaf"
+    "АлбахтинИВ/ML/results/pr7/bloodmnist_comparison.csv": {
+      "bytes": 298,
+      "sha256": "1f02724a14d1b8a03503403900039e3687811c1e785ecf9f688777bf8bdf1295"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/split.csv": {
-      "bytes": 518076,
-      "sha256": "db1500dafb6d4984ea62d39ee62233c03763378ac76103ee7f4ac46584e8605c"
+    "АлбахтинИВ/ML/results/pr7/cifar_confusion.png": {
+      "bytes": 32383,
+      "sha256": "f7e1f6f38d4ffadf643628c30e14b2cba54be1d39abf948807b88e8aa91e0680"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/summary.json": {
-      "bytes": 5479,
-      "sha256": "18b4dd9c9d2c32469aa51ec21227654c965812f6bf890720d4fc9087bc4a6d56"
+    "АлбахтинИВ/ML/results/pr7/cifar_errors.csv": {
+      "bytes": 77,
+      "sha256": "31347f7222caebdca235ad3c5f08a602588004c651f76c3d4dce5adb8cfe10cb"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/test_metrics.csv": {
-      "bytes": 707,
-      "sha256": "a4181a1b0040df0aca000d3095d2d42feed95a8062b117e08ab72a117fd7ad7d"
+    "АлбахтинИВ/ML/results/pr7/cifar_errors.png": {
+      "bytes": 17488,
+      "sha256": "aa5d4c1c6497deb0534b87f78a0fbedaab2b8034f02880b9f8290d58a01e14f8"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/test_predictions.csv": {
-      "bytes": 830845,
-      "sha256": "b88799f93d5f6b1ae9d55c501ff69998c540cb1e6b341f6f7c0f64afd53cfaa3"
+    "АлбахтинИВ/ML/results/pr7/cifar_history.csv": {
+      "bytes": 324,
+      "sha256": "145b1ed28a46184ad551b31f9df31b6cdde9e15f3b63e1a5e4d248378dd8dfee"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/training_time.png": {
-      "bytes": 26803,
-      "sha256": "6842e5a56121a23e1049f0f7de5e96a1d250f06de8e13ba33bd9b67e1ad3a6ca"
+    "АлбахтинИВ/ML/results/pr7/cifar_history.png": {
+      "bytes": 23557,
+      "sha256": "ff664c744529d8f9c4723d47f8f7dc7c2a95fe73012dabd8243bd8b9e27d3f04"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/validation.csv": {
-      "bytes": 727,
-      "sha256": "93059940c04bbde1fc2f44e52912a847aab8d2224df85df536f0712a7eec5e62"
+    "АлбахтинИВ/ML/results/pr7/cifar_shapes.json": {
+      "bytes": 1214,
+      "sha256": "aa57133e27fe7a6bc74b550686aebe84f67ab4234418d415b36402b71d6860f4"
     },
-    "АлбахтинИВ/ML/results/pr7/colab/verification.json": {
-      "bytes": 721,
-      "sha256": "6b3809d707db7973f71d9bb21677d6f3f1ac3461c5b7b6e01ac295161823cddf"
+    "АлбахтинИВ/ML/results/pr7/cifar_split.csv": {
+      "bytes": 134657,
+      "sha256": "cfca12f2732946452c036433b02a9bc65719c3150c621758cd064e8b28c77332"
     },
-    "АлбахтинИВ/ML/results/pr7/comparison.png": {
-      "bytes": 311986,
-      "sha256": "bc54d6dc93439af48c0beb980fdd1fe9cd5fe0dab6f43a9e034542587fb3eca2"
+    "АлбахтинИВ/ML/results/pr7/cifar_test_predictions.csv": {
+      "bytes": 61705,
+      "sha256": "525ee99b8a7894f40bf339c9e9a0d86dd34d05c67e6e37bf8b5c65449dd037cc"
     },
-    "АлбахтинИВ/ML/results/pr7/data_split.png": {
-      "bytes": 44825,
-      "sha256": "187d09f866b5e444fa139c2064f3a3598b6cc497e9ec2d10150a7e671ee42d15"
+    "АлбахтинИВ/ML/results/pr7/demo_041.png": {
+      "bytes": 30518,
+      "sha256": "75656e4f685be3b5b0e93d838d69e157b4388fe67a3fad4a906ee0217f2e42c7"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_043.png": {
+      "bytes": 49664,
+      "sha256": "03a3c5871e81f3dfa2e7a61a5b3dd69a4a4e1e9b5fdac6aa919b296de2cb5c36"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_054.png": {
+      "bytes": 16133,
+      "sha256": "6759ae4f1379af1b5dc466d987954c17836e15f56fa1e9155c190219e8f07061"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_062.png": {
+      "bytes": 19817,
+      "sha256": "d0d58650fdfec544ec1933dc09c6b16da88df8b4e65549ec4240380310a777e5"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_065.png": {
+      "bytes": 75600,
+      "sha256": "3a32d883126282f5cf4a4ac2e1707dd7713fe9a5051a98483f0ca97db84b82c1"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_067.png": {
+      "bytes": 32139,
+      "sha256": "11efd3c429db5204d184b43585ed5de3a949cc5199861613c4b01bb7ab161149"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_075.png": {
+      "bytes": 28966,
+      "sha256": "c71dcaff093b6fdaa2dd5dd5fd78d5092bd1ff7efb78efaf26ae108c006da01b"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_088.png": {
+      "bytes": 33670,
+      "sha256": "9df9a8303e410a85bb4348f26f37de02c0848a72f01cd8e00bde4d333a86f3e3"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_090.png": {
+      "bytes": 24105,
+      "sha256": "662d995e92208f10eae2014ec8a0ec61c16fb9836d5e3e04b2745ee974990da0"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_098.png": {
+      "bytes": 22953,
+      "sha256": "c6fa6692c9c62f821039f045d82e7b6cd72a72961687c1a473bb49c0fee1738b"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_104.png": {
+      "bytes": 39809,
+      "sha256": "f0cb52acc55adc09acd612c30b94955d6750490cffc29752fe900de45667bfd2"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_105.png": {
+      "bytes": 29746,
+      "sha256": "28246855b9c00be65017a8ec556f2e10eaf712509880670bb960d7148a6ab268"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_107.png": {
+      "bytes": 40660,
+      "sha256": "10ddb7f99569d95dff77876293b5e08a189ec8d1af0828987760978c7a5b4129"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_112.png": {
+      "bytes": 23485,
+      "sha256": "6748a55cc1b9310764f5adc75876a98aca035b3e7870699412ac45d5ef9f4d8a"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_114.png": {
+      "bytes": 51249,
+      "sha256": "ff1b9138f2859c2c22d5c1ea44183978115ff577919006a9a925979e084a0af1"
+    },
+    "АлбахтинИВ/ML/results/pr7/demo_115.png": {
+      "bytes": 23897,
+      "sha256": "540501217fa7dd901c3775b4a5cb1fd4582ef848d3a5f0e54f76f3dce18949af"
     },
     "АлбахтинИВ/ML/results/pr7/execution.json": {
-      "bytes": 395,
-      "sha256": "cfc95c48503d25d49131261418c99819a8e04263eeb1bb991d86df02e0968741"
+      "bytes": 8016,
+      "sha256": "8ae5e7ff5521b2425ced1f450b886215854e1fb62a64a6aebaad8ac1a30a837a"
     },
-    "АлбахтинИВ/ML/results/pr7/split.csv": {
-      "bytes": 518076,
-      "sha256": "db1500dafb6d4984ea62d39ee62233c03763378ac76103ee7f4ac46584e8605c"
+    "АлбахтинИВ/ML/results/pr7/figures.json": {
+      "bytes": 2258,
+      "sha256": "6078387e845b6a46a51247eeaad292a0af642726e26103778206bc0ffb1b1f02"
+    },
+    "АлбахтинИВ/ML/results/pr7/mnist_history.csv": {
+      "bytes": 168,
+      "sha256": "6261c22b019558f94f14dc9eda54e32ea82de4df34548d6fca382d7d98fcf5d4"
+    },
+    "АлбахтинИВ/ML/results/pr7/mnist_test_predictions.csv": {
+      "bytes": 40017,
+      "sha256": "6fceb009048a22931cb5351aa1a2fe07f2570d713a09e186bea9bb8aee6988aa"
+    },
+    "АлбахтинИВ/ML/results/pr7/mnist_train_indices.csv": {
+      "bytes": 118188,
+      "sha256": "3c22e5eac095b6b34d66ce2a6b5b183fa2afcffb05f9ca5fa3cb91a814e3dea7"
+    },
+    "АлбахтинИВ/ML/results/pr7/mnist_valid_indices.csv": {
+      "bytes": 23629,
+      "sha256": "7e0481f9a3aa4221ec7006f3741b27c4a4b73c0766989d7660634a9fa86b7a82"
+    },
+    "АлбахтинИВ/ML/results/pr7/notebook_export.json": {
+      "bytes": 2191,
+      "sha256": "d683927ad67a6d8007f9fd9b227d5358b0f07c5253be5118606491170a140fd7"
     },
     "АлбахтинИВ/ML/results/pr7/summary.json": {
-      "bytes": 5510,
-      "sha256": "1bcde467225726ada6efe49ba90522c6e04ba7720522df8860a7f86c39f41369"
-    },
-    "АлбахтинИВ/ML/results/pr7/test_metrics.csv": {
-      "bytes": 721,
-      "sha256": "9389eaf50af2ac4a7b0cd463f583a084d2863143cfe3b65d1c723f59b1491a5b"
-    },
-    "АлбахтинИВ/ML/results/pr7/test_predictions.csv": {
-      "bytes": 830845,
-      "sha256": "b88799f93d5f6b1ae9d55c501ff69998c540cb1e6b341f6f7c0f64afd53cfaa3"
-    },
-    "АлбахтинИВ/ML/results/pr7/training_time.png": {
-      "bytes": 24039,
-      "sha256": "e02e0d07547cf1e13d527221e39003b373b532ca18dc40525315fd84cf87f431"
-    },
-    "АлбахтинИВ/ML/results/pr7/validation.csv": {
-      "bytes": 743,
-      "sha256": "510887b15445ec224365f5a85daa23a16ed5321fa03a31e7218ce717d2a645f4"
+      "bytes": 1255,
+      "sha256": "ffdb461cc05d6a9f151b6d77a867bc66f95837b94fbc9dc631cca1cda6d2e55f"
     },
     "АлбахтинИВ/ML/results/pr7/verification.json": {
-      "bytes": 423,
-      "sha256": "1c93af2856b429996e7782bfbc6e392c5d525a06c4dc043f2b19b150e91359fc"
+      "bytes": 633,
+      "sha256": "ee0770862368f8da42df4cb05dbc3fda11759fe00f4692063c5b431b731beb88"
     },
     "АлбахтинИВ/ML/run_notebook.py": {
-      "bytes": 2268,
-      "sha256": "e01ddf260a3037a2f9effdfb2a91d6196cf26b9fdf445db2e7dfff27184d0510"
+      "bytes": 2454,
+      "sha256": "5dfcedb37bbca1d32e6c463ff92a262b4c68870e95f5c1a9399b00bf1f78ef45"
     },
     "АлбахтинИВ/ML/source_manifest.json": {
-      "bytes": 3067,
-      "sha256": "8944830a29a45075047f8f422abe70aeffff8fc706299a23699b6caffb0c7b77"
+      "bytes": 3784,
+      "sha256": "52332ac7fef55d4268791f81367f0285e402bd09e639cee0a65edaee8a924002"
     },
     "АлбахтинИВ/ML/verify_pr5.py": {
       "bytes": 7626,
       "sha256": "a48cd93e157f48d3a0a3bcafef4716bf06a3586032becf08aafdd50365d637c0"
     },
     "АлбахтинИВ/ML/verify_results.py": {
-      "bytes": 7887,
-      "sha256": "52e2a8fbd3dcf672100ecd0d8e91b6eaee5abbe57e58f6795f14b1724af8d936"
+      "bytes": 424,
+      "sha256": "0e9d92ce6f946cb9c944293c03cdc4e54d09b950ce91570cf1c84b0a97d2b5e3"
     },
-    "АлбахтинИВ/README.md": {
-      "bytes": 16073,
-      "sha256": "7b442ebf37c4fa8e8f1bfafa98a5b95a488ef08ad0d1288a0a22e37d654363c0"
+    "АлбахтинИВ/ML/verify_text_vision.py": {
+      "bytes": 13784,
+      "sha256": "d6946435eeddd8f3cad87e19ffb768adfedae6791f08a6f30dc67965d64b9e60"
     },
-    "АлбахтинИВ/Исходники/build_ml_reports.py": {
-      "bytes": 32494,
-      "sha256": "7a88955d1a7f6f6e196560df0e081faa77408e98f9c3ddb5b72ca5ba83bad8b6"
+    "АлбахтинИВ/ML/ТИАБД_ПР5_АлбахтинИВ.pdf": {
+      "bytes": 2426414,
+      "sha256": "0d3aea7b624bc86ae2bd29ad2bb6ef0252b624e2e5e088b0107b7bf59e64b876"
     },
-    "АлбахтинИВ/Исходники/build_pr2_storage_report.py": {
-      "bytes": 17386,
-      "sha256": "4782ac5d537f6e2a2c6f88892ffbfba4816ea5029735297733dedf02f3485e29"
+    "ml_labs/assignment/Практика №5.docx": {
+      "bytes": 11028171,
+      "sha256": "a691a187df37dad39a731d18278186c742b662d272eedbaf72ccde7ad84d47ee"
     },
-    "АлбахтинИВ/Исходники/build_pr5_report.py": {
-      "bytes": 11730,
-      "sha256": "9f1067915217ae00e871c4883e049703b8069a1a710488215ef8e4a74dee64f2"
+    "ml_labs/assignment/Практика №5.pdf": {
+      "bytes": 2371422,
+      "sha256": "c2d4bee50f113d6436027e9ab4c7c95a12ea939bd88fd25f839c1ad041efa576"
     },
-    "Материалы/ПР5-8_Проверка_соответствия.md": {
-      "bytes": 10145,
-      "sha256": "dbd9248b9108183400aa0a00816721d9409997ea12a0a2b1f9a556ad15a5109f"
+    "ml_labs/assignment/Практика №6.docx": {
+      "bytes": 1216921,
+      "sha256": "56c799afe0d6b1de9b93fd4e93fee508d664f8a35d3a30f4213b6fd7fe2b35d0"
     },
-    "Методички/Технологии и инструментарий анализа больших данных_Лекции №5.pdf": {
-      "bytes": 645242,
-      "sha256": "b21f049c7a81c92dfd11398a74f4854d52bc6ef2e27893303a85daf3f57234fe"
+    "ml_labs/assignment/Практика №6.pdf": {
+      "bytes": 5546868,
+      "sha256": "ffb2901f4c6cf782256a4537ad2c04ce67db9d3582410cba5567635c304ed946"
     },
-    "Методички/Технологии и инструментарий анализа больших данных_Лекции №6.pdf": {
-      "bytes": 495533,
-      "sha256": "54749a1a0a63fae22d4c4aa298a7b2586d72e0eaab4ae8ac6db3254dc15c3c77"
+    "ml_labs/assignment/Практика №7.docx": {
+      "bytes": 549144,
+      "sha256": "7bf94723cf07f65581a17e9cca8fccd959346568ba659c3218e29e7ac8e0772d"
     },
-    "Методички/Технологии и инструментарий анализа больших данных_Лекции №7.pdf": {
-      "bytes": 2231002,
-      "sha256": "9a3b7320b0f5edafc22ddb14d78abe08ce6c9c793c0d4e35e1a50e73fd776dcf"
+    "ml_labs/assignment/Практика №7.pdf": {
+      "bytes": 1273884,
+      "sha256": "cda7d262fce3580fb821e43fdeb2495e6d1f86d6b454a3f42d1d086c7bb23c63"
     },
-    "Методички/Технологии и инструментарий анализа больших данных_Лекции №8.pdf": {
-      "bytes": 1826780,
-      "sha256": "c93b8cb390942aa2727495a34fe1d8caca4d7a593cba69db6bd2ddfaa6fa3d49"
+    "ml_labs/assignment/Практика_7_PyTorch_от_тензоров_к_CNN.ipynb": {
+      "bytes": 827017,
+      "sha256": "97132b11b36b34f0fed766c46f2eed98889987c76026076227cfb570c3b32b1b"
     },
-    "ТИАБД_Лекция_8_Ответы.md": {
-      "bytes": 6575,
-      "sha256": "39aee7391159b20072abd622823768ebacf011e1bc3978700fb91fc6c8d343ae"
+    "ml_labs/assignment/Практика_7_Самостоятельная_CIFAR10.ipynb": {
+      "bytes": 38286,
+      "sha256": "1f58646d1d1fa4aeb6281e7ef17651edfb0abe08178500198c328dec8f3c8200"
+    },
+    "ml_labs/assignment/Самостоятельная часть №6.ipynb": {
+      "bytes": 19090,
+      "sha256": "4c03489d24233c41698f512ea48a3c84c233d75826fe10b936755226ed16b562"
+    },
+    "ml_labs/README.md": {
+      "bytes": 1889,
+      "sha256": "e980c359b28dbc753a97c4b9282a5acdb3dfe51ac1bd4039cb9d5a56512dcdd4"
     },
     "ТИАБД_ПР5_АлбахтинИВ.docx": {
       "bytes": 756392,
@@ -473,33 +732,65 @@
       "bytes": 632681,
       "sha256": "13cf02fb9d29b11ad75d023ebbac9d0f236a5f89de8377fd40f36450ce07fa2a"
     },
+    "ТИАБД_ПР6_АлбахтинИВ.docx": {
+      "bytes": 413672,
+      "sha256": "8aecb38c39c8bc1755d18a43dacf2908879188699eb463fc4d092b2a36808106"
+    },
+    "ТИАБД_ПР6_АлбахтинИВ.pdf": {
+      "bytes": 582580,
+      "sha256": "eab55bf30507443c16f43c0453b05c55840005edf247e457220f5be91d1a2562"
+    },
+    "ТИАБД_ПР7_АлбахтинИВ.docx": {
+      "bytes": 358144,
+      "sha256": "6d387da8af2f05f289c925b87d4feea3b765e368834be22a221523329fc10a30"
+    },
+    "ТИАБД_ПР7_АлбахтинИВ.pdf": {
+      "bytes": 565349,
+      "sha256": "db1ad4a6c1e6058e4caa9c750ac3ec48b7031ede798253c8faeb80fd88b15083"
+    },
     "ТИАБД_ПР5_Ответы.md": {
       "bytes": 26774,
       "sha256": "2f71941da17e786fa9bc4bbc5eb335ac66a68e1b7e25be6c33f55256e45bf3de"
     },
-    "ТИАБД_ПР6_АлбахтинИВ.docx": {
-      "bytes": 1139507,
-      "sha256": "6f3f8b40bcda0972588963381889696f80cdd9ca346396658e2c53762c3e79cc"
-    },
-    "ТИАБД_ПР6_АлбахтинИВ.pdf": {
-      "bytes": 568115,
-      "sha256": "030f6d97c29c4e2eea4f9d372c4b71dd238b6ccbfac4a771440c1ba075dff02e"
-    },
     "ТИАБД_ПР6_Ответы.md": {
-      "bytes": 7750,
-      "sha256": "b4c68d0ea54ebe7b2ece48b96018bee3e28cd08ebd6dfb8ca88518b9a697778a"
-    },
-    "ТИАБД_ПР7_АлбахтинИВ.docx": {
-      "bytes": 503823,
-      "sha256": "ba8f0522cd9f3b3e43261a33ce96c733009b98b63a2aa870c2e13e44e2f19f6b"
-    },
-    "ТИАБД_ПР7_АлбахтинИВ.pdf": {
-      "bytes": 492665,
-      "sha256": "96f6ca8f032bd988bec218e52f3c26d638b9a3e33f943bcb015b3aff0d623fc5"
+      "bytes": 22178,
+      "sha256": "c06cf85dec717d63b28c0a3b5e0d27d3f5cae7d7c84d19d30294c9026ce3b10f"
     },
     "ТИАБД_ПР7_Ответы.md": {
-      "bytes": 10837,
-      "sha256": "dcc9e37ab34fa91167a01540b3443f839aa8513260a84113107dba39728b3238"
+      "bytes": 16085,
+      "sha256": "3aee7e2ffd912cdc4496a3888fedd68e5c951a9ae98cc2a232912bd6469a03e3"
+    },
+    "ТИАБД_Лекция_8_Ответы.md": {
+      "bytes": 6575,
+      "sha256": "39aee7391159b20072abd622823768ebacf011e1bc3978700fb91fc6c8d343ae"
+    },
+    "АлбахтинИВ/README.md": {
+      "bytes": 16171,
+      "sha256": "2ef003eb640e19a888b4549e19a35a8854c10ba05d733159d48ae316c36aebd2"
+    },
+    "AGENTS.md": {
+      "bytes": 6011,
+      "sha256": "4108b0354a67024542afc0ef363919baa75e2ca6491012a00b41c5aff2523b21"
+    },
+    "Материалы/ПР5-8_Проверка_соответствия.md": {
+      "bytes": 8763,
+      "sha256": "83b3a4140078e83e718b510d8bbbcc9598cb00fdb7a628448a9ba18cf4e990b1"
+    },
+    "АлбахтинИВ/Исходники/build_ml_reports.py": {
+      "bytes": 4052,
+      "sha256": "d80c838e9a1498683077596d95a6b3171a8084ede8d4e47349b6e6028ff8b203"
+    },
+    "АлбахтинИВ/Исходники/build_pr5_report.py": {
+      "bytes": 11730,
+      "sha256": "9f1067915217ae00e871c4883e049703b8069a1a710488215ef8e4a74dee64f2"
+    },
+    "АлбахтинИВ/Исходники/build_pr6_report.py": {
+      "bytes": 19342,
+      "sha256": "37cde6f99839d0d320f98466b4981b7e041a5961b91443aa729bded5f38a3b65"
+    },
+    "АлбахтинИВ/Исходники/build_pr7_report.py": {
+      "bytes": 16479,
+      "sha256": "597bbfeb573a40ef12af24b0185576f0f0263066bf60b3ede4fe13d97ae51ad5"
     }
   }
 }

@@ -15,6 +15,9 @@ def main():
     p.add_argument('--font',default='C:/Windows/Fonts/times.ttf')
     p.add_argument('--bold-font',default='C:/Windows/Fonts/timesbd.ttf')
     p.add_argument('--figure-caption',action='append',default=[])
+    p.add_argument('--continuous-subsections',action='store_true',help='Keep short notebook subsections in normal page flow')
+    p.add_argument('--mathjax',type=Path,help='Local MathJax 3 tex-svg.js component for notebook mathematics')
+    p.add_argument('--wrap-wide-tables',action='store_true',help='Wrap wide DataFrame cells instead of shrinking the entire printed page')
     a=p.parse_args()
     if a.python_packages:
         sys.path.insert(0,str(a.python_packages.resolve()))
@@ -47,13 +50,40 @@ def main():
             figure['class']=figure.get('class',[])+['notebook-figure']
             caption=soup.new_tag('p');caption['class']='figure-caption'
             caption.string=f'Рисунок {index} – {label}';figure.append(caption)
+    # Captions emitted by the notebook itself stay attached to their full image.
+    for caption in list(soup.select('.output_area .figure-caption')):
+        area=caption.find_parent(class_='output_area')
+        previous=area.find_previous_sibling(class_='output_area') if area else None
+        if previous and previous.find('img'):
+            previous['class']=previous.get('class',[])+['notebook-figure']
+            previous.append(caption.extract())
     assert [x.get_text().strip() for x in soup.select('.input_area pre')]==[c.source.strip() for c in code]
-    css=soup.new_tag('style');css.string=PRINT_CSS+'\n.notebook-figure {break-inside:avoid!important;} .figure-caption {font:14pt "Times New Roman",serif!important;text-align:center!important;line-height:1!important;margin:3pt 0 6pt!important;break-inside:avoid;}';soup.head.append(css)
+    css=soup.new_tag('style');css.string=PRINT_CSS+'\n.notebook-figure {break-inside:avoid!important;} .figure-caption {font:14pt "Times New Roman",serif!important;text-align:center!important;line-height:1!important;margin:3pt 0 6pt!important;break-inside:avoid;}'
+    if a.continuous_subsections:
+        css.string+='\nh3,.text_cell:has(h3) {break-before:auto!important;} h3 {text-align:left!important;margin-top:12pt!important;}'
+    if a.wrap_wide_tables:
+        css.string+='\n.output_area table {width:100%!important;table-layout:fixed!important;} .output_area td,.output_area th {overflow-wrap:anywhere!important;word-break:break-word!important;}'
+    soup.head.append(css)
+    if a.mathjax:
+        assert a.mathjax.is_file()
+        config=soup.new_tag('script')
+        config.string=r'''window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],processEscapes:true},svg:{fontCache:'none'}};'''
+        soup.head.append(config)
+        script=soup.new_tag('script',src=a.mathjax.resolve().as_uri())
+        soup.head.append(script)
     a.work.mkdir(parents=True,exist_ok=True)
     html_path=(a.work/'notebook.html').resolve();html_path.write_text(str(soup),encoding='utf-8',newline='\n')
     body_path=(a.work/'body.pdf').resolve()
     subprocess.run([a.node,str(Path(__file__).with_name('print_notebook.mjs')),str(html_path),str(body_path),a.playwright_module,a.browser],check=True)
     body=PdfReader(body_path);pages_text=[normalized(page.extract_text()) for page in body.pages]
+    # Chrome silently scales pages down when an unbreakable table overflows.
+    # Check actual text transforms, not just the requested CSS font size.
+    body_font_sizes=[]
+    def inspect_body_font(text,cm,tm,font,size):
+        if text.strip() and abs(size-18.6667)<.1:
+            body_font_sizes.append(abs(size*cm[0]))
+    for page in body.pages:page.extract_text(visitor_text=inspect_body_font)
+    assert body_font_sizes and min(body_font_sizes)>13.9,('Printed body font was scaled below 14 pt',min(body_font_sizes) if body_font_sizes else None)
     labels=[soup.select_one('h1').get_text().strip()]+[h.get_text().strip() for h in soup.select('.text_cell_render h2')]
     toc=[];cursor=0
     for label in labels:
@@ -85,7 +115,9 @@ def main():
     for i,page in enumerate(body.pages,3):
         overlay=io.BytesIO();footer=canvas.Canvas(overlay,pagesize=A4)
         footer.setFillColorRGB(0,0,0);footer.setFont('TNR',12);footer.drawCentredString(width/2,22,str(i));footer.save();overlay.seek(0)
-        page.merge_page(PdfReader(overlay).pages[0]);writer.add_page(page)
+        # pypdf 7 requires a writer-owned page before mutating its contents.
+        writer.add_page(page)
+        writer.pages[-1].merge_page(PdfReader(overlay).pages[0])
     for row in toc:writer.add_outline_item(row['heading'],row['page']-1)
     writer.add_metadata({'/Title':labels[0]+' Албахтин И.В.','/Author':'Албахтин И.В.','/Subject':'Технологии и инструментарий анализа больших данных'})
     a.output.parent.mkdir(parents=True,exist_ok=True)
@@ -99,6 +131,8 @@ def main():
             'pages':len(final.pages),'body_pages':len(body.pages),'title_page':1,'contents_page':2,'contents':toc,
             'code_cells':len(code),'errors':0,'images':len(soup.find_all('img')),'code_and_outputs_preserved':True,
             'source_title_pdf_sha256':hashlib.sha256(a.cover.read_bytes()).hexdigest(),'toc_targets_verified':True}
+    result['body_font_min_points']=min(body_font_sizes)
+    if a.mathjax:result['mathjax_sha256']=hashlib.sha256(a.mathjax.read_bytes()).hexdigest()
     (a.work/'export.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(result,ensure_ascii=False))
 

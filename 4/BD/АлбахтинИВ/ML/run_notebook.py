@@ -36,14 +36,16 @@ def main():
     try:
         client.execute(); status='passed'
     finally:
-        nbformat.write(notebook,path)
+        # Match .gitattributes on Windows as well as Linux before hashing bytes.
+        with path.open('w',encoding='utf-8',newline='\n') as stream:
+            nbformat.write(notebook,stream)
         code=[c for c in notebook.cells if c.cell_type=='code']
         errors=[o for c in code for o in c.outputs if o.output_type=='error']
         record={'status':status,'fresh_kernel':True,'run_all':True,'started_utc':started,
                 'completed_utc':datetime.now(timezone.utc).isoformat(),'seconds':perf_counter()-begin,
                 'code_cells':len(code),'execution_counts':[c.execution_count for c in code],
                 'errors':len(errors),'notebook_sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
-        (output/'execution.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n')
+        (output/'execution.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     assert status=='passed' and not errors
     assert record['execution_counts']==list(range(1,len(code)+1))
     print('RUN ALL SUCCESS',json.dumps(record,ensure_ascii=False),flush=True)
