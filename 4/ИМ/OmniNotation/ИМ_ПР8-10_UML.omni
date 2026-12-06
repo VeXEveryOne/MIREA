@@ -7,26 +7,26 @@
     "label": "Информационная система подготовки карточек ООО «Юкомс»",
     "elements": [
       {
-        "id": "use_data",
+        "id": "usecase",
         "kind": "diagram",
-        "label": "Прецеденты подготовки данных и карточки",
+        "label": "Варианты использования ИС подготовки карточек",
         "properties": {
           "type": "usecase"
         }
       },
       {
-        "id": "system_data",
+        "id": "system",
         "kind": "system",
         "label": "ИС подготовки карточек ООО «Юкомс»",
         "properties": {}
       },
       {
-        "id": "v_use_data_system_data",
+        "id": "v_usecase_system",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
-          "element": "system_data"
+          "diagram": "usecase",
+          "element": "system"
         }
       },
       {
@@ -36,11 +36,11 @@
         "properties": {}
       },
       {
-        "id": "v_use_data_manager",
+        "id": "v_usecase_manager",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
+          "diagram": "usecase",
           "element": "manager"
         }
       },
@@ -51,11 +51,11 @@
         "properties": {}
       },
       {
-        "id": "v_use_data_production",
+        "id": "v_usecase_production",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
+          "diagram": "usecase",
           "element": "production"
         }
       },
@@ -66,12 +66,57 @@
         "properties": {}
       },
       {
-        "id": "v_use_data_designer",
+        "id": "v_usecase_designer",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
+          "diagram": "usecase",
           "element": "designer"
+        }
+      },
+      {
+        "id": "director",
+        "kind": "actor",
+        "label": "Директор",
+        "properties": {}
+      },
+      {
+        "id": "v_usecase_director",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "director"
+        }
+      },
+      {
+        "id": "administrator",
+        "kind": "actor",
+        "label": "Администратор",
+        "properties": {}
+      },
+      {
+        "id": "v_usecase_administrator",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "administrator"
+        }
+      },
+      {
+        "id": "ozon",
+        "kind": "actor",
+        "label": "Ozon",
+        "properties": {}
+      },
+      {
+        "id": "v_usecase_ozon",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "ozon"
         }
       },
       {
@@ -89,17 +134,17 @@
         "label": "",
         "properties": {
           "owner": "uc01",
-          "system": "system_data"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_data_uc01",
+        "id": "v_usecase_uc01",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
+          "diagram": "usecase",
           "element": "uc01",
-          "parent": "v_use_data_system_data"
+          "parent": "v_usecase_system"
         }
       },
       {
@@ -117,17 +162,17 @@
         "label": "",
         "properties": {
           "owner": "uc02",
-          "system": "system_data"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_data_uc02",
+        "id": "v_usecase_uc02",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
+          "diagram": "usecase",
           "element": "uc02",
-          "parent": "v_use_data_system_data"
+          "parent": "v_usecase_system"
         }
       },
       {
@@ -145,17 +190,17 @@
         "label": "",
         "properties": {
           "owner": "uc03",
-          "system": "system_data"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_data_uc03",
+        "id": "v_usecase_uc03",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
+          "diagram": "usecase",
           "element": "uc03",
-          "parent": "v_use_data_system_data"
+          "parent": "v_usecase_system"
         }
       },
       {
@@ -173,17 +218,17 @@
         "label": "",
         "properties": {
           "owner": "uc04",
-          "system": "system_data"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_data_uc04",
+        "id": "v_usecase_uc04",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
+          "diagram": "usecase",
           "element": "uc04",
-          "parent": "v_use_data_system_data"
+          "parent": "v_usecase_system"
         }
       },
       {
@@ -201,17 +246,17 @@
         "label": "",
         "properties": {
           "owner": "uc05",
-          "system": "system_data"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_data_uc05",
+        "id": "v_usecase_uc05",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
+          "diagram": "usecase",
           "element": "uc05",
-          "parent": "v_use_data_system_data"
+          "parent": "v_usecase_system"
         }
       },
       {
@@ -229,254 +274,17 @@
         "label": "",
         "properties": {
           "owner": "uc06",
-          "system": "system_data"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_data_uc06",
+        "id": "v_usecase_uc06",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_data",
+          "diagram": "usecase",
           "element": "uc06",
-          "parent": "v_use_data_system_data"
-        }
-      },
-      {
-        "id": "p_manager_uc01",
-        "kind": "participation",
-        "label": "",
-        "properties": {
-          "from": "manager",
-          "to": "uc01"
-        }
-      },
-      {
-        "id": "v_use_data_p_manager_uc01",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_data",
-          "element": "p_manager_uc01",
-          "from": "v_use_data_manager",
-          "to": "v_use_data_uc01"
-        }
-      },
-      {
-        "id": "p_manager_uc04",
-        "kind": "participation",
-        "label": "",
-        "properties": {
-          "from": "manager",
-          "to": "uc04"
-        }
-      },
-      {
-        "id": "v_use_data_p_manager_uc04",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_data",
-          "element": "p_manager_uc04",
-          "from": "v_use_data_manager",
-          "to": "v_use_data_uc04"
-        }
-      },
-      {
-        "id": "p_manager_uc06",
-        "kind": "participation",
-        "label": "",
-        "properties": {
-          "from": "manager",
-          "to": "uc06"
-        }
-      },
-      {
-        "id": "v_use_data_p_manager_uc06",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_data",
-          "element": "p_manager_uc06",
-          "from": "v_use_data_manager",
-          "to": "v_use_data_uc06"
-        }
-      },
-      {
-        "id": "p_production_uc02",
-        "kind": "participation",
-        "label": "",
-        "properties": {
-          "from": "production",
-          "to": "uc02"
-        }
-      },
-      {
-        "id": "v_use_data_p_production_uc02",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_data",
-          "element": "p_production_uc02",
-          "from": "v_use_data_production",
-          "to": "v_use_data_uc02"
-        }
-      },
-      {
-        "id": "p_production_uc03",
-        "kind": "participation",
-        "label": "",
-        "properties": {
-          "from": "production",
-          "to": "uc03"
-        }
-      },
-      {
-        "id": "v_use_data_p_production_uc03",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_data",
-          "element": "p_production_uc03",
-          "from": "v_use_data_production",
-          "to": "v_use_data_uc03"
-        }
-      },
-      {
-        "id": "p_designer_uc05",
-        "kind": "participation",
-        "label": "",
-        "properties": {
-          "from": "designer",
-          "to": "uc05"
-        }
-      },
-      {
-        "id": "v_use_data_p_designer_uc05",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_data",
-          "element": "p_designer_uc05",
-          "from": "v_use_data_designer",
-          "to": "v_use_data_uc05"
-        }
-      },
-      {
-        "id": "include_uc02_uc03",
-        "kind": "include",
-        "label": "",
-        "properties": {
-          "from": "uc02",
-          "to": "uc03"
-        }
-      },
-      {
-        "id": "v_use_data_include_uc02_uc03",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_data",
-          "element": "include_uc02_uc03",
-          "from": "v_use_data_uc02",
-          "to": "v_use_data_uc03"
-        }
-      },
-      {
-        "id": "include_uc06_uc04",
-        "kind": "include",
-        "label": "",
-        "properties": {
-          "from": "uc06",
-          "to": "uc04"
-        }
-      },
-      {
-        "id": "v_use_data_include_uc06_uc04",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_data",
-          "element": "include_uc06_uc04",
-          "from": "v_use_data_uc06",
-          "to": "v_use_data_uc04"
-        }
-      },
-      {
-        "id": "use_publish",
-        "kind": "diagram",
-        "label": "Прецеденты публикации, контроля и доступа",
-        "properties": {
-          "type": "usecase"
-        }
-      },
-      {
-        "id": "system_publish",
-        "kind": "system",
-        "label": "ИС подготовки карточек ООО «Юкомс»",
-        "properties": {}
-      },
-      {
-        "id": "v_use_publish_system_publish",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_publish",
-          "element": "system_publish"
-        }
-      },
-      {
-        "id": "v_use_publish_manager",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_publish",
-          "element": "manager"
-        }
-      },
-      {
-        "id": "director",
-        "kind": "actor",
-        "label": "Директор",
-        "properties": {}
-      },
-      {
-        "id": "v_use_publish_director",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_publish",
-          "element": "director"
-        }
-      },
-      {
-        "id": "ozon",
-        "kind": "actor",
-        "label": "Ozon",
-        "properties": {}
-      },
-      {
-        "id": "v_use_publish_ozon",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_publish",
-          "element": "ozon"
-        }
-      },
-      {
-        "id": "administrator",
-        "kind": "actor",
-        "label": "Администратор",
-        "properties": {}
-      },
-      {
-        "id": "v_use_publish_administrator",
-        "kind": "view",
-        "label": "",
-        "properties": {
-          "diagram": "use_publish",
-          "element": "administrator"
+          "parent": "v_usecase_system"
         }
       },
       {
@@ -494,17 +302,17 @@
         "label": "",
         "properties": {
           "owner": "uc07",
-          "system": "system_publish"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_publish_uc07",
+        "id": "v_usecase_uc07",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "uc07",
-          "parent": "v_use_publish_system_publish"
+          "parent": "v_usecase_system"
         }
       },
       {
@@ -522,17 +330,17 @@
         "label": "",
         "properties": {
           "owner": "uc08",
-          "system": "system_publish"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_publish_uc08",
+        "id": "v_usecase_uc08",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "uc08",
-          "parent": "v_use_publish_system_publish"
+          "parent": "v_usecase_system"
         }
       },
       {
@@ -550,17 +358,17 @@
         "label": "",
         "properties": {
           "owner": "uc09",
-          "system": "system_publish"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_publish_uc09",
+        "id": "v_usecase_uc09",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "uc09",
-          "parent": "v_use_publish_system_publish"
+          "parent": "v_usecase_system"
         }
       },
       {
@@ -578,17 +386,177 @@
         "label": "",
         "properties": {
           "owner": "uc10",
-          "system": "system_publish"
+          "system": "system"
         }
       },
       {
-        "id": "v_use_publish_uc10",
+        "id": "v_usecase_uc10",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "uc10",
-          "parent": "v_use_publish_system_publish"
+          "parent": "v_usecase_system"
+        }
+      },
+      {
+        "id": "p_manager_uc01",
+        "kind": "participation",
+        "label": "",
+        "properties": {
+          "from": "manager",
+          "to": "uc01"
+        }
+      },
+      {
+        "id": "v_usecase_p_manager_uc01",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "p_manager_uc01",
+          "from": "v_usecase_manager",
+          "to": "v_usecase_uc01"
+        }
+      },
+      {
+        "id": "p_manager_uc04",
+        "kind": "participation",
+        "label": "",
+        "properties": {
+          "from": "manager",
+          "to": "uc04"
+        }
+      },
+      {
+        "id": "v_usecase_p_manager_uc04",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "p_manager_uc04",
+          "from": "v_usecase_manager",
+          "to": "v_usecase_uc04"
+        }
+      },
+      {
+        "id": "p_manager_uc06",
+        "kind": "participation",
+        "label": "",
+        "properties": {
+          "from": "manager",
+          "to": "uc06"
+        }
+      },
+      {
+        "id": "v_usecase_p_manager_uc06",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "p_manager_uc06",
+          "from": "v_usecase_manager",
+          "to": "v_usecase_uc06"
+        }
+      },
+      {
+        "id": "p_production_uc02",
+        "kind": "participation",
+        "label": "",
+        "properties": {
+          "from": "production",
+          "to": "uc02"
+        }
+      },
+      {
+        "id": "v_usecase_p_production_uc02",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "p_production_uc02",
+          "from": "v_usecase_production",
+          "to": "v_usecase_uc02"
+        }
+      },
+      {
+        "id": "p_production_uc03",
+        "kind": "participation",
+        "label": "",
+        "properties": {
+          "from": "production",
+          "to": "uc03"
+        }
+      },
+      {
+        "id": "v_usecase_p_production_uc03",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "p_production_uc03",
+          "from": "v_usecase_production",
+          "to": "v_usecase_uc03"
+        }
+      },
+      {
+        "id": "p_designer_uc05",
+        "kind": "participation",
+        "label": "",
+        "properties": {
+          "from": "designer",
+          "to": "uc05"
+        }
+      },
+      {
+        "id": "v_usecase_p_designer_uc05",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "p_designer_uc05",
+          "from": "v_usecase_designer",
+          "to": "v_usecase_uc05"
+        }
+      },
+      {
+        "id": "include_uc02_uc03",
+        "kind": "include",
+        "label": "",
+        "properties": {
+          "from": "uc02",
+          "to": "uc03"
+        }
+      },
+      {
+        "id": "v_usecase_include_uc02_uc03",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "include_uc02_uc03",
+          "from": "v_usecase_uc02",
+          "to": "v_usecase_uc03"
+        }
+      },
+      {
+        "id": "include_uc06_uc04",
+        "kind": "include",
+        "label": "",
+        "properties": {
+          "from": "uc06",
+          "to": "uc04"
+        }
+      },
+      {
+        "id": "v_usecase_include_uc06_uc04",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "usecase",
+          "element": "include_uc06_uc04",
+          "from": "v_usecase_uc06",
+          "to": "v_usecase_uc04"
         }
       },
       {
@@ -601,14 +569,14 @@
         }
       },
       {
-        "id": "v_use_publish_p_publisher_uc07",
+        "id": "v_usecase_p_publisher_uc07",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "p_publisher_uc07",
-          "from": "v_use_publish_manager",
-          "to": "v_use_publish_uc07"
+          "from": "v_usecase_manager",
+          "to": "v_usecase_uc07"
         }
       },
       {
@@ -621,14 +589,14 @@
         }
       },
       {
-        "id": "v_use_publish_p_publisher_uc08",
+        "id": "v_usecase_p_publisher_uc08",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "p_publisher_uc08",
-          "from": "v_use_publish_manager",
-          "to": "v_use_publish_uc08"
+          "from": "v_usecase_manager",
+          "to": "v_usecase_uc08"
         }
       },
       {
@@ -641,14 +609,14 @@
         }
       },
       {
-        "id": "v_use_publish_p_publisher_uc09",
+        "id": "v_usecase_p_publisher_uc09",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "p_publisher_uc09",
-          "from": "v_use_publish_manager",
-          "to": "v_use_publish_uc09"
+          "from": "v_usecase_manager",
+          "to": "v_usecase_uc09"
         }
       },
       {
@@ -661,14 +629,14 @@
         }
       },
       {
-        "id": "v_use_publish_p_director_uc09",
+        "id": "v_usecase_p_director_uc09",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "p_director_uc09",
-          "from": "v_use_publish_director",
-          "to": "v_use_publish_uc09"
+          "from": "v_usecase_director",
+          "to": "v_usecase_uc09"
         }
       },
       {
@@ -681,14 +649,14 @@
         }
       },
       {
-        "id": "v_use_publish_p_ozon_uc08",
+        "id": "v_usecase_p_ozon_uc08",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "p_ozon_uc08",
-          "from": "v_use_publish_ozon",
-          "to": "v_use_publish_uc08"
+          "from": "v_usecase_ozon",
+          "to": "v_usecase_uc08"
         }
       },
       {
@@ -701,14 +669,14 @@
         }
       },
       {
-        "id": "v_use_publish_p_ozon_uc07",
+        "id": "v_usecase_p_ozon_uc07",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "p_ozon_uc07",
-          "from": "v_use_publish_ozon",
-          "to": "v_use_publish_uc07"
+          "from": "v_usecase_ozon",
+          "to": "v_usecase_uc07"
         }
       },
       {
@@ -721,14 +689,14 @@
         }
       },
       {
-        "id": "v_use_publish_p_admin_uc10",
+        "id": "v_usecase_p_admin_uc10",
         "kind": "view",
         "label": "",
         "properties": {
-          "diagram": "use_publish",
+          "diagram": "usecase",
           "element": "p_admin_uc10",
-          "from": "v_use_publish_administrator",
-          "to": "v_use_publish_uc10"
+          "from": "v_usecase_administrator",
+          "to": "v_usecase_uc10"
         }
       },
       {
@@ -743,7 +711,8 @@
         "label": "Взаимодействие при публикации карточки",
         "properties": {
           "type": "sequence",
-          "interaction": "publication"
+          "interaction": "publication",
+          "description": "Внутри нашей ИС: ui, svc, repo. Менеджер и Ozon — внешние участники взаимодействия."
         }
       },
       {
@@ -756,25 +725,33 @@
         "id": "seq_ui",
         "kind": "class",
         "label": "Интерфейс",
-        "properties": {}
+        "properties": {
+          "description": " Входит в нашу ИС подготовки карточек ООО «Юкомс»."
+        }
       },
       {
         "id": "seq_service",
         "kind": "class",
         "label": "Сервис публикации",
-        "properties": {}
+        "properties": {
+          "description": " Входит в нашу ИС подготовки карточек ООО «Юкомс»."
+        }
       },
       {
         "id": "seq_repository",
         "kind": "class",
         "label": "Репозиторий",
-        "properties": {}
+        "properties": {
+          "description": " Входит в нашу ИС подготовки карточек ООО «Юкомс»."
+        }
       },
       {
         "id": "seq_ozon",
         "kind": "actor",
         "label": "Ozon",
-        "properties": {}
+        "properties": {
+          "description": "Внешняя система; не входит в разрабатываемую ИС."
+        }
       },
       {
         "id": "ll_manager",
@@ -873,7 +850,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_manager",
-          "order": "1"
+          "order": "10"
         }
       },
       {
@@ -883,7 +860,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_ui",
-          "order": "2"
+          "order": "20"
         }
       },
       {
@@ -916,7 +893,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_ui",
-          "order": "3"
+          "order": "30"
         }
       },
       {
@@ -926,7 +903,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "4"
+          "order": "40"
         }
       },
       {
@@ -959,7 +936,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "5"
+          "order": "50"
         }
       },
       {
@@ -969,7 +946,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_repository",
-          "order": "6"
+          "order": "60"
         }
       },
       {
@@ -1002,7 +979,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_repository",
-          "order": "7"
+          "order": "70"
         }
       },
       {
@@ -1012,7 +989,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "8"
+          "order": "80"
         }
       },
       {
@@ -1045,7 +1022,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "9"
+          "order": "90"
         }
       },
       {
@@ -1055,7 +1032,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_ozon",
-          "order": "10"
+          "order": "100"
         }
       },
       {
@@ -1088,7 +1065,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_ozon",
-          "order": "11"
+          "order": "110"
         }
       },
       {
@@ -1098,7 +1075,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "12"
+          "order": "120"
         }
       },
       {
@@ -1131,7 +1108,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "13"
+          "order": "130"
         }
       },
       {
@@ -1141,7 +1118,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_repository",
-          "order": "14"
+          "order": "140"
         }
       },
       {
@@ -1174,7 +1151,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "15"
+          "order": "150"
         }
       },
       {
@@ -1184,7 +1161,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_ui",
-          "order": "16"
+          "order": "160"
         }
       },
       {
@@ -1217,7 +1194,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "17"
+          "order": "170"
         }
       },
       {
@@ -1227,7 +1204,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_ozon",
-          "order": "18"
+          "order": "180"
         }
       },
       {
@@ -1260,7 +1237,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_ozon",
-          "order": "19"
+          "order": "190"
         }
       },
       {
@@ -1270,7 +1247,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "20"
+          "order": "200"
         }
       },
       {
@@ -1303,7 +1280,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "21"
+          "order": "210"
         }
       },
       {
@@ -1313,7 +1290,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_repository",
-          "order": "22"
+          "order": "220"
         }
       },
       {
@@ -1346,7 +1323,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_service",
-          "order": "23"
+          "order": "230"
         }
       },
       {
@@ -1356,7 +1333,7 @@
         "properties": {
           "owner": "publication",
           "lifeline": "ll_ui",
-          "order": "24"
+          "order": "240"
         }
       },
       {
@@ -1383,11 +1360,252 @@
         }
       },
       {
+        "id": "exec_manager_finish",
+        "kind": "occurrence",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_manager",
+          "order": "15"
+        }
+      },
+      {
+        "id": "exec_manager",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_manager",
+          "start": "m01_send",
+          "finish": "exec_manager_finish"
+        }
+      },
+      {
+        "id": "v_sequence_exec_manager",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_manager"
+        }
+      },
+      {
+        "id": "exec_ui_publish",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_ui",
+          "start": "m01_receive",
+          "finish": "m08_receive"
+        }
+      },
+      {
+        "id": "v_sequence_exec_ui_publish",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_ui_publish"
+        }
+      },
+      {
+        "id": "exec_service_publish",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_service",
+          "start": "m02_receive",
+          "finish": "m08_send"
+        }
+      },
+      {
+        "id": "v_sequence_exec_service_publish",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_service_publish"
+        }
+      },
+      {
+        "id": "exec_repository_attempt",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_repository",
+          "start": "m03_receive",
+          "finish": "m04_send"
+        }
+      },
+      {
+        "id": "v_sequence_exec_repository_attempt",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_repository_attempt"
+        }
+      },
+      {
+        "id": "exec_ozon_submit",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_ozon",
+          "start": "m05_receive",
+          "finish": "m06_send"
+        }
+      },
+      {
+        "id": "v_sequence_exec_ozon_submit",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_ozon_submit"
+        }
+      },
+      {
+        "id": "exec_repository_id_finish",
+        "kind": "occurrence",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_repository",
+          "order": "145"
+        }
+      },
+      {
+        "id": "exec_repository_id",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_repository",
+          "start": "m07_receive",
+          "finish": "exec_repository_id_finish"
+        }
+      },
+      {
+        "id": "v_sequence_exec_repository_id",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_repository_id"
+        }
+      },
+      {
+        "id": "exec_service_status",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_service",
+          "start": "m09_send",
+          "finish": "m12_send"
+        }
+      },
+      {
+        "id": "v_sequence_exec_service_status",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_service_status"
+        }
+      },
+      {
+        "id": "exec_ozon_status",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_ozon",
+          "start": "m09_receive",
+          "finish": "m10_send"
+        }
+      },
+      {
+        "id": "v_sequence_exec_ozon_status",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_ozon_status"
+        }
+      },
+      {
+        "id": "exec_repository_result_finish",
+        "kind": "occurrence",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_repository",
+          "order": "225"
+        }
+      },
+      {
+        "id": "exec_repository_result",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_repository",
+          "start": "m11_receive",
+          "finish": "exec_repository_result_finish"
+        }
+      },
+      {
+        "id": "v_sequence_exec_repository_result",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_repository_result"
+        }
+      },
+      {
+        "id": "exec_ui_status_finish",
+        "kind": "occurrence",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_ui",
+          "order": "245"
+        }
+      },
+      {
+        "id": "exec_ui_status",
+        "kind": "execution",
+        "label": "",
+        "properties": {
+          "owner": "publication",
+          "lifeline": "ll_ui",
+          "start": "m12_receive",
+          "finish": "exec_ui_status_finish"
+        }
+      },
+      {
+        "id": "v_sequence_exec_ui_status",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "sequence",
+          "element": "exec_ui_status"
+        }
+      },
+      {
         "id": "components",
         "kind": "diagram",
         "label": "Компоненты системы и основные потоки",
         "properties": {
-          "type": "component"
+          "type": "component",
+          "description": "Наши шесть компонентов находятся внутри границы ИС; Ozon — снаружи."
         }
       },
       {
@@ -1395,7 +1613,7 @@
         "kind": "component",
         "label": "Веб-интерфейс",
         "properties": {
-          "description": "Работа менеджера, производства, дизайнера и администратора"
+          "description": "Работа менеджера, производства, дизайнера и администратора Входит в нашу ИС подготовки карточек ООО «Юкомс»."
         }
       },
       {
@@ -1412,7 +1630,7 @@
         "kind": "component",
         "label": "Прикладные сервисы",
         "properties": {
-          "description": "Версии модельного ряда, расчёты, карточки и публикации"
+          "description": "Версии модельного ряда, расчёты, карточки и публикации Входит в нашу ИС подготовки карточек ООО «Юкомс»."
         }
       },
       {
@@ -1429,7 +1647,7 @@
         "kind": "component",
         "label": "Импорт исходных данных",
         "properties": {
-          "description": "Предложения поставщиков и остатки"
+          "description": "Предложения поставщиков и остатки Входит в нашу ИС подготовки карточек ООО «Юкомс»."
         }
       },
       {
@@ -1446,7 +1664,7 @@
         "kind": "component",
         "label": "Контроль доступа и аудит",
         "properties": {
-          "description": "Пользователи, роли и события аудита"
+          "description": "Пользователи, роли и события аудита Входит в нашу ИС подготовки карточек ООО «Юкомс»."
         }
       },
       {
@@ -1463,7 +1681,7 @@
         "kind": "component",
         "label": "Репозиторий данных",
         "properties": {
-          "description": "PostgreSQL и хранилище файлов"
+          "description": "PostgreSQL и хранилище файлов Входит в нашу ИС подготовки карточек ООО «Юкомс»."
         }
       },
       {
@@ -1480,7 +1698,7 @@
         "kind": "component",
         "label": "Адаптер Ozon",
         "properties": {
-          "description": "Передача пакета и получение статуса"
+          "description": "Передача пакета и получение статуса Входит в нашу ИС подготовки карточек ООО «Юкомс»."
         }
       },
       {
@@ -1611,214 +1829,239 @@
           "from": "v_components_access",
           "to": "v_components_repository"
         }
+      },
+      {
+        "id": "external_ozon",
+        "kind": "component",
+        "label": "Ozon\n(внешняя система)",
+        "properties": {
+          "description": "Внешняя платформа; не входит в состав нашей ИС."
+        }
+      },
+      {
+        "id": "v_components_external_ozon",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "components",
+          "element": "external_ozon"
+        }
+      },
+      {
+        "id": "c_adapter_external",
+        "kind": "dependency",
+        "label": "API: пакеты и статусы",
+        "properties": {
+          "from": "ozon_adapter",
+          "to": "external_ozon"
+        }
+      },
+      {
+        "id": "v_components_c_adapter_external",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "components",
+          "element": "c_adapter_external",
+          "from": "v_components_ozon_adapter",
+          "to": "v_components_external_ozon"
+        }
       }
     ]
   },
-  "source": "// Учебные UML-модели для единого отчёта по информационному менеджменту.\numl im_report_uml \"Информационная система подготовки карточек ООО «Юкомс»\"\ndiagram use_data \"Прецеденты подготовки данных и карточки\" type=usecase\nsystem system_data \"ИС подготовки карточек ООО «Юкомс»\"\nview v_use_data_system_data \"\" diagram=use_data element=system_data\nactor manager Менеджер\nview v_use_data_manager \"\" diagram=use_data element=manager\nactor production Производство\nview v_use_data_production \"\" diagram=use_data element=production\nactor designer Дизайнер\nview v_use_data_designer \"\" diagram=use_data element=designer\nusecase uc01 \"Загрузить исходные данные\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc01_subject \"\" owner=uc01 system=system_data\nview v_use_data_uc01 \"\" diagram=use_data element=uc01 parent=v_use_data_system_data\nusecase uc02 \"Подготовить модельный ряд\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc02_subject \"\" owner=uc02 system=system_data\nview v_use_data_uc02 \"\" diagram=use_data element=uc02 parent=v_use_data_system_data\nusecase uc03 \"Проверить совместимость\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc03_subject \"\" owner=uc03 system=system_data\nview v_use_data_uc03 \"\" diagram=use_data element=uc03 parent=v_use_data_system_data\nusecase uc04 \"Рассчитать цену и массу\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc04_subject \"\" owner=uc04 system=system_data\nview v_use_data_uc04 \"\" diagram=use_data element=uc04 parent=v_use_data_system_data\nusecase uc05 \"Подготовить изображения\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc05_subject \"\" owner=uc05 system=system_data\nview v_use_data_uc05 \"\" diagram=use_data element=uc05 parent=v_use_data_system_data\nusecase uc06 \"Сформировать карточку\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc06_subject \"\" owner=uc06 system=system_data\nview v_use_data_uc06 \"\" diagram=use_data element=uc06 parent=v_use_data_system_data\nparticipation p_manager_uc01 \"\" from=manager to=uc01\nview v_use_data_p_manager_uc01 \"\" diagram=use_data element=p_manager_uc01 from=v_use_data_manager to=v_use_data_uc01\nparticipation p_manager_uc04 \"\" from=manager to=uc04\nview v_use_data_p_manager_uc04 \"\" diagram=use_data element=p_manager_uc04 from=v_use_data_manager to=v_use_data_uc04\nparticipation p_manager_uc06 \"\" from=manager to=uc06\nview v_use_data_p_manager_uc06 \"\" diagram=use_data element=p_manager_uc06 from=v_use_data_manager to=v_use_data_uc06\nparticipation p_production_uc02 \"\" from=production to=uc02\nview v_use_data_p_production_uc02 \"\" diagram=use_data element=p_production_uc02 from=v_use_data_production to=v_use_data_uc02\nparticipation p_production_uc03 \"\" from=production to=uc03\nview v_use_data_p_production_uc03 \"\" diagram=use_data element=p_production_uc03 from=v_use_data_production to=v_use_data_uc03\nparticipation p_designer_uc05 \"\" from=designer to=uc05\nview v_use_data_p_designer_uc05 \"\" diagram=use_data element=p_designer_uc05 from=v_use_data_designer to=v_use_data_uc05\ninclude include_uc02_uc03 \"\" from=uc02 to=uc03\nview v_use_data_include_uc02_uc03 \"\" diagram=use_data element=include_uc02_uc03 from=v_use_data_uc02 to=v_use_data_uc03\ninclude include_uc06_uc04 \"\" from=uc06 to=uc04\nview v_use_data_include_uc06_uc04 \"\" diagram=use_data element=include_uc06_uc04 from=v_use_data_uc06 to=v_use_data_uc04\ndiagram use_publish \"Прецеденты публикации, контроля и доступа\" type=usecase\nsystem system_publish \"ИС подготовки карточек ООО «Юкомс»\"\nview v_use_publish_system_publish \"\" diagram=use_publish element=system_publish\nview v_use_publish_manager \"\" diagram=use_publish element=manager\nactor director Директор\nview v_use_publish_director \"\" diagram=use_publish element=director\nactor ozon Ozon\nview v_use_publish_ozon \"\" diagram=use_publish element=ozon\nactor administrator Администратор\nview v_use_publish_administrator \"\" diagram=use_publish element=administrator\nusecase uc07 \"Опубликовать карточку\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc07_subject \"\" owner=uc07 system=system_publish\nview v_use_publish_uc07 \"\" diagram=use_publish element=uc07 parent=v_use_publish_system_publish\nusecase uc08 \"Уточнить статус\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc08_subject \"\" owner=uc08 system=system_publish\nview v_use_publish_uc08 \"\" diagram=use_publish element=uc08 parent=v_use_publish_system_publish\nusecase uc09 \"Получить отчёт\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc09_subject \"\" owner=uc09 system=system_publish\nview v_use_publish_uc09 \"\" diagram=use_publish element=uc09 parent=v_use_publish_system_publish\nusecase uc10 \"Управлять доступом\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc10_subject \"\" owner=uc10 system=system_publish\nview v_use_publish_uc10 \"\" diagram=use_publish element=uc10 parent=v_use_publish_system_publish\nparticipation p_publisher_uc07 \"\" from=manager to=uc07\nview v_use_publish_p_publisher_uc07 \"\" diagram=use_publish element=p_publisher_uc07 from=v_use_publish_manager to=v_use_publish_uc07\nparticipation p_publisher_uc08 \"\" from=manager to=uc08\nview v_use_publish_p_publisher_uc08 \"\" diagram=use_publish element=p_publisher_uc08 from=v_use_publish_manager to=v_use_publish_uc08\nparticipation p_publisher_uc09 \"\" from=manager to=uc09\nview v_use_publish_p_publisher_uc09 \"\" diagram=use_publish element=p_publisher_uc09 from=v_use_publish_manager to=v_use_publish_uc09\nparticipation p_director_uc09 \"\" from=director to=uc09\nview v_use_publish_p_director_uc09 \"\" diagram=use_publish element=p_director_uc09 from=v_use_publish_director to=v_use_publish_uc09\nparticipation p_ozon_uc08 \"\" from=ozon to=uc08\nview v_use_publish_p_ozon_uc08 \"\" diagram=use_publish element=p_ozon_uc08 from=v_use_publish_ozon to=v_use_publish_uc08\nparticipation p_ozon_uc07 \"\" from=ozon to=uc07\nview v_use_publish_p_ozon_uc07 \"\" diagram=use_publish element=p_ozon_uc07 from=v_use_publish_ozon to=v_use_publish_uc07\nparticipation p_admin_uc10 \"\" from=administrator to=uc10\nview v_use_publish_p_admin_uc10 \"\" diagram=use_publish element=p_admin_uc10 from=v_use_publish_administrator to=v_use_publish_uc10\ninteraction publication \"Публикация карточки и получение результата\"\ndiagram sequence \"Взаимодействие при публикации карточки\" interaction=publication type=sequence\nactor seq_manager Менеджер\nclass seq_ui Интерфейс\nclass seq_service \"Сервис публикации\"\nclass seq_repository Репозиторий\nactor seq_ozon Ozon\nlifeline ll_manager менеджер classifier=seq_manager owner=publication\nview v_sequence_ll_manager \"\" diagram=sequence element=ll_manager\nlifeline ll_ui ui classifier=seq_ui owner=publication\nview v_sequence_ll_ui \"\" diagram=sequence element=ll_ui\nlifeline ll_service svc classifier=seq_service owner=publication\nview v_sequence_ll_service \"\" diagram=sequence element=ll_service\nlifeline ll_repository repo classifier=seq_repository owner=publication\nview v_sequence_ll_repository \"\" diagram=sequence element=ll_repository\nlifeline ll_ozon ozon classifier=seq_ozon owner=publication\nview v_sequence_ll_ozon \"\" diagram=sequence element=ll_ozon\noccurrence m01_send \"\" lifeline=ll_manager order=1 owner=publication\noccurrence m01_receive \"\" lifeline=ll_ui order=2 owner=publication\nmessage m01 \"Отправить карточку\" owner=publication receive=m01_receive send=m01_send sequence=1 sort=synchCall\nview v_sequence_m01 \"\" diagram=sequence element=m01 from=v_sequence_ll_manager to=v_sequence_ll_ui\noccurrence m02_send \"\" lifeline=ll_ui order=3 owner=publication\noccurrence m02_receive \"\" lifeline=ll_service order=4 owner=publication\nmessage m02 \"Запустить публикацию\" owner=publication receive=m02_receive send=m02_send sequence=2 sort=synchCall\nview v_sequence_m02 \"\" diagram=sequence element=m02 from=v_sequence_ll_ui to=v_sequence_ll_service\noccurrence m03_send \"\" lifeline=ll_service order=5 owner=publication\noccurrence m03_receive \"\" lifeline=ll_repository order=6 owner=publication\nmessage m03 \"Сохранить попытку\" owner=publication receive=m03_receive send=m03_send sequence=3 sort=synchCall\nview v_sequence_m03 \"\" diagram=sequence element=m03 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m04_send \"\" lifeline=ll_repository order=7 owner=publication\noccurrence m04_receive \"\" lifeline=ll_service order=8 owner=publication\nmessage m04 \"Идентификатор попытки\" owner=publication receive=m04_receive send=m04_send sequence=4 sort=reply\nview v_sequence_m04 \"\" diagram=sequence element=m04 from=v_sequence_ll_repository to=v_sequence_ll_service\noccurrence m05_send \"\" lifeline=ll_service order=9 owner=publication\noccurrence m05_receive \"\" lifeline=ll_ozon order=10 owner=publication\nmessage m05 \"Передать пакет\" owner=publication receive=m05_receive send=m05_send sequence=5 sort=synchCall\nview v_sequence_m05 \"\" diagram=sequence element=m05 from=v_sequence_ll_service to=v_sequence_ll_ozon\noccurrence m06_send \"\" lifeline=ll_ozon order=11 owner=publication\noccurrence m06_receive \"\" lifeline=ll_service order=12 owner=publication\nmessage m06 \"Идентификатор обработки\" owner=publication receive=m06_receive send=m06_send sequence=6 sort=reply\nview v_sequence_m06 \"\" diagram=sequence element=m06 from=v_sequence_ll_ozon to=v_sequence_ll_service\noccurrence m07_send \"\" lifeline=ll_service order=13 owner=publication\noccurrence m07_receive \"\" lifeline=ll_repository order=14 owner=publication\nmessage m07 \"Записать идентификатор\" owner=publication receive=m07_receive send=m07_send sequence=7 sort=synchCall\nview v_sequence_m07 \"\" diagram=sequence element=m07 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m08_send \"\" lifeline=ll_service order=15 owner=publication\noccurrence m08_receive \"\" lifeline=ll_ui order=16 owner=publication\nmessage m08 \"Показать номер попытки\" owner=publication receive=m08_receive send=m08_send sequence=8 sort=reply\nview v_sequence_m08 \"\" diagram=sequence element=m08 from=v_sequence_ll_service to=v_sequence_ll_ui\noccurrence m09_send \"\" lifeline=ll_service order=17 owner=publication\noccurrence m09_receive \"\" lifeline=ll_ozon order=18 owner=publication\nmessage m09 \"Запросить результат\" owner=publication receive=m09_receive send=m09_send sequence=9 sort=synchCall\nview v_sequence_m09 \"\" diagram=sequence element=m09 from=v_sequence_ll_service to=v_sequence_ll_ozon\noccurrence m10_send \"\" lifeline=ll_ozon order=19 owner=publication\noccurrence m10_receive \"\" lifeline=ll_service order=20 owner=publication\nmessage m10 \"Статус и замечания\" owner=publication receive=m10_receive send=m10_send sequence=10 sort=reply\nview v_sequence_m10 \"\" diagram=sequence element=m10 from=v_sequence_ll_ozon to=v_sequence_ll_service\noccurrence m11_send \"\" lifeline=ll_service order=21 owner=publication\noccurrence m11_receive \"\" lifeline=ll_repository order=22 owner=publication\nmessage m11 \"Сохранить результат\" owner=publication receive=m11_receive send=m11_send sequence=11 sort=synchCall\nview v_sequence_m11 \"\" diagram=sequence element=m11 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m12_send \"\" lifeline=ll_service order=23 owner=publication\noccurrence m12_receive \"\" lifeline=ll_ui order=24 owner=publication\nmessage m12 \"Обновить статус карточки\" owner=publication receive=m12_receive send=m12_send sequence=12 sort=reply\nview v_sequence_m12 \"\" diagram=sequence element=m12 from=v_sequence_ll_service to=v_sequence_ll_ui\ndiagram components \"Компоненты системы и основные потоки\" type=component\ncomponent web Веб-интерфейс description=\"Работа менеджера, производства, дизайнера и администратора\"\nview v_components_web \"\" diagram=components element=web\ncomponent services \"Прикладные сервисы\" description=\"Версии модельного ряда, расчёты, карточки и публикации\"\nview v_components_services \"\" diagram=components element=services\ncomponent importer \"Импорт исходных данных\" description=\"Предложения поставщиков и остатки\"\nview v_components_importer \"\" diagram=components element=importer\ncomponent access \"Контроль доступа и аудит\" description=\"Пользователи, роли и события аудита\"\nview v_components_access \"\" diagram=components element=access\ncomponent repository \"Репозиторий данных\" description=\"PostgreSQL и хранилище файлов\"\nview v_components_repository \"\" diagram=components element=repository\ncomponent ozon_adapter \"Адаптер Ozon\" description=\"Передача пакета и получение статуса\"\nview v_components_ozon_adapter \"\" diagram=components element=ozon_adapter\ndependency c_web_services \"Команды и запросы\" from=web to=services\nview v_components_c_web_services \"\" diagram=components element=c_web_services from=v_components_web to=v_components_services\ndependency c_import_services \"Нормализованные данные\" from=importer to=services\nview v_components_c_import_services \"\" diagram=components element=c_import_services from=v_components_importer to=v_components_services\ndependency c_services_access \"Проверка прав\" from=services to=access\nview v_components_c_services_access \"\" diagram=components element=c_services_access from=v_components_services to=v_components_access\ndependency c_services_repo \"Чтение и запись\" from=services to=repository\nview v_components_c_services_repo \"\" diagram=components element=c_services_repo from=v_components_services to=v_components_repository\ndependency c_services_ozon \"Пакеты публикации\" from=services to=ozon_adapter\nview v_components_c_services_ozon \"\" diagram=components element=c_services_ozon from=v_components_services to=v_components_ozon_adapter\ndependency c_access_repo \"Пользователи и аудит\" from=access to=repository\nview v_components_c_access_repo \"\" diagram=components element=c_access_repo from=v_components_access to=v_components_repository\n",
-  "draft": "// Учебные UML-модели для единого отчёта по информационному менеджменту.\numl im_report_uml \"Информационная система подготовки карточек ООО «Юкомс»\"\ndiagram use_data \"Прецеденты подготовки данных и карточки\" type=usecase\nsystem system_data \"ИС подготовки карточек ООО «Юкомс»\"\nview v_use_data_system_data \"\" diagram=use_data element=system_data\nactor manager Менеджер\nview v_use_data_manager \"\" diagram=use_data element=manager\nactor production Производство\nview v_use_data_production \"\" diagram=use_data element=production\nactor designer Дизайнер\nview v_use_data_designer \"\" diagram=use_data element=designer\nusecase uc01 \"Загрузить исходные данные\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc01_subject \"\" owner=uc01 system=system_data\nview v_use_data_uc01 \"\" diagram=use_data element=uc01 parent=v_use_data_system_data\nusecase uc02 \"Подготовить модельный ряд\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc02_subject \"\" owner=uc02 system=system_data\nview v_use_data_uc02 \"\" diagram=use_data element=uc02 parent=v_use_data_system_data\nusecase uc03 \"Проверить совместимость\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc03_subject \"\" owner=uc03 system=system_data\nview v_use_data_uc03 \"\" diagram=use_data element=uc03 parent=v_use_data_system_data\nusecase uc04 \"Рассчитать цену и массу\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc04_subject \"\" owner=uc04 system=system_data\nview v_use_data_uc04 \"\" diagram=use_data element=uc04 parent=v_use_data_system_data\nusecase uc05 \"Подготовить изображения\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc05_subject \"\" owner=uc05 system=system_data\nview v_use_data_uc05 \"\" diagram=use_data element=uc05 parent=v_use_data_system_data\nusecase uc06 \"Сформировать карточку\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc06_subject \"\" owner=uc06 system=system_data\nview v_use_data_uc06 \"\" diagram=use_data element=uc06 parent=v_use_data_system_data\nparticipation p_manager_uc01 \"\" from=manager to=uc01\nview v_use_data_p_manager_uc01 \"\" diagram=use_data element=p_manager_uc01 from=v_use_data_manager to=v_use_data_uc01\nparticipation p_manager_uc04 \"\" from=manager to=uc04\nview v_use_data_p_manager_uc04 \"\" diagram=use_data element=p_manager_uc04 from=v_use_data_manager to=v_use_data_uc04\nparticipation p_manager_uc06 \"\" from=manager to=uc06\nview v_use_data_p_manager_uc06 \"\" diagram=use_data element=p_manager_uc06 from=v_use_data_manager to=v_use_data_uc06\nparticipation p_production_uc02 \"\" from=production to=uc02\nview v_use_data_p_production_uc02 \"\" diagram=use_data element=p_production_uc02 from=v_use_data_production to=v_use_data_uc02\nparticipation p_production_uc03 \"\" from=production to=uc03\nview v_use_data_p_production_uc03 \"\" diagram=use_data element=p_production_uc03 from=v_use_data_production to=v_use_data_uc03\nparticipation p_designer_uc05 \"\" from=designer to=uc05\nview v_use_data_p_designer_uc05 \"\" diagram=use_data element=p_designer_uc05 from=v_use_data_designer to=v_use_data_uc05\ninclude include_uc02_uc03 \"\" from=uc02 to=uc03\nview v_use_data_include_uc02_uc03 \"\" diagram=use_data element=include_uc02_uc03 from=v_use_data_uc02 to=v_use_data_uc03\ninclude include_uc06_uc04 \"\" from=uc06 to=uc04\nview v_use_data_include_uc06_uc04 \"\" diagram=use_data element=include_uc06_uc04 from=v_use_data_uc06 to=v_use_data_uc04\ndiagram use_publish \"Прецеденты публикации, контроля и доступа\" type=usecase\nsystem system_publish \"ИС подготовки карточек ООО «Юкомс»\"\nview v_use_publish_system_publish \"\" diagram=use_publish element=system_publish\nview v_use_publish_manager \"\" diagram=use_publish element=manager\nactor director Директор\nview v_use_publish_director \"\" diagram=use_publish element=director\nactor ozon Ozon\nview v_use_publish_ozon \"\" diagram=use_publish element=ozon\nactor administrator Администратор\nview v_use_publish_administrator \"\" diagram=use_publish element=administrator\nusecase uc07 \"Опубликовать карточку\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc07_subject \"\" owner=uc07 system=system_publish\nview v_use_publish_uc07 \"\" diagram=use_publish element=uc07 parent=v_use_publish_system_publish\nusecase uc08 \"Уточнить статус\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc08_subject \"\" owner=uc08 system=system_publish\nview v_use_publish_uc08 \"\" diagram=use_publish element=uc08 parent=v_use_publish_system_publish\nusecase uc09 \"Получить отчёт\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc09_subject \"\" owner=uc09 system=system_publish\nview v_use_publish_uc09 \"\" diagram=use_publish element=uc09 parent=v_use_publish_system_publish\nusecase uc10 \"Управлять доступом\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc10_subject \"\" owner=uc10 system=system_publish\nview v_use_publish_uc10 \"\" diagram=use_publish element=uc10 parent=v_use_publish_system_publish\nparticipation p_publisher_uc07 \"\" from=manager to=uc07\nview v_use_publish_p_publisher_uc07 \"\" diagram=use_publish element=p_publisher_uc07 from=v_use_publish_manager to=v_use_publish_uc07\nparticipation p_publisher_uc08 \"\" from=manager to=uc08\nview v_use_publish_p_publisher_uc08 \"\" diagram=use_publish element=p_publisher_uc08 from=v_use_publish_manager to=v_use_publish_uc08\nparticipation p_publisher_uc09 \"\" from=manager to=uc09\nview v_use_publish_p_publisher_uc09 \"\" diagram=use_publish element=p_publisher_uc09 from=v_use_publish_manager to=v_use_publish_uc09\nparticipation p_director_uc09 \"\" from=director to=uc09\nview v_use_publish_p_director_uc09 \"\" diagram=use_publish element=p_director_uc09 from=v_use_publish_director to=v_use_publish_uc09\nparticipation p_ozon_uc08 \"\" from=ozon to=uc08\nview v_use_publish_p_ozon_uc08 \"\" diagram=use_publish element=p_ozon_uc08 from=v_use_publish_ozon to=v_use_publish_uc08\nparticipation p_ozon_uc07 \"\" from=ozon to=uc07\nview v_use_publish_p_ozon_uc07 \"\" diagram=use_publish element=p_ozon_uc07 from=v_use_publish_ozon to=v_use_publish_uc07\nparticipation p_admin_uc10 \"\" from=administrator to=uc10\nview v_use_publish_p_admin_uc10 \"\" diagram=use_publish element=p_admin_uc10 from=v_use_publish_administrator to=v_use_publish_uc10\ninteraction publication \"Публикация карточки и получение результата\"\ndiagram sequence \"Взаимодействие при публикации карточки\" interaction=publication type=sequence\nactor seq_manager Менеджер\nclass seq_ui Интерфейс\nclass seq_service \"Сервис публикации\"\nclass seq_repository Репозиторий\nactor seq_ozon Ozon\nlifeline ll_manager менеджер classifier=seq_manager owner=publication\nview v_sequence_ll_manager \"\" diagram=sequence element=ll_manager\nlifeline ll_ui ui classifier=seq_ui owner=publication\nview v_sequence_ll_ui \"\" diagram=sequence element=ll_ui\nlifeline ll_service svc classifier=seq_service owner=publication\nview v_sequence_ll_service \"\" diagram=sequence element=ll_service\nlifeline ll_repository repo classifier=seq_repository owner=publication\nview v_sequence_ll_repository \"\" diagram=sequence element=ll_repository\nlifeline ll_ozon ozon classifier=seq_ozon owner=publication\nview v_sequence_ll_ozon \"\" diagram=sequence element=ll_ozon\noccurrence m01_send \"\" lifeline=ll_manager order=1 owner=publication\noccurrence m01_receive \"\" lifeline=ll_ui order=2 owner=publication\nmessage m01 \"Отправить карточку\" owner=publication receive=m01_receive send=m01_send sequence=1 sort=synchCall\nview v_sequence_m01 \"\" diagram=sequence element=m01 from=v_sequence_ll_manager to=v_sequence_ll_ui\noccurrence m02_send \"\" lifeline=ll_ui order=3 owner=publication\noccurrence m02_receive \"\" lifeline=ll_service order=4 owner=publication\nmessage m02 \"Запустить публикацию\" owner=publication receive=m02_receive send=m02_send sequence=2 sort=synchCall\nview v_sequence_m02 \"\" diagram=sequence element=m02 from=v_sequence_ll_ui to=v_sequence_ll_service\noccurrence m03_send \"\" lifeline=ll_service order=5 owner=publication\noccurrence m03_receive \"\" lifeline=ll_repository order=6 owner=publication\nmessage m03 \"Сохранить попытку\" owner=publication receive=m03_receive send=m03_send sequence=3 sort=synchCall\nview v_sequence_m03 \"\" diagram=sequence element=m03 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m04_send \"\" lifeline=ll_repository order=7 owner=publication\noccurrence m04_receive \"\" lifeline=ll_service order=8 owner=publication\nmessage m04 \"Идентификатор попытки\" owner=publication receive=m04_receive send=m04_send sequence=4 sort=reply\nview v_sequence_m04 \"\" diagram=sequence element=m04 from=v_sequence_ll_repository to=v_sequence_ll_service\noccurrence m05_send \"\" lifeline=ll_service order=9 owner=publication\noccurrence m05_receive \"\" lifeline=ll_ozon order=10 owner=publication\nmessage m05 \"Передать пакет\" owner=publication receive=m05_receive send=m05_send sequence=5 sort=synchCall\nview v_sequence_m05 \"\" diagram=sequence element=m05 from=v_sequence_ll_service to=v_sequence_ll_ozon\noccurrence m06_send \"\" lifeline=ll_ozon order=11 owner=publication\noccurrence m06_receive \"\" lifeline=ll_service order=12 owner=publication\nmessage m06 \"Идентификатор обработки\" owner=publication receive=m06_receive send=m06_send sequence=6 sort=reply\nview v_sequence_m06 \"\" diagram=sequence element=m06 from=v_sequence_ll_ozon to=v_sequence_ll_service\noccurrence m07_send \"\" lifeline=ll_service order=13 owner=publication\noccurrence m07_receive \"\" lifeline=ll_repository order=14 owner=publication\nmessage m07 \"Записать идентификатор\" owner=publication receive=m07_receive send=m07_send sequence=7 sort=synchCall\nview v_sequence_m07 \"\" diagram=sequence element=m07 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m08_send \"\" lifeline=ll_service order=15 owner=publication\noccurrence m08_receive \"\" lifeline=ll_ui order=16 owner=publication\nmessage m08 \"Показать номер попытки\" owner=publication receive=m08_receive send=m08_send sequence=8 sort=reply\nview v_sequence_m08 \"\" diagram=sequence element=m08 from=v_sequence_ll_service to=v_sequence_ll_ui\noccurrence m09_send \"\" lifeline=ll_service order=17 owner=publication\noccurrence m09_receive \"\" lifeline=ll_ozon order=18 owner=publication\nmessage m09 \"Запросить результат\" owner=publication receive=m09_receive send=m09_send sequence=9 sort=synchCall\nview v_sequence_m09 \"\" diagram=sequence element=m09 from=v_sequence_ll_service to=v_sequence_ll_ozon\noccurrence m10_send \"\" lifeline=ll_ozon order=19 owner=publication\noccurrence m10_receive \"\" lifeline=ll_service order=20 owner=publication\nmessage m10 \"Статус и замечания\" owner=publication receive=m10_receive send=m10_send sequence=10 sort=reply\nview v_sequence_m10 \"\" diagram=sequence element=m10 from=v_sequence_ll_ozon to=v_sequence_ll_service\noccurrence m11_send \"\" lifeline=ll_service order=21 owner=publication\noccurrence m11_receive \"\" lifeline=ll_repository order=22 owner=publication\nmessage m11 \"Сохранить результат\" owner=publication receive=m11_receive send=m11_send sequence=11 sort=synchCall\nview v_sequence_m11 \"\" diagram=sequence element=m11 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m12_send \"\" lifeline=ll_service order=23 owner=publication\noccurrence m12_receive \"\" lifeline=ll_ui order=24 owner=publication\nmessage m12 \"Обновить статус карточки\" owner=publication receive=m12_receive send=m12_send sequence=12 sort=reply\nview v_sequence_m12 \"\" diagram=sequence element=m12 from=v_sequence_ll_service to=v_sequence_ll_ui\ndiagram components \"Компоненты системы и основные потоки\" type=component\ncomponent web Веб-интерфейс description=\"Работа менеджера, производства, дизайнера и администратора\"\nview v_components_web \"\" diagram=components element=web\ncomponent services \"Прикладные сервисы\" description=\"Версии модельного ряда, расчёты, карточки и публикации\"\nview v_components_services \"\" diagram=components element=services\ncomponent importer \"Импорт исходных данных\" description=\"Предложения поставщиков и остатки\"\nview v_components_importer \"\" diagram=components element=importer\ncomponent access \"Контроль доступа и аудит\" description=\"Пользователи, роли и события аудита\"\nview v_components_access \"\" diagram=components element=access\ncomponent repository \"Репозиторий данных\" description=\"PostgreSQL и хранилище файлов\"\nview v_components_repository \"\" diagram=components element=repository\ncomponent ozon_adapter \"Адаптер Ozon\" description=\"Передача пакета и получение статуса\"\nview v_components_ozon_adapter \"\" diagram=components element=ozon_adapter\ndependency c_web_services \"Команды и запросы\" from=web to=services\nview v_components_c_web_services \"\" diagram=components element=c_web_services from=v_components_web to=v_components_services\ndependency c_import_services \"Нормализованные данные\" from=importer to=services\nview v_components_c_import_services \"\" diagram=components element=c_import_services from=v_components_importer to=v_components_services\ndependency c_services_access \"Проверка прав\" from=services to=access\nview v_components_c_services_access \"\" diagram=components element=c_services_access from=v_components_services to=v_components_access\ndependency c_services_repo \"Чтение и запись\" from=services to=repository\nview v_components_c_services_repo \"\" diagram=components element=c_services_repo from=v_components_services to=v_components_repository\ndependency c_services_ozon \"Пакеты публикации\" from=services to=ozon_adapter\nview v_components_c_services_ozon \"\" diagram=components element=c_services_ozon from=v_components_services to=v_components_ozon_adapter\ndependency c_access_repo \"Пользователи и аудит\" from=access to=repository\nview v_components_c_access_repo \"\" diagram=components element=c_access_repo from=v_components_access to=v_components_repository\n",
+  "source": "uml im_report_uml \"Информационная система подготовки карточек ООО «Юкомс»\"\ndiagram usecase \"Варианты использования ИС подготовки карточек\" type=usecase\nsystem system \"ИС подготовки карточек ООО «Юкомс»\"\nview v_usecase_system \"\" diagram=usecase element=system\nactor manager Менеджер\nview v_usecase_manager \"\" diagram=usecase element=manager\nactor production Производство\nview v_usecase_production \"\" diagram=usecase element=production\nactor designer Дизайнер\nview v_usecase_designer \"\" diagram=usecase element=designer\nactor director Директор\nview v_usecase_director \"\" diagram=usecase element=director\nactor administrator Администратор\nview v_usecase_administrator \"\" diagram=usecase element=administrator\nactor ozon Ozon\nview v_usecase_ozon \"\" diagram=usecase element=ozon\nusecase uc01 \"Загрузить исходные данные\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc01_subject \"\" owner=uc01 system=system\nview v_usecase_uc01 \"\" diagram=usecase element=uc01 parent=v_usecase_system\nusecase uc02 \"Подготовить модельный ряд\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc02_subject \"\" owner=uc02 system=system\nview v_usecase_uc02 \"\" diagram=usecase element=uc02 parent=v_usecase_system\nusecase uc03 \"Проверить совместимость\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc03_subject \"\" owner=uc03 system=system\nview v_usecase_uc03 \"\" diagram=usecase element=uc03 parent=v_usecase_system\nusecase uc04 \"Рассчитать цену и массу\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc04_subject \"\" owner=uc04 system=system\nview v_usecase_uc04 \"\" diagram=usecase element=uc04 parent=v_usecase_system\nusecase uc05 \"Подготовить изображения\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc05_subject \"\" owner=uc05 system=system\nview v_usecase_uc05 \"\" diagram=usecase element=uc05 parent=v_usecase_system\nusecase uc06 \"Сформировать карточку\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc06_subject \"\" owner=uc06 system=system\nview v_usecase_uc06 \"\" diagram=usecase element=uc06 parent=v_usecase_system\nusecase uc07 \"Опубликовать карточку\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc07_subject \"\" owner=uc07 system=system\nview v_usecase_uc07 \"\" diagram=usecase element=uc07 parent=v_usecase_system\nusecase uc08 \"Уточнить статус\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc08_subject \"\" owner=uc08 system=system\nview v_usecase_uc08 \"\" diagram=usecase element=uc08 parent=v_usecase_system\nusecase uc09 \"Получить отчёт\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc09_subject \"\" owner=uc09 system=system\nview v_usecase_uc09 \"\" diagram=usecase element=uc09 parent=v_usecase_system\nusecase uc10 \"Управлять доступом\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc10_subject \"\" owner=uc10 system=system\nview v_usecase_uc10 \"\" diagram=usecase element=uc10 parent=v_usecase_system\nparticipation p_manager_uc01 \"\" from=manager to=uc01\nview v_usecase_p_manager_uc01 \"\" diagram=usecase element=p_manager_uc01 from=v_usecase_manager to=v_usecase_uc01\nparticipation p_manager_uc04 \"\" from=manager to=uc04\nview v_usecase_p_manager_uc04 \"\" diagram=usecase element=p_manager_uc04 from=v_usecase_manager to=v_usecase_uc04\nparticipation p_manager_uc06 \"\" from=manager to=uc06\nview v_usecase_p_manager_uc06 \"\" diagram=usecase element=p_manager_uc06 from=v_usecase_manager to=v_usecase_uc06\nparticipation p_production_uc02 \"\" from=production to=uc02\nview v_usecase_p_production_uc02 \"\" diagram=usecase element=p_production_uc02 from=v_usecase_production to=v_usecase_uc02\nparticipation p_production_uc03 \"\" from=production to=uc03\nview v_usecase_p_production_uc03 \"\" diagram=usecase element=p_production_uc03 from=v_usecase_production to=v_usecase_uc03\nparticipation p_designer_uc05 \"\" from=designer to=uc05\nview v_usecase_p_designer_uc05 \"\" diagram=usecase element=p_designer_uc05 from=v_usecase_designer to=v_usecase_uc05\ninclude include_uc02_uc03 \"\" from=uc02 to=uc03\nview v_usecase_include_uc02_uc03 \"\" diagram=usecase element=include_uc02_uc03 from=v_usecase_uc02 to=v_usecase_uc03\ninclude include_uc06_uc04 \"\" from=uc06 to=uc04\nview v_usecase_include_uc06_uc04 \"\" diagram=usecase element=include_uc06_uc04 from=v_usecase_uc06 to=v_usecase_uc04\nparticipation p_publisher_uc07 \"\" from=manager to=uc07\nview v_usecase_p_publisher_uc07 \"\" diagram=usecase element=p_publisher_uc07 from=v_usecase_manager to=v_usecase_uc07\nparticipation p_publisher_uc08 \"\" from=manager to=uc08\nview v_usecase_p_publisher_uc08 \"\" diagram=usecase element=p_publisher_uc08 from=v_usecase_manager to=v_usecase_uc08\nparticipation p_publisher_uc09 \"\" from=manager to=uc09\nview v_usecase_p_publisher_uc09 \"\" diagram=usecase element=p_publisher_uc09 from=v_usecase_manager to=v_usecase_uc09\nparticipation p_director_uc09 \"\" from=director to=uc09\nview v_usecase_p_director_uc09 \"\" diagram=usecase element=p_director_uc09 from=v_usecase_director to=v_usecase_uc09\nparticipation p_ozon_uc08 \"\" from=ozon to=uc08\nview v_usecase_p_ozon_uc08 \"\" diagram=usecase element=p_ozon_uc08 from=v_usecase_ozon to=v_usecase_uc08\nparticipation p_ozon_uc07 \"\" from=ozon to=uc07\nview v_usecase_p_ozon_uc07 \"\" diagram=usecase element=p_ozon_uc07 from=v_usecase_ozon to=v_usecase_uc07\nparticipation p_admin_uc10 \"\" from=administrator to=uc10\nview v_usecase_p_admin_uc10 \"\" diagram=usecase element=p_admin_uc10 from=v_usecase_administrator to=v_usecase_uc10\ninteraction publication \"Публикация карточки и получение результата\"\ndiagram sequence \"Взаимодействие при публикации карточки\" description=\"Внутри нашей ИС: ui, svc, repo. Менеджер и Ozon — внешние участники взаимодействия.\" interaction=publication type=sequence\nactor seq_manager Менеджер\nclass seq_ui Интерфейс description=\" Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nclass seq_service \"Сервис публикации\" description=\" Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nclass seq_repository Репозиторий description=\" Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nactor seq_ozon Ozon description=\"Внешняя система; не входит в разрабатываемую ИС.\"\nlifeline ll_manager менеджер classifier=seq_manager owner=publication\nview v_sequence_ll_manager \"\" diagram=sequence element=ll_manager\nlifeline ll_ui ui classifier=seq_ui owner=publication\nview v_sequence_ll_ui \"\" diagram=sequence element=ll_ui\nlifeline ll_service svc classifier=seq_service owner=publication\nview v_sequence_ll_service \"\" diagram=sequence element=ll_service\nlifeline ll_repository repo classifier=seq_repository owner=publication\nview v_sequence_ll_repository \"\" diagram=sequence element=ll_repository\nlifeline ll_ozon ozon classifier=seq_ozon owner=publication\nview v_sequence_ll_ozon \"\" diagram=sequence element=ll_ozon\noccurrence m01_send \"\" lifeline=ll_manager order=10 owner=publication\noccurrence m01_receive \"\" lifeline=ll_ui order=20 owner=publication\nmessage m01 \"Отправить карточку\" owner=publication receive=m01_receive send=m01_send sequence=1 sort=synchCall\nview v_sequence_m01 \"\" diagram=sequence element=m01 from=v_sequence_ll_manager to=v_sequence_ll_ui\noccurrence m02_send \"\" lifeline=ll_ui order=30 owner=publication\noccurrence m02_receive \"\" lifeline=ll_service order=40 owner=publication\nmessage m02 \"Запустить публикацию\" owner=publication receive=m02_receive send=m02_send sequence=2 sort=synchCall\nview v_sequence_m02 \"\" diagram=sequence element=m02 from=v_sequence_ll_ui to=v_sequence_ll_service\noccurrence m03_send \"\" lifeline=ll_service order=50 owner=publication\noccurrence m03_receive \"\" lifeline=ll_repository order=60 owner=publication\nmessage m03 \"Сохранить попытку\" owner=publication receive=m03_receive send=m03_send sequence=3 sort=synchCall\nview v_sequence_m03 \"\" diagram=sequence element=m03 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m04_send \"\" lifeline=ll_repository order=70 owner=publication\noccurrence m04_receive \"\" lifeline=ll_service order=80 owner=publication\nmessage m04 \"Идентификатор попытки\" owner=publication receive=m04_receive send=m04_send sequence=4 sort=reply\nview v_sequence_m04 \"\" diagram=sequence element=m04 from=v_sequence_ll_repository to=v_sequence_ll_service\noccurrence m05_send \"\" lifeline=ll_service order=90 owner=publication\noccurrence m05_receive \"\" lifeline=ll_ozon order=100 owner=publication\nmessage m05 \"Передать пакет\" owner=publication receive=m05_receive send=m05_send sequence=5 sort=synchCall\nview v_sequence_m05 \"\" diagram=sequence element=m05 from=v_sequence_ll_service to=v_sequence_ll_ozon\noccurrence m06_send \"\" lifeline=ll_ozon order=110 owner=publication\noccurrence m06_receive \"\" lifeline=ll_service order=120 owner=publication\nmessage m06 \"Идентификатор обработки\" owner=publication receive=m06_receive send=m06_send sequence=6 sort=reply\nview v_sequence_m06 \"\" diagram=sequence element=m06 from=v_sequence_ll_ozon to=v_sequence_ll_service\noccurrence m07_send \"\" lifeline=ll_service order=130 owner=publication\noccurrence m07_receive \"\" lifeline=ll_repository order=140 owner=publication\nmessage m07 \"Записать идентификатор\" owner=publication receive=m07_receive send=m07_send sequence=7 sort=synchCall\nview v_sequence_m07 \"\" diagram=sequence element=m07 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m08_send \"\" lifeline=ll_service order=150 owner=publication\noccurrence m08_receive \"\" lifeline=ll_ui order=160 owner=publication\nmessage m08 \"Показать номер попытки\" owner=publication receive=m08_receive send=m08_send sequence=8 sort=reply\nview v_sequence_m08 \"\" diagram=sequence element=m08 from=v_sequence_ll_service to=v_sequence_ll_ui\noccurrence m09_send \"\" lifeline=ll_service order=170 owner=publication\noccurrence m09_receive \"\" lifeline=ll_ozon order=180 owner=publication\nmessage m09 \"Запросить результат\" owner=publication receive=m09_receive send=m09_send sequence=9 sort=synchCall\nview v_sequence_m09 \"\" diagram=sequence element=m09 from=v_sequence_ll_service to=v_sequence_ll_ozon\noccurrence m10_send \"\" lifeline=ll_ozon order=190 owner=publication\noccurrence m10_receive \"\" lifeline=ll_service order=200 owner=publication\nmessage m10 \"Статус и замечания\" owner=publication receive=m10_receive send=m10_send sequence=10 sort=reply\nview v_sequence_m10 \"\" diagram=sequence element=m10 from=v_sequence_ll_ozon to=v_sequence_ll_service\noccurrence m11_send \"\" lifeline=ll_service order=210 owner=publication\noccurrence m11_receive \"\" lifeline=ll_repository order=220 owner=publication\nmessage m11 \"Сохранить результат\" owner=publication receive=m11_receive send=m11_send sequence=11 sort=synchCall\nview v_sequence_m11 \"\" diagram=sequence element=m11 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m12_send \"\" lifeline=ll_service order=230 owner=publication\noccurrence m12_receive \"\" lifeline=ll_ui order=240 owner=publication\nmessage m12 \"Обновить статус карточки\" owner=publication receive=m12_receive send=m12_send sequence=12 sort=reply\nview v_sequence_m12 \"\" diagram=sequence element=m12 from=v_sequence_ll_service to=v_sequence_ll_ui\noccurrence exec_manager_finish \"\" lifeline=ll_manager order=15 owner=publication\nexecution exec_manager \"\" finish=exec_manager_finish lifeline=ll_manager owner=publication start=m01_send\nview v_sequence_exec_manager \"\" diagram=sequence element=exec_manager\nexecution exec_ui_publish \"\" finish=m08_receive lifeline=ll_ui owner=publication start=m01_receive\nview v_sequence_exec_ui_publish \"\" diagram=sequence element=exec_ui_publish\nexecution exec_service_publish \"\" finish=m08_send lifeline=ll_service owner=publication start=m02_receive\nview v_sequence_exec_service_publish \"\" diagram=sequence element=exec_service_publish\nexecution exec_repository_attempt \"\" finish=m04_send lifeline=ll_repository owner=publication start=m03_receive\nview v_sequence_exec_repository_attempt \"\" diagram=sequence element=exec_repository_attempt\nexecution exec_ozon_submit \"\" finish=m06_send lifeline=ll_ozon owner=publication start=m05_receive\nview v_sequence_exec_ozon_submit \"\" diagram=sequence element=exec_ozon_submit\noccurrence exec_repository_id_finish \"\" lifeline=ll_repository order=145 owner=publication\nexecution exec_repository_id \"\" finish=exec_repository_id_finish lifeline=ll_repository owner=publication start=m07_receive\nview v_sequence_exec_repository_id \"\" diagram=sequence element=exec_repository_id\nexecution exec_service_status \"\" finish=m12_send lifeline=ll_service owner=publication start=m09_send\nview v_sequence_exec_service_status \"\" diagram=sequence element=exec_service_status\nexecution exec_ozon_status \"\" finish=m10_send lifeline=ll_ozon owner=publication start=m09_receive\nview v_sequence_exec_ozon_status \"\" diagram=sequence element=exec_ozon_status\noccurrence exec_repository_result_finish \"\" lifeline=ll_repository order=225 owner=publication\nexecution exec_repository_result \"\" finish=exec_repository_result_finish lifeline=ll_repository owner=publication start=m11_receive\nview v_sequence_exec_repository_result \"\" diagram=sequence element=exec_repository_result\noccurrence exec_ui_status_finish \"\" lifeline=ll_ui order=245 owner=publication\nexecution exec_ui_status \"\" finish=exec_ui_status_finish lifeline=ll_ui owner=publication start=m12_receive\nview v_sequence_exec_ui_status \"\" diagram=sequence element=exec_ui_status\ndiagram components \"Компоненты системы и основные потоки\" description=\"Наши шесть компонентов находятся внутри границы ИС; Ozon — снаружи.\" type=component\ncomponent web Веб-интерфейс description=\"Работа менеджера, производства, дизайнера и администратора Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_web \"\" diagram=components element=web\ncomponent services \"Прикладные сервисы\" description=\"Версии модельного ряда, расчёты, карточки и публикации Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_services \"\" diagram=components element=services\ncomponent importer \"Импорт исходных данных\" description=\"Предложения поставщиков и остатки Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_importer \"\" diagram=components element=importer\ncomponent access \"Контроль доступа и аудит\" description=\"Пользователи, роли и события аудита Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_access \"\" diagram=components element=access\ncomponent repository \"Репозиторий данных\" description=\"PostgreSQL и хранилище файлов Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_repository \"\" diagram=components element=repository\ncomponent ozon_adapter \"Адаптер Ozon\" description=\"Передача пакета и получение статуса Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_ozon_adapter \"\" diagram=components element=ozon_adapter\ndependency c_web_services \"Команды и запросы\" from=web to=services\nview v_components_c_web_services \"\" diagram=components element=c_web_services from=v_components_web to=v_components_services\ndependency c_import_services \"Нормализованные данные\" from=importer to=services\nview v_components_c_import_services \"\" diagram=components element=c_import_services from=v_components_importer to=v_components_services\ndependency c_services_access \"Проверка прав\" from=services to=access\nview v_components_c_services_access \"\" diagram=components element=c_services_access from=v_components_services to=v_components_access\ndependency c_services_repo \"Чтение и запись\" from=services to=repository\nview v_components_c_services_repo \"\" diagram=components element=c_services_repo from=v_components_services to=v_components_repository\ndependency c_services_ozon \"Пакеты публикации\" from=services to=ozon_adapter\nview v_components_c_services_ozon \"\" diagram=components element=c_services_ozon from=v_components_services to=v_components_ozon_adapter\ndependency c_access_repo \"Пользователи и аудит\" from=access to=repository\nview v_components_c_access_repo \"\" diagram=components element=c_access_repo from=v_components_access to=v_components_repository\ncomponent external_ozon \"Ozon\\n(внешняя система)\" description=\"Внешняя платформа; не входит в состав нашей ИС.\"\nview v_components_external_ozon \"\" diagram=components element=external_ozon\ndependency c_adapter_external \"API: пакеты и статусы\" from=ozon_adapter to=external_ozon\nview v_components_c_adapter_external \"\" diagram=components element=c_adapter_external from=v_components_ozon_adapter to=v_components_external_ozon\n",
+  "draft": "uml im_report_uml \"Информационная система подготовки карточек ООО «Юкомс»\"\ndiagram usecase \"Варианты использования ИС подготовки карточек\" type=usecase\nsystem system \"ИС подготовки карточек ООО «Юкомс»\"\nview v_usecase_system \"\" diagram=usecase element=system\nactor manager Менеджер\nview v_usecase_manager \"\" diagram=usecase element=manager\nactor production Производство\nview v_usecase_production \"\" diagram=usecase element=production\nactor designer Дизайнер\nview v_usecase_designer \"\" diagram=usecase element=designer\nactor director Директор\nview v_usecase_director \"\" diagram=usecase element=director\nactor administrator Администратор\nview v_usecase_administrator \"\" diagram=usecase element=administrator\nactor ozon Ozon\nview v_usecase_ozon \"\" diagram=usecase element=ozon\nusecase uc01 \"Загрузить исходные данные\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc01_subject \"\" owner=uc01 system=system\nview v_usecase_uc01 \"\" diagram=usecase element=uc01 parent=v_usecase_system\nusecase uc02 \"Подготовить модельный ряд\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc02_subject \"\" owner=uc02 system=system\nview v_usecase_uc02 \"\" diagram=usecase element=uc02 parent=v_usecase_system\nusecase uc03 \"Проверить совместимость\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc03_subject \"\" owner=uc03 system=system\nview v_usecase_uc03 \"\" diagram=usecase element=uc03 parent=v_usecase_system\nusecase uc04 \"Рассчитать цену и массу\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc04_subject \"\" owner=uc04 system=system\nview v_usecase_uc04 \"\" diagram=usecase element=uc04 parent=v_usecase_system\nusecase uc05 \"Подготовить изображения\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc05_subject \"\" owner=uc05 system=system\nview v_usecase_uc05 \"\" diagram=usecase element=uc05 parent=v_usecase_system\nusecase uc06 \"Сформировать карточку\" postcondition=\"Результат сохранён в версии карточки\" precondition=\"Пользователь имеет право выполнить действие\"\nsubject uc06_subject \"\" owner=uc06 system=system\nview v_usecase_uc06 \"\" diagram=usecase element=uc06 parent=v_usecase_system\nusecase uc07 \"Опубликовать карточку\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc07_subject \"\" owner=uc07 system=system\nview v_usecase_uc07 \"\" diagram=usecase element=uc07 parent=v_usecase_system\nusecase uc08 \"Уточнить статус\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc08_subject \"\" owner=uc08 system=system\nview v_usecase_uc08 \"\" diagram=usecase element=uc08 parent=v_usecase_system\nusecase uc09 \"Получить отчёт\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc09_subject \"\" owner=uc09 system=system\nview v_usecase_uc09 \"\" diagram=usecase element=uc09 parent=v_usecase_system\nusecase uc10 \"Управлять доступом\" postcondition=\"Результат операции зафиксирован\" precondition=\"Пользователь аутентифицирован\"\nsubject uc10_subject \"\" owner=uc10 system=system\nview v_usecase_uc10 \"\" diagram=usecase element=uc10 parent=v_usecase_system\nparticipation p_manager_uc01 \"\" from=manager to=uc01\nview v_usecase_p_manager_uc01 \"\" diagram=usecase element=p_manager_uc01 from=v_usecase_manager to=v_usecase_uc01\nparticipation p_manager_uc04 \"\" from=manager to=uc04\nview v_usecase_p_manager_uc04 \"\" diagram=usecase element=p_manager_uc04 from=v_usecase_manager to=v_usecase_uc04\nparticipation p_manager_uc06 \"\" from=manager to=uc06\nview v_usecase_p_manager_uc06 \"\" diagram=usecase element=p_manager_uc06 from=v_usecase_manager to=v_usecase_uc06\nparticipation p_production_uc02 \"\" from=production to=uc02\nview v_usecase_p_production_uc02 \"\" diagram=usecase element=p_production_uc02 from=v_usecase_production to=v_usecase_uc02\nparticipation p_production_uc03 \"\" from=production to=uc03\nview v_usecase_p_production_uc03 \"\" diagram=usecase element=p_production_uc03 from=v_usecase_production to=v_usecase_uc03\nparticipation p_designer_uc05 \"\" from=designer to=uc05\nview v_usecase_p_designer_uc05 \"\" diagram=usecase element=p_designer_uc05 from=v_usecase_designer to=v_usecase_uc05\ninclude include_uc02_uc03 \"\" from=uc02 to=uc03\nview v_usecase_include_uc02_uc03 \"\" diagram=usecase element=include_uc02_uc03 from=v_usecase_uc02 to=v_usecase_uc03\ninclude include_uc06_uc04 \"\" from=uc06 to=uc04\nview v_usecase_include_uc06_uc04 \"\" diagram=usecase element=include_uc06_uc04 from=v_usecase_uc06 to=v_usecase_uc04\nparticipation p_publisher_uc07 \"\" from=manager to=uc07\nview v_usecase_p_publisher_uc07 \"\" diagram=usecase element=p_publisher_uc07 from=v_usecase_manager to=v_usecase_uc07\nparticipation p_publisher_uc08 \"\" from=manager to=uc08\nview v_usecase_p_publisher_uc08 \"\" diagram=usecase element=p_publisher_uc08 from=v_usecase_manager to=v_usecase_uc08\nparticipation p_publisher_uc09 \"\" from=manager to=uc09\nview v_usecase_p_publisher_uc09 \"\" diagram=usecase element=p_publisher_uc09 from=v_usecase_manager to=v_usecase_uc09\nparticipation p_director_uc09 \"\" from=director to=uc09\nview v_usecase_p_director_uc09 \"\" diagram=usecase element=p_director_uc09 from=v_usecase_director to=v_usecase_uc09\nparticipation p_ozon_uc08 \"\" from=ozon to=uc08\nview v_usecase_p_ozon_uc08 \"\" diagram=usecase element=p_ozon_uc08 from=v_usecase_ozon to=v_usecase_uc08\nparticipation p_ozon_uc07 \"\" from=ozon to=uc07\nview v_usecase_p_ozon_uc07 \"\" diagram=usecase element=p_ozon_uc07 from=v_usecase_ozon to=v_usecase_uc07\nparticipation p_admin_uc10 \"\" from=administrator to=uc10\nview v_usecase_p_admin_uc10 \"\" diagram=usecase element=p_admin_uc10 from=v_usecase_administrator to=v_usecase_uc10\ninteraction publication \"Публикация карточки и получение результата\"\ndiagram sequence \"Взаимодействие при публикации карточки\" description=\"Внутри нашей ИС: ui, svc, repo. Менеджер и Ozon — внешние участники взаимодействия.\" interaction=publication type=sequence\nactor seq_manager Менеджер\nclass seq_ui Интерфейс description=\" Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nclass seq_service \"Сервис публикации\" description=\" Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nclass seq_repository Репозиторий description=\" Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nactor seq_ozon Ozon description=\"Внешняя система; не входит в разрабатываемую ИС.\"\nlifeline ll_manager менеджер classifier=seq_manager owner=publication\nview v_sequence_ll_manager \"\" diagram=sequence element=ll_manager\nlifeline ll_ui ui classifier=seq_ui owner=publication\nview v_sequence_ll_ui \"\" diagram=sequence element=ll_ui\nlifeline ll_service svc classifier=seq_service owner=publication\nview v_sequence_ll_service \"\" diagram=sequence element=ll_service\nlifeline ll_repository repo classifier=seq_repository owner=publication\nview v_sequence_ll_repository \"\" diagram=sequence element=ll_repository\nlifeline ll_ozon ozon classifier=seq_ozon owner=publication\nview v_sequence_ll_ozon \"\" diagram=sequence element=ll_ozon\noccurrence m01_send \"\" lifeline=ll_manager order=10 owner=publication\noccurrence m01_receive \"\" lifeline=ll_ui order=20 owner=publication\nmessage m01 \"Отправить карточку\" owner=publication receive=m01_receive send=m01_send sequence=1 sort=synchCall\nview v_sequence_m01 \"\" diagram=sequence element=m01 from=v_sequence_ll_manager to=v_sequence_ll_ui\noccurrence m02_send \"\" lifeline=ll_ui order=30 owner=publication\noccurrence m02_receive \"\" lifeline=ll_service order=40 owner=publication\nmessage m02 \"Запустить публикацию\" owner=publication receive=m02_receive send=m02_send sequence=2 sort=synchCall\nview v_sequence_m02 \"\" diagram=sequence element=m02 from=v_sequence_ll_ui to=v_sequence_ll_service\noccurrence m03_send \"\" lifeline=ll_service order=50 owner=publication\noccurrence m03_receive \"\" lifeline=ll_repository order=60 owner=publication\nmessage m03 \"Сохранить попытку\" owner=publication receive=m03_receive send=m03_send sequence=3 sort=synchCall\nview v_sequence_m03 \"\" diagram=sequence element=m03 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m04_send \"\" lifeline=ll_repository order=70 owner=publication\noccurrence m04_receive \"\" lifeline=ll_service order=80 owner=publication\nmessage m04 \"Идентификатор попытки\" owner=publication receive=m04_receive send=m04_send sequence=4 sort=reply\nview v_sequence_m04 \"\" diagram=sequence element=m04 from=v_sequence_ll_repository to=v_sequence_ll_service\noccurrence m05_send \"\" lifeline=ll_service order=90 owner=publication\noccurrence m05_receive \"\" lifeline=ll_ozon order=100 owner=publication\nmessage m05 \"Передать пакет\" owner=publication receive=m05_receive send=m05_send sequence=5 sort=synchCall\nview v_sequence_m05 \"\" diagram=sequence element=m05 from=v_sequence_ll_service to=v_sequence_ll_ozon\noccurrence m06_send \"\" lifeline=ll_ozon order=110 owner=publication\noccurrence m06_receive \"\" lifeline=ll_service order=120 owner=publication\nmessage m06 \"Идентификатор обработки\" owner=publication receive=m06_receive send=m06_send sequence=6 sort=reply\nview v_sequence_m06 \"\" diagram=sequence element=m06 from=v_sequence_ll_ozon to=v_sequence_ll_service\noccurrence m07_send \"\" lifeline=ll_service order=130 owner=publication\noccurrence m07_receive \"\" lifeline=ll_repository order=140 owner=publication\nmessage m07 \"Записать идентификатор\" owner=publication receive=m07_receive send=m07_send sequence=7 sort=synchCall\nview v_sequence_m07 \"\" diagram=sequence element=m07 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m08_send \"\" lifeline=ll_service order=150 owner=publication\noccurrence m08_receive \"\" lifeline=ll_ui order=160 owner=publication\nmessage m08 \"Показать номер попытки\" owner=publication receive=m08_receive send=m08_send sequence=8 sort=reply\nview v_sequence_m08 \"\" diagram=sequence element=m08 from=v_sequence_ll_service to=v_sequence_ll_ui\noccurrence m09_send \"\" lifeline=ll_service order=170 owner=publication\noccurrence m09_receive \"\" lifeline=ll_ozon order=180 owner=publication\nmessage m09 \"Запросить результат\" owner=publication receive=m09_receive send=m09_send sequence=9 sort=synchCall\nview v_sequence_m09 \"\" diagram=sequence element=m09 from=v_sequence_ll_service to=v_sequence_ll_ozon\noccurrence m10_send \"\" lifeline=ll_ozon order=190 owner=publication\noccurrence m10_receive \"\" lifeline=ll_service order=200 owner=publication\nmessage m10 \"Статус и замечания\" owner=publication receive=m10_receive send=m10_send sequence=10 sort=reply\nview v_sequence_m10 \"\" diagram=sequence element=m10 from=v_sequence_ll_ozon to=v_sequence_ll_service\noccurrence m11_send \"\" lifeline=ll_service order=210 owner=publication\noccurrence m11_receive \"\" lifeline=ll_repository order=220 owner=publication\nmessage m11 \"Сохранить результат\" owner=publication receive=m11_receive send=m11_send sequence=11 sort=synchCall\nview v_sequence_m11 \"\" diagram=sequence element=m11 from=v_sequence_ll_service to=v_sequence_ll_repository\noccurrence m12_send \"\" lifeline=ll_service order=230 owner=publication\noccurrence m12_receive \"\" lifeline=ll_ui order=240 owner=publication\nmessage m12 \"Обновить статус карточки\" owner=publication receive=m12_receive send=m12_send sequence=12 sort=reply\nview v_sequence_m12 \"\" diagram=sequence element=m12 from=v_sequence_ll_service to=v_sequence_ll_ui\noccurrence exec_manager_finish \"\" lifeline=ll_manager order=15 owner=publication\nexecution exec_manager \"\" finish=exec_manager_finish lifeline=ll_manager owner=publication start=m01_send\nview v_sequence_exec_manager \"\" diagram=sequence element=exec_manager\nexecution exec_ui_publish \"\" finish=m08_receive lifeline=ll_ui owner=publication start=m01_receive\nview v_sequence_exec_ui_publish \"\" diagram=sequence element=exec_ui_publish\nexecution exec_service_publish \"\" finish=m08_send lifeline=ll_service owner=publication start=m02_receive\nview v_sequence_exec_service_publish \"\" diagram=sequence element=exec_service_publish\nexecution exec_repository_attempt \"\" finish=m04_send lifeline=ll_repository owner=publication start=m03_receive\nview v_sequence_exec_repository_attempt \"\" diagram=sequence element=exec_repository_attempt\nexecution exec_ozon_submit \"\" finish=m06_send lifeline=ll_ozon owner=publication start=m05_receive\nview v_sequence_exec_ozon_submit \"\" diagram=sequence element=exec_ozon_submit\noccurrence exec_repository_id_finish \"\" lifeline=ll_repository order=145 owner=publication\nexecution exec_repository_id \"\" finish=exec_repository_id_finish lifeline=ll_repository owner=publication start=m07_receive\nview v_sequence_exec_repository_id \"\" diagram=sequence element=exec_repository_id\nexecution exec_service_status \"\" finish=m12_send lifeline=ll_service owner=publication start=m09_send\nview v_sequence_exec_service_status \"\" diagram=sequence element=exec_service_status\nexecution exec_ozon_status \"\" finish=m10_send lifeline=ll_ozon owner=publication start=m09_receive\nview v_sequence_exec_ozon_status \"\" diagram=sequence element=exec_ozon_status\noccurrence exec_repository_result_finish \"\" lifeline=ll_repository order=225 owner=publication\nexecution exec_repository_result \"\" finish=exec_repository_result_finish lifeline=ll_repository owner=publication start=m11_receive\nview v_sequence_exec_repository_result \"\" diagram=sequence element=exec_repository_result\noccurrence exec_ui_status_finish \"\" lifeline=ll_ui order=245 owner=publication\nexecution exec_ui_status \"\" finish=exec_ui_status_finish lifeline=ll_ui owner=publication start=m12_receive\nview v_sequence_exec_ui_status \"\" diagram=sequence element=exec_ui_status\ndiagram components \"Компоненты системы и основные потоки\" description=\"Наши шесть компонентов находятся внутри границы ИС; Ozon — снаружи.\" type=component\ncomponent web Веб-интерфейс description=\"Работа менеджера, производства, дизайнера и администратора Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_web \"\" diagram=components element=web\ncomponent services \"Прикладные сервисы\" description=\"Версии модельного ряда, расчёты, карточки и публикации Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_services \"\" diagram=components element=services\ncomponent importer \"Импорт исходных данных\" description=\"Предложения поставщиков и остатки Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_importer \"\" diagram=components element=importer\ncomponent access \"Контроль доступа и аудит\" description=\"Пользователи, роли и события аудита Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_access \"\" diagram=components element=access\ncomponent repository \"Репозиторий данных\" description=\"PostgreSQL и хранилище файлов Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_repository \"\" diagram=components element=repository\ncomponent ozon_adapter \"Адаптер Ozon\" description=\"Передача пакета и получение статуса Входит в нашу ИС подготовки карточек ООО «Юкомс».\"\nview v_components_ozon_adapter \"\" diagram=components element=ozon_adapter\ndependency c_web_services \"Команды и запросы\" from=web to=services\nview v_components_c_web_services \"\" diagram=components element=c_web_services from=v_components_web to=v_components_services\ndependency c_import_services \"Нормализованные данные\" from=importer to=services\nview v_components_c_import_services \"\" diagram=components element=c_import_services from=v_components_importer to=v_components_services\ndependency c_services_access \"Проверка прав\" from=services to=access\nview v_components_c_services_access \"\" diagram=components element=c_services_access from=v_components_services to=v_components_access\ndependency c_services_repo \"Чтение и запись\" from=services to=repository\nview v_components_c_services_repo \"\" diagram=components element=c_services_repo from=v_components_services to=v_components_repository\ndependency c_services_ozon \"Пакеты публикации\" from=services to=ozon_adapter\nview v_components_c_services_ozon \"\" diagram=components element=c_services_ozon from=v_components_services to=v_components_ozon_adapter\ndependency c_access_repo \"Пользователи и аудит\" from=access to=repository\nview v_components_c_access_repo \"\" diagram=components element=c_access_repo from=v_components_access to=v_components_repository\ncomponent external_ozon \"Ozon\\n(внешняя система)\" description=\"Внешняя платформа; не входит в состав нашей ИС.\"\nview v_components_external_ozon \"\" diagram=components element=external_ozon\ndependency c_adapter_external \"API: пакеты и статусы\" from=ozon_adapter to=external_ozon\nview v_components_c_adapter_external \"\" diagram=components element=c_adapter_external from=v_components_ozon_adapter to=v_components_external_ozon\n",
   "layout": {
     "nodes": {
-      "v_use_data_system_data": {
-        "x": 310,
-        "y": 30,
-        "width": 900,
-        "height": 650
+      "v_usecase_system": {
+        "x": 300,
+        "y": 20,
+        "width": 1370,
+        "height": 920
       },
-      "v_use_data_manager": {
-        "x": 30,
-        "y": 150,
-        "width": 150,
-        "height": 125
-      },
-      "v_use_data_production": {
-        "x": 30,
-        "y": 430,
-        "width": 170,
-        "height": 125
-      },
-      "v_use_data_designer": {
-        "x": 1320,
-        "y": 150,
-        "width": 150,
-        "height": 125
-      },
-      "v_use_data_uc01": {
-        "x": 420,
-        "y": 130,
-        "width": 270,
-        "height": 110
-      },
-      "v_use_data_uc02": {
-        "x": 800,
-        "y": 130,
-        "width": 280,
-        "height": 110
-      },
-      "v_use_data_uc03": {
-        "x": 420,
-        "y": 320,
-        "width": 270,
-        "height": 110
-      },
-      "v_use_data_uc04": {
-        "x": 800,
-        "y": 320,
-        "width": 280,
-        "height": 110
-      },
-      "v_use_data_uc05": {
-        "x": 420,
-        "y": 510,
-        "width": 270,
-        "height": 110
-      },
-      "v_use_data_uc06": {
-        "x": 800,
-        "y": 510,
-        "width": 280,
-        "height": 110
-      },
-      "v_use_data_p_manager_uc01": {
-        "x": 580,
-        "y": 440,
-        "width": 210,
-        "height": 140
-      },
-      "v_use_data_p_manager_uc04": {
-        "x": 830,
-        "y": 440,
-        "width": 210,
-        "height": 140
-      },
-      "v_use_data_p_manager_uc06": {
-        "x": 80,
-        "y": 620,
-        "width": 210,
-        "height": 140
-      },
-      "v_use_data_p_production_uc02": {
-        "x": 330,
-        "y": 620,
-        "width": 210,
-        "height": 140
-      },
-      "v_use_data_p_production_uc03": {
-        "x": 580,
-        "y": 620,
-        "width": 210,
-        "height": 140
-      },
-      "v_use_data_p_designer_uc05": {
-        "x": 830,
-        "y": 620,
-        "width": 210,
-        "height": 140
-      },
-      "v_use_data_include_uc02_uc03": {
-        "x": 80,
-        "y": 800,
-        "width": 210,
-        "height": 140
-      },
-      "v_use_data_include_uc06_uc04": {
-        "x": 330,
-        "y": 800,
-        "width": 210,
-        "height": 140
-      },
-      "v_use_publish_system_publish": {
-        "x": 310,
-        "y": 30,
-        "width": 900,
-        "height": 650
-      },
-      "v_use_publish_manager": {
-        "x": 30,
-        "y": 150,
-        "width": 150,
-        "height": 125
-      },
-      "v_use_publish_director": {
-        "x": 30,
-        "y": 430,
-        "width": 150,
-        "height": 125
-      },
-      "v_use_publish_ozon": {
-        "x": 1320,
-        "y": 150,
-        "width": 150,
-        "height": 125
-      },
-      "v_use_publish_administrator": {
-        "x": 1300,
-        "y": 430,
+      "v_usecase_manager": {
+        "x": 20,
+        "y": 340,
         "width": 190,
-        "height": 125
+        "height": 140
       },
-      "v_use_publish_uc07": {
-        "x": 420,
-        "y": 150,
-        "width": 270,
-        "height": 110
+      "v_usecase_production": {
+        "x": 1740,
+        "y": 180,
+        "width": 190,
+        "height": 140
       },
-      "v_use_publish_uc08": {
-        "x": 800,
-        "y": 150,
-        "width": 270,
-        "height": 110
+      "v_usecase_designer": {
+        "x": 1740,
+        "y": 435,
+        "width": 190,
+        "height": 140
       },
-      "v_use_publish_uc09": {
-        "x": 420,
-        "y": 430,
-        "width": 270,
-        "height": 110
+      "v_usecase_director": {
+        "x": 1740,
+        "y": 605,
+        "width": 190,
+        "height": 140
       },
-      "v_use_publish_uc10": {
-        "x": 800,
-        "y": 430,
-        "width": 270,
-        "height": 110
+      "v_usecase_administrator": {
+        "x": 1720,
+        "y": 775,
+        "width": 230,
+        "height": 140
       },
-      "v_use_publish_p_publisher_uc07": {
+      "v_usecase_ozon": {
+        "x": 20,
+        "y": 775,
+        "width": 190,
+        "height": 140
+      },
+      "v_usecase_uc01": {
+        "x": 410,
+        "y": 95,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_uc02": {
+        "x": 1140,
+        "y": 95,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_uc03": {
+        "x": 1140,
+        "y": 270,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_uc04": {
+        "x": 410,
+        "y": 270,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_uc05": {
+        "x": 1140,
+        "y": 445,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_uc06": {
+        "x": 410,
+        "y": 445,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_uc07": {
+        "x": 410,
+        "y": 620,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_uc08": {
+        "x": 410,
+        "y": 795,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_uc09": {
+        "x": 1140,
+        "y": 620,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_uc10": {
+        "x": 1140,
+        "y": 795,
+        "width": 410,
+        "height": 120
+      },
+      "v_usecase_p_manager_uc01": {
         "x": 330,
-        "y": 440,
+        "y": 800,
         "width": 210,
         "height": 140
       },
-      "v_use_publish_p_publisher_uc08": {
+      "v_usecase_p_manager_uc04": {
         "x": 580,
-        "y": 440,
+        "y": 800,
         "width": 210,
         "height": 140
       },
-      "v_use_publish_p_publisher_uc09": {
+      "v_usecase_p_manager_uc06": {
         "x": 830,
-        "y": 440,
+        "y": 800,
         "width": 210,
         "height": 140
       },
-      "v_use_publish_p_director_uc09": {
+      "v_usecase_p_production_uc02": {
         "x": 80,
-        "y": 620,
+        "y": 980,
         "width": 210,
         "height": 140
       },
-      "v_use_publish_p_ozon_uc08": {
+      "v_usecase_p_production_uc03": {
         "x": 330,
-        "y": 620,
+        "y": 980,
         "width": 210,
         "height": 140
       },
-      "v_use_publish_p_ozon_uc07": {
+      "v_usecase_p_designer_uc05": {
         "x": 580,
-        "y": 620,
+        "y": 980,
         "width": 210,
         "height": 140
       },
-      "v_use_publish_p_admin_uc10": {
+      "v_usecase_include_uc02_uc03": {
         "x": 830,
-        "y": 620,
+        "y": 980,
+        "width": 210,
+        "height": 140
+      },
+      "v_usecase_include_uc06_uc04": {
+        "x": 80,
+        "y": 1160,
+        "width": 210,
+        "height": 140
+      },
+      "v_usecase_p_publisher_uc07": {
+        "x": 330,
+        "y": 1160,
+        "width": 210,
+        "height": 140
+      },
+      "v_usecase_p_publisher_uc08": {
+        "x": 580,
+        "y": 1160,
+        "width": 210,
+        "height": 140
+      },
+      "v_usecase_p_publisher_uc09": {
+        "x": 830,
+        "y": 1160,
+        "width": 210,
+        "height": 140
+      },
+      "v_usecase_p_director_uc09": {
+        "x": 80,
+        "y": 1340,
+        "width": 210,
+        "height": 140
+      },
+      "v_usecase_p_ozon_uc08": {
+        "x": 330,
+        "y": 1340,
+        "width": 210,
+        "height": 140
+      },
+      "v_usecase_p_ozon_uc07": {
+        "x": 580,
+        "y": 1340,
+        "width": 210,
+        "height": 140
+      },
+      "v_usecase_p_admin_uc10": {
+        "x": 830,
+        "y": 1340,
         "width": 210,
         "height": 140
       },
@@ -1924,6 +2167,66 @@
         "width": 210,
         "height": 140
       },
+      "v_sequence_exec_manager": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
+      "v_sequence_exec_ui_publish": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
+      "v_sequence_exec_service_publish": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
+      "v_sequence_exec_repository_attempt": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
+      "v_sequence_exec_ozon_submit": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
+      "v_sequence_exec_repository_id": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
+      "v_sequence_exec_service_status": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
+      "v_sequence_exec_ozon_status": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
+      "v_sequence_exec_repository_result": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
+      "v_sequence_exec_ui_status": {
+        "x": 0,
+        "y": 0,
+        "width": 14,
+        "height": 30
+      },
       "v_components_web": {
         "x": 20,
         "y": 90,
@@ -1995,102 +2298,38 @@
         "y": 440,
         "width": 210,
         "height": 140
+      },
+      "v_components_external_ozon": {
+        "x": 1480,
+        "y": 500,
+        "width": 330,
+        "height": 160
+      },
+      "v_components_c_adapter_external": {
+        "x": 0,
+        "y": 0,
+        "width": 210,
+        "height": 140
       }
     },
     "edges": {
-      "v_use_data_p_manager_uc04": {
+      "v_usecase_p_publisher_uc09": {
         "bends": [
           {
-            "x": 220,
-            "y": 110
+            "x": 250,
+            "y": 390
           },
           {
-            "x": 1140,
-            "y": 110
+            "x": 250,
+            "y": 590
           },
           {
-            "x": 1140,
-            "y": 375
-          }
-        ]
-      },
-      "v_use_data_p_manager_uc06": {
-        "bends": [
-          {
-            "x": 240,
-            "y": 470
+            "x": 1040,
+            "y": 590
           },
           {
-            "x": 740,
-            "y": 470
-          },
-          {
-            "x": 740,
-            "y": 565
-          }
-        ]
-      },
-      "v_use_data_p_production_uc02": {
-        "bends": [
-          {
-            "x": 260,
-            "y": 105
-          },
-          {
-            "x": 760,
-            "y": 105
-          },
-          {
-            "x": 760,
-            "y": 185
-          }
-        ]
-      },
-      "v_use_data_p_designer_uc05": {
-        "bends": [
-          {
-            "x": 1250,
-            "y": 485
-          },
-          {
-            "x": 750,
-            "y": 485
-          },
-          {
-            "x": 750,
-            "y": 565
-          }
-        ]
-      },
-      "v_use_publish_p_publisher_uc08": {
-        "bends": [
-          {
-            "x": 240,
-            "y": 130
-          },
-          {
-            "x": 740,
-            "y": 130
-          },
-          {
-            "x": 740,
-            "y": 205
-          }
-        ]
-      },
-      "v_use_publish_p_ozon_uc07": {
-        "bends": [
-          {
-            "x": 1250,
-            "y": 105
-          },
-          {
-            "x": 715,
-            "y": 105
-          },
-          {
-            "x": 715,
-            "y": 205
+            "x": 1040,
+            "y": 680
           }
         ]
       },

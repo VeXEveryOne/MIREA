@@ -5,37 +5,101 @@
     "source": "PPOIS1 original organisation"
   },
   {
-    "name": "ПР8_Прецеденты_данные",
-    "sheet": "use_data",
-    "nodes": 10,
-    "edges": 8
-  },
-  {
-    "name": "ПР8_Прецеденты_публикация",
-    "sheet": "use_publish",
-    "nodes": 9,
-    "edges": 7
+    "name": "ПР8_Прецеденты",
+    "sheet": "usecase",
+    "nodes": 17,
+    "edges": 15
   },
   {
     "name": "ПР10_Компоненты",
     "sheet": "components",
-    "nodes": 6,
-    "edges": 6
+    "nodes": 7,
+    "edges": 7,
+    "scope": "six internal components; external Ozon"
   },
   {
     "name": "ПР10_Развёртывание",
     "sheet": "deployment",
     "nodes": 10,
-    "edges": 4
+    "edges": 4,
+    "scope": "internal infrastructure; external Ozon"
   },
   {
     "name": "ПР9_Деятельность",
     "sheet": "activity",
     "nodes": 19,
-    "edges": 16
+    "edges": 16,
+    "scope": "systemLane is our IS"
   },
   {
     "name": "ПР9_Последовательность",
+    "scope": [
+      "ll_ui",
+      "ll_service",
+      "ll_repository"
+    ],
+    "executions": [
+      {
+        "id": "exec_manager",
+        "lane": "ll_manager",
+        "start": 175,
+        "finish": 197
+      },
+      {
+        "id": "exec_ui_publish",
+        "lane": "ll_ui",
+        "start": 175,
+        "finish": 525
+      },
+      {
+        "id": "exec_service_publish",
+        "lane": "ll_service",
+        "start": 225,
+        "finish": 525
+      },
+      {
+        "id": "exec_repository_attempt",
+        "lane": "ll_repository",
+        "start": 275,
+        "finish": 325
+      },
+      {
+        "id": "exec_ozon_submit",
+        "lane": "ll_ozon",
+        "start": 375,
+        "finish": 425
+      },
+      {
+        "id": "exec_repository_id",
+        "lane": "ll_repository",
+        "start": 475,
+        "finish": 497
+      },
+      {
+        "id": "exec_service_status",
+        "lane": "ll_service",
+        "start": 600,
+        "finish": 750
+      },
+      {
+        "id": "exec_ozon_status",
+        "lane": "ll_ozon",
+        "start": 600,
+        "finish": 650
+      },
+      {
+        "id": "exec_repository_result",
+        "lane": "ll_repository",
+        "start": 700,
+        "finish": 722
+      },
+      {
+        "id": "exec_ui_status",
+        "lane": "ll_ui",
+        "start": 750,
+        "finish": 772
+      }
+    ],
     "messages": [
       {
         "id": "m01",
@@ -138,6 +202,8 @@
   },
   {
     "name": "ПР11_Гант",
+    "start": "2026-09-28",
+    "finish": "2026-12-18",
     "horizon": 60,
     "tasks": [
       {

@@ -142,13 +142,13 @@ def revise(args):
     for lead,picture,caption in [(453,451,452),(461,459,460)]:
         section_break(doc,ps[lead]._p,'portrait')
         anchor=ps[caption]._p.getnext();section_break(doc,anchor,'landscape')
-    files={93:('ПР1_Оргструктура',26.49,12),214:('ПР4_AS_IS_context',26.49,11.5),221:('ПР4_AS_IS_decomposition',26.49,11.8),256:('ПР5_TO_BE_context',26.49,11.5),263:('ПР5_TO_BE_decomposition',26.49,11.8),350:('ПР8_Прецеденты_данные',26.49,11.8),354:('ПР8_Прецеденты_публикация',26.49,11.8),427:('ПР9_Деятельность',15.5,21.7),432:('ПР9_Последовательность',26.49,12.8),451:('ПР10_Компоненты',26.49,12.8),459:('ПР10_Развёртывание',26.49,12.8),473:('ПР11_Гант',26.49,12.8)}
+    files={93:('ПР1_Оргструктура',26.49,12),214:('ПР4_AS_IS_context',26.49,11.5),221:('ПР4_AS_IS_decomposition',26.49,11.8),256:('ПР5_TO_BE_context',26.49,11.5),263:('ПР5_TO_BE_decomposition',26.49,11.8),350:('ПР8_Прецеденты',26.49,11.8),354:('ПР8_Прецеденты',26.49,11.8),427:('ПР9_Деятельность',15.5,21.7),432:('ПР9_Последовательность',26.49,12.8),451:('ПР10_Компоненты',26.49,12.8),459:('ПР10_Развёртывание',26.49,12.8),473:('ПР11_Гант',26.49,12.8)}
     # Identify use-case pictures by captions to avoid relying on an unchecked index.
     for i in list(files):
         if i in [350,354] and not ps[i]._p.xpath('.//*[local-name()="blip"]'):del files[i]
     for i,p in enumerate(ps):
-        if p.text.startswith('Рисунок 8.1'):files[i-1]=('ПР8_Прецеденты_данные',26.49,11.8)
-        if p.text.startswith('Рисунок 8.2'):files[i-1]=('ПР8_Прецеденты_публикация',26.49,11.8)
+        if p.text.startswith('Рисунок 8.1'):files[i-1]=('ПР8_Прецеденты',26.49,11.8)
+        if p.text.startswith('Рисунок 8.2'):files[i-1]=('ПР8_Прецеденты',26.49,11.8)
     # Three introductory lines and the heading consume space above A0.
     # Leave explicit room for its two-line caption in the landscape section.
     for i in [221,263]:
@@ -265,6 +265,10 @@ def revise(args):
                     for run in cell.paragraphs[0].runs:font(run,12)
     # Titles and source metadata must not be altered by this controlled revision.
     assert title_before==[etree.tostring(n) for n in title_nodes]
+    from apply_uml_feedback import apply_uml_feedback
+    apply_uml_feedback(doc,args.figures)
+    from apply_review_feedback import apply_review_feedback
+    apply_review_feedback(doc,args.figures,args.models)
     args.output.parent.mkdir(parents=True,exist_ok=True);doc.save(args.output)
     (args.working/'revision_log.json').write_text(json.dumps({'title_preserved':True,'replaced_paragraphs':sorted(replacements),'financial_roles':role,'financial_packages':package,'total_payment':str(sum(v[0] for v in role.values())),'total_contributions':str(sum(v[1] for v in role.values()))},ensure_ascii=False,indent=2,default=str),encoding='utf-8')
     print(args.output)

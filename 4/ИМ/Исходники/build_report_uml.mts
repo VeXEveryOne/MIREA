@@ -48,32 +48,39 @@ function relation(kind: string, id: string, from: string, to: string, label = ""
   return id;
 }
 
-// Практика 8: два небольших листа вместо одной перегруженной схемы.
-add("diagram", "use_data", "Прецеденты подготовки данных и карточки", { type: "usecase" });
-add("system", "system_data", "ИС подготовки карточек ООО «Юкомс»");
-const dataSystem = view("use_data", "system_data", [310, 30, 900, 650]);
+// Практика 8: все десять прецедентов в одной границе системы.
+add("diagram", "usecase", "Варианты использования ИС подготовки карточек", { type: "usecase" });
+add("system", "system", "ИС подготовки карточек ООО «Юкомс»");
+const dataSystem = view("usecase", "system", [300, 20, 1370, 920]);
 for (const [id, label, rect] of [
-  ["manager", "Менеджер", [30, 150, 150, 125]],
-  ["production", "Производство", [30, 430, 170, 125]],
-  ["designer", "Дизайнер", [1320, 150, 150, 125]],
+  ["manager", "Менеджер", [20, 340, 190, 140]],
+  ["production", "Производство", [1740, 180, 190, 140]],
+  ["designer", "Дизайнер", [1740, 435, 190, 140]],
+  ["director", "Директор", [1740, 605, 190, 140]],
+  ["administrator", "Администратор", [1720, 775, 230, 140]],
+  ["ozon", "Ozon", [20, 775, 190, 140]],
 ] as const) {
   add("actor", id, label);
-  view("use_data", id, rect);
+  view("usecase", id, rect);
 }
 for (const [id, label, rect] of [
-  ["uc01", "Загрузить исходные данные", [420, 130, 270, 110]],
-  ["uc02", "Подготовить модельный ряд", [800, 130, 280, 110]],
-  ["uc03", "Проверить совместимость", [420, 320, 270, 110]],
-  ["uc04", "Рассчитать цену и массу", [800, 320, 280, 110]],
-  ["uc05", "Подготовить изображения", [420, 510, 270, 110]],
-  ["uc06", "Сформировать карточку", [800, 510, 280, 110]],
+  ["uc01", "Загрузить исходные данные", [410, 95, 410, 120]],
+  ["uc02", "Подготовить модельный ряд", [1140, 95, 410, 120]],
+  ["uc03", "Проверить совместимость", [1140, 270, 410, 120]],
+  ["uc04", "Рассчитать цену и массу", [410, 270, 410, 120]],
+  ["uc05", "Подготовить изображения", [1140, 445, 410, 120]],
+  ["uc06", "Сформировать карточку", [410, 445, 410, 120]],
+  ["uc07", "Опубликовать карточку", [410, 620, 410, 120]],
+  ["uc08", "Уточнить статус", [410, 795, 410, 120]],
+  ["uc09", "Получить отчёт", [1140, 620, 410, 120]],
+  ["uc10", "Управлять доступом", [1140, 795, 410, 120]],
 ] as const) {
   add("usecase", id, label, {
-    precondition: "Пользователь имеет право выполнить действие",
-    postcondition: "Результат сохранён в версии карточки",
+    precondition: Number(id.slice(2)) <= 6 ? "Пользователь имеет право выполнить действие" : "Пользователь аутентифицирован",
+    postcondition: Number(id.slice(2)) <= 6 ? "Результат сохранён в версии карточки" : "Результат операции зафиксирован",
   });
-  add("subject", `${id}_subject`, "", { owner: id, system: "system_data" });
-  view("use_data", id, rect, dataSystem);
+  add("subject", `${id}_subject`, "", { owner: id, system: "system" });
+  view("usecase", id, rect, dataSystem);
 }
 for (const [id, from, to] of [
   ["p_manager_uc01", "manager", "uc01"],
@@ -82,35 +89,9 @@ for (const [id, from, to] of [
   ["p_production_uc02", "production", "uc02"],
   ["p_production_uc03", "production", "uc03"],
   ["p_designer_uc05", "designer", "uc05"],
-] as const) edgeView("use_data", relation("participation", id, from, to));
-edgeView("use_data", relation("include", "include_uc02_uc03", "uc02", "uc03"));
-edgeView("use_data", relation("include", "include_uc06_uc04", "uc06", "uc04"));
-
-add("diagram", "use_publish", "Прецеденты публикации, контроля и доступа", { type: "usecase" });
-add("system", "system_publish", "ИС подготовки карточек ООО «Юкомс»");
-const publishSystem = view("use_publish", "system_publish", [310, 30, 900, 650]);
-for (const [id, label, rect] of [
-  ["manager", "Менеджер", [30, 150, 150, 125]],
-  ["director", "Директор", [30, 430, 150, 125]],
-  ["ozon", "Ozon", [1320, 150, 150, 125]],
-  ["administrator", "Администратор", [1300, 430, 190, 125]],
-] as const) {
-  if (!model.elements.some((item) => item.id === id)) add("actor", id, label);
-  view("use_publish", id, rect);
-}
-for (const [id, label, rect] of [
-  ["uc07", "Опубликовать карточку", [420, 150, 270, 110]],
-  ["uc08", "Уточнить статус", [800, 150, 270, 110]],
-  ["uc09", "Получить отчёт", [420, 430, 270, 110]],
-  ["uc10", "Управлять доступом", [800, 430, 270, 110]],
-] as const) {
-  add("usecase", id, label, {
-    precondition: "Пользователь аутентифицирован",
-    postcondition: "Результат операции зафиксирован",
-  });
-  add("subject", `${id}_subject`, "", { owner: id, system: "system_publish" });
-  view("use_publish", id, rect, publishSystem);
-}
+] as const) edgeView("usecase", relation("participation", id, from, to));
+edgeView("usecase", relation("include", "include_uc02_uc03", "uc02", "uc03"));
+edgeView("usecase", relation("include", "include_uc06_uc04", "uc06", "uc04"));
 for (const [id, from, to] of [
   ["p_publisher_uc07", "manager", "uc07"],
   ["p_publisher_uc08", "manager", "uc08"],
@@ -119,7 +100,7 @@ for (const [id, from, to] of [
   ["p_ozon_uc08", "ozon", "uc08"],
   ["p_ozon_uc07", "ozon", "uc07"],
   ["p_admin_uc10", "administrator", "uc10"],
-] as const) edgeView("use_publish", relation("participation", id, from, to));
+] as const) edgeView("usecase", relation("participation", id, from, to));
 
 // Практика 9: единый сквозной сценарий публикации и последующего опроса.
 add("interaction", "publication", "Публикация карточки и получение результата");
@@ -178,6 +159,32 @@ message("m10", "ll_ozon", "ll_service", "Статус и замечания", 10
 message("m11", "ll_service", "ll_repository", "Сохранить результат", 11);
 message("m12", "ll_service", "ll_ui", "Обновить статус карточки", 12, "reply");
 
+// Спецификации исполнения принадлежат линиям жизни и ограничены событиями.
+// Для операций без ответного сообщения добавлено локальное событие завершения.
+for (const event of model.elements.filter(e => e.kind === "occurrence")) {
+  event.properties.order = String(Number(event.properties.order) * 10);
+}
+function execution(id: string, lane: string, start: string, finish?: string) {
+  if (!finish) {
+    finish = `${id}_finish`;
+    const event = model.elements.find(e => e.id === start)!;
+    add("occurrence", finish, "", {owner: "publication", lifeline: lane,
+      order: String(Number(event.properties.order) + 5)});
+  }
+  add("execution", id, "", {owner: "publication", lifeline: lane, start, finish});
+  view("sequence", id, [0, 0, 14, 30]); // Native projection derives geometry from events.
+}
+execution("exec_manager", "ll_manager", "m01_send");
+execution("exec_ui_publish", "ll_ui", "m01_receive", "m08_receive");
+execution("exec_service_publish", "ll_service", "m02_receive", "m08_send");
+execution("exec_repository_attempt", "ll_repository", "m03_receive", "m04_send");
+execution("exec_ozon_submit", "ll_ozon", "m05_receive", "m06_send");
+execution("exec_repository_id", "ll_repository", "m07_receive");
+execution("exec_service_status", "ll_service", "m09_send", "m12_send");
+execution("exec_ozon_status", "ll_ozon", "m09_receive", "m10_send");
+execution("exec_repository_result", "ll_repository", "m11_receive");
+execution("exec_ui_status", "ll_ui", "m12_receive");
+
 // Практика 10: компоненты показаны напрямую; подпись каждой зависимости раскрывает передаваемый результат.
 add("diagram", "components", "Компоненты системы и основные потоки", { type: "component" });
 for (const [id, label, rect, description] of [
@@ -206,12 +213,7 @@ const source =
 const layout = layoutUml(model);
 Object.assign(layout.nodes, rects);
 const routes:Record<string,any[]>={
-  v_use_data_p_manager_uc04:[{x:220,y:110},{x:1140,y:110},{x:1140,y:375}],
-  v_use_data_p_manager_uc06:[{x:240,y:470},{x:740,y:470},{x:740,y:565}],
-  v_use_data_p_production_uc02:[{x:260,y:105},{x:760,y:105},{x:760,y:185}],
-  v_use_data_p_designer_uc05:[{x:1250,y:485},{x:750,y:485},{x:750,y:565}],
-  v_use_publish_p_publisher_uc08:[{x:240,y:130},{x:740,y:130},{x:740,y:205}],
-  v_use_publish_p_ozon_uc07:[{x:1250,y:105},{x:715,y:105},{x:715,y:205}],
+  v_usecase_p_publisher_uc09:[{x:250,y:390},{x:250,y:590},{x:1040,y:590},{x:1040,y:680}],
   v_components_c_services_access:[{x:400,y:340},{x:170,y:340}],
   v_components_c_services_ozon:[{x:900,y:340},{x:1140,y:340}],
 };
