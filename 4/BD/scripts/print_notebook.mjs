@@ -14,8 +14,15 @@ try {
   await page.goto(pathToFileURL(html).href,{waitUntil:'networkidle'});
   await page.emulateMedia({media:'print'});
   await page.evaluate(()=>document.fonts.ready);
+  const math=await page.evaluate(async()=>{
+    if(!window.MathJax?.startup?.promise) return 0;
+    await window.MathJax.startup.promise;
+    const errors=document.querySelectorAll('mjx-merror,[data-mjx-error]');
+    if(errors.length) throw new Error('Unrendered TeX: '+[...errors].map(e=>e.textContent).join('; '));
+    return document.querySelectorAll('mjx-container').length;
+  });
   await page.pdf({path:pdf,format:'A4',printBackground:false,
     margin:{top:'20mm',bottom:'20mm',left:'30mm',right:'15mm'},
     displayHeaderFooter:false});
-  console.log(JSON.stringify({browser:await browser.version(),pdf}));
+  console.log(JSON.stringify({browser:await browser.version(),pdf,math_expressions:math}));
 } finally {await browser.close();}

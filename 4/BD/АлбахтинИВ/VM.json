@@ -7,10 +7,10 @@
   "disk_parent": "base",
   "disk_capacity_gib": 40,
   "independent_installation": true,
-  "config_path": "D:\\VirtualBox VMs\\TIABD-Albakhtin-IV\\TIABD-Albakhtin-IV.vbox",
+  "config_path": "C:\\VirtualBox VMs\\TIABD-Albakhtin-IV\\TIABD-Albakhtin-IV.vbox",
   "resources": {
-    "vcpus": 2,
-    "ram_mib": 4096
+    "vcpus": 4,
+    "ram_mib": 8192
   },
   "network": "NAT 10.0.2.15/24 and Host-Only 192.168.56.103/24; Windows NAT forwards bound to 127.0.0.1",
   "ports": {
@@ -316,5 +316,18 @@
     "product_field_mismatches": 0,
     "komus_groups": 437,
     "independent_all_group_aggregates": "match"
+  },
+  "pr6_revision": {
+    "date": "2026-12-06",
+    "topic": "Spark text analytics: RuReviews and Literature",
+    "resources_previous": {
+      "vcpus": 2,
+      "ram_mib": 4096
+    },
+    "resources_current": {
+      "vcpus": 4,
+      "ram_mib": 8192
+    },
+    "historical_reports_keep_original_run_resources": true
   }
 }

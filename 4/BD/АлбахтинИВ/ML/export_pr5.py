@@ -7,7 +7,7 @@ sys.path.insert(0,str(BD/'scripts'))
 from export_notebook_pdf import main
 if __name__=='__main__':
     defaults=['--notebook',str(ROOT/'Practice_5.ipynb'),'--execution',str(ROOT/'results/pr5/execution.json'),
-              '--cover',str(BD/'ТИАБД_ПР5_АлбахтинИВ.pdf'),'--output',str(ROOT/'Practice_5.pdf'),
+              '--cover',str(BD/'ТИАБД_ПР5_АлбахтинИВ.pdf'),'--output',str(ROOT/'ТИАБД_ПР5_АлбахтинИВ.pdf'),
               '--work',str(BD.parents[1]/'.cache/tiabd-pr5-export')]
     for caption in ['Распределения предикторов и цели на train','Прогноз Calories и остатки на test',
                     'PR-кривые valid и матрица ошибок test','Выбор k и PCA всех тренировок']:

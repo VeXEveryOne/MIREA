@@ -17,100 +17,70 @@
     "source": "User supplied directory C:/Users/VeX/Downloads/5",
     "license": "Not specified in supplied files; raw data remain local and in the teaching VM"
   },
-  "Dry_Bean.csv": {
-    "sha256": "4c0dc65987b30c725a72e3076fe601e3cb3ea6cc2e203201d9d8e0bd57ed15e9",
-    "bytes": 2484758,
-    "columns": [
-      "Area",
-      "Perimeter",
-      "MajorAxisLength",
-      "MinorAxisLength",
-      "AspectRation",
-      "Eccentricity",
-      "ConvexArea",
-      "EquivDiameter",
-      "Extent",
-      "Solidity",
-      "roundness",
-      "Compactness",
-      "ShapeFactor1",
-      "ShapeFactor2",
-      "ShapeFactor3",
-      "ShapeFactor4",
-      "Class"
-    ],
-    "rows": 13611,
-    "source": "User supplied directory C:/Users/VeX/Downloads/5",
-    "license": "Not specified in supplied files; raw data remain local and in the teaching VM"
+  "sentiment_dataset.zip": {
+    "sha256": "a05cecd83dfef59fb67b750582c7aace0ac014f396ddddb94f11e279207148e4",
+    "bytes": 51771252,
+    "local_path": "АлбахтинИВ/ML/data/sentiment_dataset.zip",
+    "source": "User supplied 06.12.2026; 290458 CSV records, 86436 rureviews"
   },
-  "online_shoppers_intention.csv": {
-    "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
-    "bytes": 1072063,
-    "columns": [
-      "Administrative",
-      "Administrative_Duration",
-      "Informational",
-      "Informational_Duration",
-      "ProductRelated",
-      "ProductRelated_Duration",
-      "BounceRates",
-      "ExitRates",
-      "PageValues",
-      "SpecialDay",
-      "Month",
-      "OperatingSystems",
-      "Browser",
-      "Region",
-      "TrafficType",
-      "VisitorType",
-      "Weekend",
-      "Revenue"
-    ],
-    "rows": 12330,
-    "source": "UCI Machine Learning Repository dataset 468",
-    "license": "CC BY 4.0"
+  "Literature.zip": {
+    "sha256": "e22df79b61394d001af6c03174458405d451e8d408ba0969913fec9cdb68ae50",
+    "bytes": 21547079,
+    "local_path": "АлбахтинИВ/ML/data/Literature.zip",
+    "source": "User supplied 06.12.2026; 373 TXT"
   },
-  "podcast_dataset.csv": {
-    "sha256": "fe0a3b189eb61dbe0b1f48356a9444755ada29ba00aef3b43cae3dbf5c4de7f7",
-    "bytes": 4596919,
-    "columns": [
-      "Podcast_Name",
-      "Episode_Title",
-      "Episode_Length_minutes",
-      "Genre",
-      "Host_Popularity_percentage",
-      "Publication_Day",
-      "Publication_Time",
-      "Guest_Popularity_percentage",
-      "Number_of_Ads",
-      "Episode_Sentiment",
-      "Listening_Time_minutes"
-    ],
-    "rows": 52500,
-    "source": "User supplied directory C:/Users/VeX/Downloads/5",
-    "license": "Not specified in supplied files; raw data remain local and in the teaching VM"
+  "cifar-10-python.tar.gz": {
+    "sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+    "bytes": 170498071,
+    "local_path": "АлбахтинИВ/ML/data/vision/cifar-10-python.tar.gz",
+    "source": "Official CIFAR-10 Python archive; MD5 c58f30108f718f92721af3b95e74349a"
   },
-  "SeoulBikeData.csv": {
-    "sha256": "373339b71a8935d69e9af0abf26a70744632119862eeb3919efb389a7b749c60",
-    "bytes": 604166,
-    "columns": [
-      "Date",
-      "Rented Bike Count",
-      "Hour",
-      "Temperature(°C)",
-      "Humidity(%)",
-      "Wind speed (m/s)",
-      "Visibility (10m)",
-      "Dew point temperature(°C)",
-      "Solar Radiation (MJ/m2)",
-      "Rainfall(mm)",
-      "Snowfall (cm)",
-      "Seasons",
-      "Holiday",
-      "Functioning Day"
-    ],
-    "rows": 8760,
-    "source": "UCI Machine Learning Repository dataset 560",
-    "license": "CC BY 4.0"
+  "bloodmnist.npz": {
+    "sha256": "062023e186f537e26b3c21ea3b2614ddfc475e8a14825dfd20663bbb7e37bddc",
+    "bytes": 35461855,
+    "local_path": "АлбахтинИВ/ML/data/vision/bloodmnist.npz",
+    "source": "MedMNIST v2 Zenodo 10519652; MD5 7053d0359d879ad8a5505303e11de1dc"
+  },
+  "Практика №6.docx": {
+    "sha256": "56c799afe0d6b1de9b93fd4e93fee508d664f8a35d3a30f4213b6fd7fe2b35d0",
+    "bytes": 1216921,
+    "local_path": "ml_labs/assignment/Практика №6.docx",
+    "source": "Supplied assignment 06.12.2026; original reference bytes"
+  },
+  "Практика №6.pdf": {
+    "sha256": "ffb2901f4c6cf782256a4537ad2c04ce67db9d3582410cba5567635c304ed946",
+    "bytes": 5546868,
+    "local_path": "ml_labs/assignment/Практика №6.pdf",
+    "source": "Supplied assignment 06.12.2026; original reference bytes"
+  },
+  "Практика №7.docx": {
+    "sha256": "7bf94723cf07f65581a17e9cca8fccd959346568ba659c3218e29e7ac8e0772d",
+    "bytes": 549144,
+    "local_path": "ml_labs/assignment/Практика №7.docx",
+    "source": "Supplied assignment 06.12.2026; original reference bytes"
+  },
+  "Практика №7.pdf": {
+    "sha256": "cda7d262fce3580fb821e43fdeb2495e6d1f86d6b454a3f42d1d086c7bb23c63",
+    "bytes": 1273884,
+    "local_path": "ml_labs/assignment/Практика №7.pdf",
+    "source": "Supplied assignment 06.12.2026; original reference bytes"
+  },
+  "Практика_7_PyTorch_от_тензоров_к_CNN.ipynb": {
+    "sha256": "97132b11b36b34f0fed766c46f2eed98889987c76026076227cfb570c3b32b1b",
+    "bytes": 827017,
+    "local_path": "ml_labs/assignment/Практика_7_PyTorch_от_тензоров_к_CNN.ipynb",
+    "source": "Supplied assignment 06.12.2026; original reference bytes"
+  },
+  "Практика_7_Самостоятельная_CIFAR10.ipynb": {
+    "sha256": "1f58646d1d1fa4aeb6281e7ef17651edfb0abe08178500198c328dec8f3c8200",
+    "bytes": 38286,
+    "local_path": "ml_labs/assignment/Практика_7_Самостоятельная_CIFAR10.ipynb",
+    "source": "Supplied assignment 06.12.2026; original reference bytes"
+  },
+  "Самостоятельная часть №6.ipynb": {
+    "sha256": "4c03489d24233c41698f512ea48a3c84c233d75826fe10b936755226ed16b562",
+    "bytes": 19090,
+    "local_path": "ml_labs/assignment/Самостоятельная часть №6.ipynb",
+    "source": "Supplied assignment 06.12.2026; original reference bytes"
   }
 }

@@ -1,13 +1,22 @@
 {
   "status": "passed",
-  "verified_utc": "2026-10-25T22:06:18.204505+00:00",
-  "notebook_sha256": "11de89c09f88f4b09b36a49462c7b9f888b4bb5216f0667cce555d7c596007c3",
+  "verified_utc": "2026-12-06T13:46:21.056108+00:00",
+  "notebook_sha256": "d9621fef4f7aee1d737c065edcd6aca7febcc3dfc84e6e1aa24434a2397ccb55",
   "checks": {
-    "full_rows": 13611,
-    "full_hierarchy_merges": 13610,
-    "silhouettes_recomputed": 3,
-    "fixed_sample_rows": 4000,
-    "class_excluded": true,
-    "roundtrip_equal": true
+    "source_csv_records": 290458,
+    "rureviews": 86436,
+    "empty_excluded": 1,
+    "sentiment_rows": 86435,
+    "sentiment_test_rows": 13187,
+    "group_leakage": 0,
+    "literature_txt_inventory": 373,
+    "literature_works": 92,
+    "literature_fragments": 1765,
+    "literature_test_fragments": 633,
+    "literature_test_works": 20,
+    "valid_models_recomputed": 6,
+    "markov_transitions_recounted": 186463,
+    "markov_sentences": 9310,
+    "notebook_self_contained": true
   }
 }

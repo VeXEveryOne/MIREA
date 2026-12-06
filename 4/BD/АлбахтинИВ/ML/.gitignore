@@ -1,4 +1,4 @@
-data/*.csv
+data/
 work/
 models/
 results/pr5/shop_classifier/
@@ -7,3 +7,8 @@ results/pr5/shop_kmeans/
 spark-warehouse/
 metastore_db/
 derby.log
+**/.*.crc
+# Recreated Spark working exports; CSV/JSON equivalents are versioned.
+results/pr6/split_manifest/
+results/pr6/markov_edges/
+results/pr6/literature_markov_edges/
