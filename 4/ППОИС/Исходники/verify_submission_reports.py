@@ -68,6 +68,33 @@ def run(reports,output,review=None):
     check(len(model['sequences'])==2,'PR3: two scenarios')
     pr3=json.loads((SCHEMES/'ПР3_Таблицы.json').read_text(encoding='utf-8'))
     check(not pr3['diagnostics'],'PR3: native OmniNotation model validation')
+    analysis=json.loads((SCHEMES/'ПР3_Модель_анализа.omni').read_text(encoding='utf-8'))['model']['elements']
+    analysis_index={e['id']:e for e in analysis}
+    expected_roles={**dict.fromkeys(['FormRange','FormCard','FormApproval'],'boundary'),
+                    **dict.fromkeys(['ControlRange','ControlCard','ControlApproval'],'control'),
+                    **dict.fromkeys(['Version','Slot','Card','Revision','Image','Attempt'],'entity')}
+    classes={e['id']:e for e in analysis if e['kind']=='class'}
+    check(set(classes)==set(expected_roles),'PR3: all twelve analysis classes accounted for')
+    for id,role in expected_roles.items():
+        check(classes[id]['properties']['role']==role,'PR3 stereotype '+id+': '+role)
+    for relation in [e for e in analysis if e['kind']=='association']:
+        ends=[e for e in analysis if e['kind']=='end' and e['properties']['owner']==relation['id']]
+        roles=tuple(sorted(classes[e['properties']['classifier']]['properties']['role'] for e in ends))
+        check(roles in [('boundary','control'),('control','control'),('control','entity'),('entity','entity')],
+              'PR3: permitted structural association '+relation['id'])
+    revision_end=analysis_index['a_Revision_Version_a']['properties']
+    version_end=analysis_index['a_Revision_Version_b']['properties']
+    check((revision_end['lower'],revision_end['upper'],version_end['lower'],version_end['upper'])==('0','*','1','1'),
+          'PR3: one composition version can serve many card revisions')
+    for message in [e for e in analysis if e['kind']=='message']:
+        roles=[]
+        for endpoint in ['send','receive']:
+            occurrence=analysis_index[message['properties'][endpoint]]
+            line=analysis_index[occurrence['properties']['lifeline']]
+            classifier=analysis_index[line['properties']['classifier']]
+            roles.append('actor' if classifier['kind']=='actor' else classifier['properties']['role'])
+        check(tuple(sorted(roles)) in [('actor','boundary'),('boundary','control'),('control','control'),('control','entity')],
+              'PR3: BCE interaction route '+message['id'])
     for seq in pr3['sequences']:
         for row in seq['rows']:
             check(row[2] in texts[3],'PR3 sequence table: '+row[2])
@@ -91,6 +118,9 @@ def run(reports,output,review=None):
         check(all(x['performers'] for x in t['subtasks']),'PR6 stage '+str(t['id'])+': performers on tasks')
         check({r:sum(x['effort'].get(r,0) for x in t['subtasks']) for r in t['effort']}==t['effort'],'PR6 stage '+str(t['id'])+': assignment effort rolls up to the phase')
     check(plan['duration_workdays']==37 and plan['effort_person_days']==70,'PR6: estimates preserved')
+    check([(t['id'],t['name']) for t in plan['tasks']][3:5]==[(4,'Клиентские формы'),(5,'Доменная логика')],
+          'PR6: client forms before domain logic in WBS')
+    check(plan['critical_path']==[1,2,3,5,6,7,8],'PR6: critical path follows renumbered domain stage')
     gantt_file=SUBJECT/'Планирование/ПР6_План_разработки.omni'
     print_file=SCHEMES/'ПР6_Гант.omni'
     gantt=json.loads(gantt_file.read_text(encoding='utf-8'))
@@ -123,6 +153,11 @@ def run(reports,output,review=None):
     for filename,expected_hash in db['source_sha256'].items():check(digest(SUBJECT/'База_данных'/filename)==expected_hash,'Historical SQL source unchanged: '+filename)
     check(all(t['passed'] for t in db['tests']),'Historical SQL evidence: successful tests retained')
     check(len(docs[8].element.xpath('//m:oMath'))==6,'PR8: six native readable equations')
+    equation_paragraphs=docs[8].element.xpath('//w:p[m:oMath]')
+    check([re.search(r'\((\d+)\)\s*$', ''.join(p.xpath('.//w:t/text()'))).group(1)
+           for p in equation_paragraphs]==[str(i) for i in range(1,7)],'PR8: consecutive formula numbers 1 through 6')
+    check(len([s for s in docs[8].element.xpath('//w:instrText/text()') if 'SEQ Equation' in s])==6,
+          'PR8: native automatic equation numbering')
     check(not docs[8].element.xpath('//w:hyperlink'),'PR8: no hyperlink on figure9 or other form')
     check('Контрольный расчёт' not in texts[8] and 'lexmin' not in texts[8],'PR8: personal explanations separated')
     check('5 Проверка классификатора' not in texts[9] and '5 Пример классифицированной карточки' in texts[9],'PR9: final section is a worked object, not a test log')

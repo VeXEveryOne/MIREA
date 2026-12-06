@@ -1,8 +1,10 @@
 """PR8 submission: role-specific native mockups and six editable equations."""
 from pathlib import Path
 import json
-from docx.shared import Pt
-from report_layout import Report, ROOT, SUBJECT
+from docx.shared import Cm, Pt
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
+from docx.oxml import OxmlElement
+from report_layout import Report, ROOT, SUBJECT, field, font
 from report_math import equation as write_equation, sub, text, summation, fraction, delimiter
 from build_report_7 import digest
 
@@ -10,8 +12,20 @@ SCHEMES = SUBJECT / 'Схемы'
 
 def equation(r, *items):
     p = write_equation(r, *items)
+    r.equation_count = getattr(r, 'equation_count', 0) + 1
+    p.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.LEFT
+    p.paragraph_format.first_line_indent = Cm(0)
+    p.paragraph_format.tab_stops.add_tab_stop(Cm(8.25), WD_TAB_ALIGNMENT.CENTER)
+    p.paragraph_format.tab_stops.add_tab_stop(Cm(16.5), WD_TAB_ALIGNMENT.RIGHT)
+    prefix = OxmlElement('w:r')
+    prefix.append(OxmlElement('w:tab'))
+    p._p.find('{http://schemas.openxmlformats.org/officeDocument/2006/math}oMath').addprevious(prefix)
+    font(p.add_run('\t('), 14, False, False)
+    field(p, 'SEQ Equation \\* ARABIC', r.equation_count)
+    font(p.add_run(')'), 14, False, False)
     p.paragraph_format.space_before = Pt(3)
     p.paragraph_format.space_after = Pt(6)
+    return p
 
 DESCRIPTIONS = {
  'catalog': 'Разработчик выбирает группу и поставщика, просматривает перечень компонентов, цены и остатки. Команда «Выбрать компонент» переносит выбранное предложение в состав. Данные поступают из component_group, component, supplier и offer.',

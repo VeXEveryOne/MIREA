@@ -16,7 +16,7 @@ def digest(p):
 def xp(node, expression):
     return XPath(expression, namespaces=nsmap)(node)
 
-def verify(reports):
+def verify(reports, formatting=None, output=None):
     proof = inputs()
     d = Document(reports / 'ППОИС_8_АлбахтинИВ.docx')
     study_path = reports / 'ПР8_Разбор_формул.docx'
@@ -57,6 +57,10 @@ def verify(reports):
           blobs == [(SCHEMES / name).read_bytes() for name in files])
     math = d.element.xpath('//m:oMath')
     check('six editable equations', len(math) == 6)
+    numbered=d.element.xpath('//w:p[m:oMath]')
+    check('consecutive native formula numbers',
+          [''.join(p.xpath('.//w:t/text()')).strip() for p in numbered] == [f'({i})' for i in range(1,7)]
+          and len([s for s in d.element.xpath('//w:instrText/text()') if 'SEQ Equation' in s]) == 6)
     equations = [''.join(xp(e, './/m:t/text()')).replace(' ', '') for e in math]
     check('sum indices and limits', len(d.element.xpath('//m:nary')) == 3
           and all('i=1n' in equations[i] for i in [0, 4]) and 'i∈K' in equations[5])
@@ -94,18 +98,21 @@ def verify(reports):
             check(file.stem + f' page {i} nonblank', len(contents.strip()) > 20 or bool(page.images))
             if 'Рисунок ' in contents:
                 check(file.stem + f' page {i} caption with image', bool(page.images))
-    qa = json.loads((ROOT / '.cache/ppois-pr8-20261112/formatting.json').read_text(encoding='utf-8'))
+    qa = json.loads((formatting or ROOT / '.cache/ppois-pr8-20261112/formatting.json').read_text(encoding='utf-8'))
     check('current pair has passed formatting and every-page visual review', qa['status'] == 'passed'
           and qa['docx_sha256'] == digest(reports / 'ППОИС_8_АлбахтинИВ.docx')
           and qa['pdf_sha256'] == digest(reports / 'ППОИС_8_АлбахтинИВ.pdf')
           and all(p['manually_viewed'] for p in qa['pages']))
     result = {'passed': all(c['passed'] for c in checks), 'checks': checks,
               'control': {'cost': str(c), 'price': str(price), 'mass': str(mass + dec(revision['packaging_mass_kg']))}}
-    (ROOT / '.cache/ppois-pr8-20261112/content.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
+    (output or ROOT / '.cache/ppois-pr8-20261112/content.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
     print(json.dumps({'passed': result['passed'], 'checks': len(checks), 'failed': [c['name'] for c in checks if not c['passed']]}, ensure_ascii=False))
     return result['passed']
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
     p.add_argument('--reports', type=Path, default=SUBJECT)
-    raise SystemExit(0 if verify(p.parse_args().reports) else 1)
+    p.add_argument('--formatting', type=Path)
+    p.add_argument('--output', type=Path)
+    args=p.parse_args()
+    raise SystemExit(0 if verify(args.reports,args.formatting,args.output) else 1)

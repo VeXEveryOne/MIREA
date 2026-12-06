@@ -35,7 +35,7 @@ const cls:any[]=[
 for(const [id,label,role,x,y] of cls){add('class',id,label,{role});view('analysis',id,x,y,250,90,{compartments:'name'});}
 function assoc(a:string,b:string,lo='1',hi='1') {const id='a_'+a+'_'+b;add('association',id);add('end',id+'_a','',{owner:id,classifier:a,lower:lo==='*'?'0':lo,upper:lo,order:'0'});add('end',id+'_b','',{owner:id,classifier:b,lower:hi==='*'?'0':hi,upper:hi,order:'1'});edge('analysis',id,a,b);}
 for(const [a,b] of [['FormRange','ControlRange'],['ControlRange','Version'],['FormCard','ControlCard'],['ControlCard','Revision'],['FormApproval','ControlApproval'],['ControlApproval','Revision'],['FormImage','ControlImage'],['ControlImage','Image'],['FormPublish','ControlPublish'],['ControlPublish','Attempt'],['ControlPublish','Gateway']])assoc(a,b);
-assoc('Version','Slot','1','*');assoc('Card','Revision','1','*');assoc('Revision','Version');assoc('Revision','Image','*','*');assoc('Revision','Attempt','1','*');
+assoc('Version','Slot','1','*');assoc('Card','Revision','1','*');assoc('Revision','Version','*','1');assoc('Revision','Image','*','*');assoc('Revision','Attempt','1','*');
 const sequenceTables:any[]=[];
 for(const seq of data.sequences){
  const sid='seq_'+seq.id;add('interaction',seq.id,seq.title);add('diagram',sid,seq.title,{type:'sequence',interaction:seq.id});
@@ -76,5 +76,5 @@ d.source=generateUnified(textModel(d.model));d.draft=d.source;d.layout=layoutUml
 const file=path.join(out,'ПР3_Модель_анализа.omni');const raw=await encodeProject(d);await decodeProject(raw);await fs.writeFile(file,raw+'\n');
 const jobs=[['use','ПР3_Варианты_ролей'],['analysis','ПР3_Классы_анализа'],['seq_range','ПР3_Последовательность_range'],['seq_approval','ПР3_Последовательность_approval'],['comm','ПР3_Кооперация_утверждения']].map(([diagramId,title])=>({file,diagramId,title}));
 await fs.mkdir('.cache/ppois-pr3-20261111',{recursive:true});
-await fs.writeFile('.cache/ppois-pr3-20261111/export.json',JSON.stringify({output:path.resolve('.cache/ppois-pr3-20261111/native'),options:{format:'png',title:false,legend:false,monochrome:true,font:'Times New Roman',targetWidth:4000,margin:12},jobs},null,2));
+await fs.writeFile('.cache/ppois-pr3-20261111/export.json',JSON.stringify({output:path.resolve('.cache/ppois-pr3-20261111/native-'+Date.now()),options:{format:'png',title:false,legend:false,monochrome:true,font:'Times New Roman',targetWidth:4000,margin:12},jobs},null,2));
 await fs.writeFile(path.join(out,'ПР3_Таблицы.json'),JSON.stringify({links,sequences:sequenceTables,diagnostics},null,2));console.log({diagnostics,diagrams:jobs.length});
