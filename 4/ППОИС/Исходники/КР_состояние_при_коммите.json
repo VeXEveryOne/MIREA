@@ -1,0 +1,37 @@
+{
+  "recorded_on": "2026-12-13",
+  "scope": "Фиксация текущих файлов перед коммитом; не новая содержательная или визуальная проверка отчёта",
+  "current_pdf_pages": 80,
+  "artifacts": [
+    {
+      "path": "4/ППОИС/КР_АлбахтинИВ.docx",
+      "sha256": "abab23bcdb2495a36e1c3359e4851dd13b0cb507eff429f701c690385a94ef1d",
+      "bytes": 26828946,
+      "matches_last_verified_build": false,
+      "last_verified_sha256": "c9cc2e21fbed76ca299daa7f4180751675e15c1244d8b94dd4a26e69bc3b7178"
+    },
+    {
+      "path": "4/ППОИС/КР_АлбахтинИВ.pdf",
+      "sha256": "d06e25d6e4b16208729d9d1c2a0a9f0bc02bacf3cc7374c33590f5369c9aedf3",
+      "bytes": 4742319,
+      "matches_last_verified_build": false,
+      "last_verified_sha256": "a67a6df357ebf463103c706f5d0576a6262ff85d6793399516418a456de91199"
+    }
+  ],
+  "last_verified_build": {
+    "checked_at": "2026-12-12T04:15:57+03:00",
+    "pages": 82,
+    "protocol": "Исходники/КР_проверка_требований.json",
+    "applies_to_current_docx_pdf": false
+  },
+  "editable_models_match_saved_protocol": true,
+  "precommit_checks": {
+    "selection_stock_unit_tests": {
+      "tests_run": 4,
+      "passed": true
+    },
+    "ppois_broken_markdown_links": 0,
+    "tracked_temporary_files": 0
+  },
+  "note": "После последней проверенной сборки оба документа изменялись. Текущие файлы сохранены без пересборки. Синхронность DOCX/PDF и прежние 41/22/16 проверок не подтверждены для этой редакции. Исторические протоколы и их хэши сохранены."
+}

@@ -1,0 +1,153 @@
+{
+  "checked_at": "2026-12-12T04:15:56+03:00",
+  "scope": "Весь текст пояснительной записки, 32 таблицы, 42 подписи рисунков и 6 формул",
+  "checks": {
+    "detailed_models_match_example": {
+      "passed": true,
+      "details": null
+    },
+    "slot_exact_or_group_not_both": {
+      "passed": true,
+      "details": null
+    },
+    "module_and_bundle_units": {
+      "passed": true,
+      "details": null
+    },
+    "formulas_match_domain_and_bom": {
+      "passed": true,
+      "details": {
+        "component_cost_rub": "69003",
+        "cost_rub": "71503",
+        "unrounded_price_rub": "101768.9411764705882352941176",
+        "price_rub": "101800",
+        "component_mass_kg": "7.020",
+        "mass_kg": "7.820",
+        "rounding_added_rub": "31.0588235294117647058824"
+      }
+    },
+    "offer_filter_matches_case_table": {
+      "passed": true,
+      "details": {
+        "selected": "B-01",
+        "time": "2026-12-12T10:00:00+00:00"
+      }
+    },
+    "replacement_trace_recalculated": {
+      "passed": true,
+      "details": {
+        "components": "67373",
+        "cost": "69873",
+        "raw": "99467.76470588235294117647059",
+        "price": "99500",
+        "mass": "7.020",
+        "total_mass": "7.820"
+      }
+    },
+    "price_sources_and_availability_explicit": {
+      "passed": true,
+      "details": null
+    },
+    "all_current_form_prices_match": {
+      "passed": true,
+      "details": null
+    },
+    "eight_updated_forms_use_exact_models": {
+      "passed": true,
+      "details": null
+    },
+    "forms_are_consecutive_workflow_states": {
+      "passed": true,
+      "details": null
+    },
+    "compatibility_rule_coverage": {
+      "passed": true,
+      "details": null
+    },
+    "implementation_limits_are_explicit": {
+      "passed": true,
+      "details": null
+    },
+    "version_and_revision_changes_distinguished": {
+      "passed": true,
+      "details": null
+    },
+    "historical_and_project_examples_separated": {
+      "passed": true,
+      "details": null
+    },
+    "all_12_historical_record_tables_unchanged": {
+      "passed": true,
+      "details": null
+    },
+    "sources_and_numbered_objects": {
+      "passed": true,
+      "details": null
+    }
+  },
+  "failures": [],
+  "semantic_review": [
+    {
+      "section": "Введение, 1.1–1.3",
+      "review": "Цель, границы проекта, четыре роли, точные модели и предложения; сравнение решений явно датировано."
+    },
+    {
+      "section": "2.1",
+      "review": "Восемь этапов, 16 задач, 37 рабочих и 70 человеко-дней согласованы с планом и диаграммой Ганта."
+    },
+    {
+      "section": "2.2.1",
+      "review": "Входы, управления, механизмы, результаты и обратная связь соответствуют проверенной IDEF0."
+    },
+    {
+      "section": "2.2.2",
+      "review": "BCE, кратности, две последовательности, условные ответы, деятельность, состояния и область SQL-защиты согласованы."
+    },
+    {
+      "section": "2.2.3",
+      "review": "48 классов, пять признаков, код C1-1-1-1-2-2 и отдельный SKU карточки; версия классификатора не смешана с версией состава."
+    },
+    {
+      "section": "2.3–2.4.1",
+      "review": "12 таблиц, 71 поле, 13 FK; полные ключи, виды ограничений и исторический SQL-протокол; изображения и полная аппаратная совместимость не объявлены обеспеченными триггерами."
+    },
+    {
+      "section": "2.4.2",
+      "review": "Все шесть формул, переменные и единицы, цена за модуль, BOX-комплект и встроенная графика; полный пример и ограничения мощности."
+    },
+    {
+      "section": "2.4.3 и заключение",
+      "review": "Разделены браузер/сервер, внутренние коды состояний/ответ API, READY/публикация; выводы не заявляют промышленное внедрение."
+    },
+    {
+      "section": "Приложения 1–3",
+      "review": "Подписи, сообщения, классификационные ветви, ключи и 71 атрибут сопоставлены с моделями."
+    },
+    {
+      "section": "Приложения 4–5",
+      "review": "Все 12 строк исторических примеров сохранены; новый состав, предложения и замена платы имеют собственные данные и расчёт, восемь макетов показывают разные этапы."
+    },
+    {
+      "section": "Приложения 6–7",
+      "review": "Алгоритмы, матрица каждой пары совместимости и диалоги соответствуют описанным входам, результатам и отказам."
+    }
+  ],
+  "reviewed_non_toc_paragraphs": 284,
+  "interpretation": "Формальные сверки дополняют прочтение всех разделов; произвольная семантическая непротиворечивость не объявляется автоматически доказанной.",
+  "database_new_execution": false,
+  "artifacts": [
+    {
+      "path": "4/ППОИС/КР_АлбахтинИВ.docx",
+      "sha256": "c9cc2e21fbed76ca299daa7f4180751675e15c1244d8b94dd4a26e69bc3b7178"
+    },
+    {
+      "path": "4/ППОИС/КР_АлбахтинИВ.pdf",
+      "sha256": "a67a6df357ebf463103c706f5d0576a6262ff85d6793399516418a456de91199"
+    }
+  ],
+  "source_sha256": {
+    "verify_coursework_text.py": "00481915efc924042bb216547cbebc1b3faecc8d8046234b25502fb2a966268c",
+    "coursework_example.json": "1a271936f6434c6db2dfe463dae42bfa98f99c78aab641c286a850fe57ae7e7b",
+    "coursework_examples.py": "44c22211e1170a5d745fe3af217d3e1600b80b0d0696618ce608df46345316a7"
+  }
+}

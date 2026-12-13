@@ -1,0 +1,312 @@
+{
+  "notation": "SCHEME",
+  "formatVersion": 1,
+  "profile": "NS-SCHEME-1",
+  "model": {
+    "id": "responsibility",
+    "label": "Функциональная структура участников",
+    "elements": [
+      {
+        "id": "roles",
+        "kind": "diagram",
+        "label": "Функциональные роли",
+        "properties": {
+          "type": "general"
+        }
+      },
+      {
+        "id": "root",
+        "kind": "block",
+        "label": "Формирование и актуализация\nкарточек товаров",
+        "properties": {
+          "shape": "rectangle",
+          "role": "generic"
+        }
+      },
+      {
+        "id": "v_root",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "roles",
+          "element": "root"
+        }
+      },
+      {
+        "id": "r0",
+        "kind": "block",
+        "label": "Менеджер маркетплейса\nКарточка, расчёт и отправка",
+        "properties": {
+          "shape": "rectangle",
+          "role": "generic"
+        }
+      },
+      {
+        "id": "v_r0",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "roles",
+          "element": "r0"
+        }
+      },
+      {
+        "id": "l0",
+        "kind": "link",
+        "label": "",
+        "properties": {
+          "from": "root",
+          "to": "r0",
+          "kind": "association"
+        }
+      },
+      {
+        "id": "v_l0",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "roles",
+          "element": "l0",
+          "from": "v_root",
+          "to": "v_r0"
+        }
+      },
+      {
+        "id": "r1",
+        "kind": "block",
+        "label": "Разработчик\nСостав и совместимость",
+        "properties": {
+          "shape": "rectangle",
+          "role": "generic"
+        }
+      },
+      {
+        "id": "v_r1",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "roles",
+          "element": "r1"
+        }
+      },
+      {
+        "id": "l1",
+        "kind": "link",
+        "label": "",
+        "properties": {
+          "from": "root",
+          "to": "r1",
+          "kind": "association"
+        }
+      },
+      {
+        "id": "v_l1",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "roles",
+          "element": "l1",
+          "from": "v_root",
+          "to": "v_r1"
+        }
+      },
+      {
+        "id": "r2",
+        "kind": "block",
+        "label": "Дизайнер\nИзображения и порядок",
+        "properties": {
+          "shape": "rectangle",
+          "role": "generic"
+        }
+      },
+      {
+        "id": "v_r2",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "roles",
+          "element": "r2"
+        }
+      },
+      {
+        "id": "l2",
+        "kind": "link",
+        "label": "",
+        "properties": {
+          "from": "root",
+          "to": "r2",
+          "kind": "association"
+        }
+      },
+      {
+        "id": "v_l2",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "roles",
+          "element": "l2",
+          "from": "v_root",
+          "to": "v_r2"
+        }
+      },
+      {
+        "id": "r3",
+        "kind": "block",
+        "label": "Генеральный директор\nПроверка и утверждение",
+        "properties": {
+          "shape": "rectangle",
+          "role": "generic"
+        }
+      },
+      {
+        "id": "v_r3",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "roles",
+          "element": "r3"
+        }
+      },
+      {
+        "id": "l3",
+        "kind": "link",
+        "label": "",
+        "properties": {
+          "from": "root",
+          "to": "r3",
+          "kind": "association"
+        }
+      },
+      {
+        "id": "v_l3",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "roles",
+          "element": "l3",
+          "from": "v_root",
+          "to": "v_r3"
+        }
+      }
+    ]
+  },
+  "source": "scheme responsibility \"Функциональная структура участников\"\ndiagram roles \"Функциональные роли\" type=general\nblock root \"Формирование и актуализация\\nкарточек товаров\" role=generic shape=rectangle\nview v_root \"\" diagram=roles element=root\nblock r0 \"Менеджер маркетплейса\\nКарточка, расчёт и отправка\" role=generic shape=rectangle\nview v_r0 \"\" diagram=roles element=r0\nlink l0 \"\" from=root kind=association to=r0\nview v_l0 \"\" diagram=roles element=l0 from=v_root to=v_r0\nblock r1 \"Разработчик\\nСостав и совместимость\" role=generic shape=rectangle\nview v_r1 \"\" diagram=roles element=r1\nlink l1 \"\" from=root kind=association to=r1\nview v_l1 \"\" diagram=roles element=l1 from=v_root to=v_r1\nblock r2 \"Дизайнер\\nИзображения и порядок\" role=generic shape=rectangle\nview v_r2 \"\" diagram=roles element=r2\nlink l2 \"\" from=root kind=association to=r2\nview v_l2 \"\" diagram=roles element=l2 from=v_root to=v_r2\nblock r3 \"Генеральный директор\\nПроверка и утверждение\" role=generic shape=rectangle\nview v_r3 \"\" diagram=roles element=r3\nlink l3 \"\" from=root kind=association to=r3\nview v_l3 \"\" diagram=roles element=l3 from=v_root to=v_r3\n",
+  "draft": "scheme responsibility \"Функциональная структура участников\"\ndiagram roles \"Функциональные роли\" type=general\nblock root \"Формирование и актуализация\\nкарточек товаров\" role=generic shape=rectangle\nview v_root \"\" diagram=roles element=root\nblock r0 \"Менеджер маркетплейса\\nКарточка, расчёт и отправка\" role=generic shape=rectangle\nview v_r0 \"\" diagram=roles element=r0\nlink l0 \"\" from=root kind=association to=r0\nview v_l0 \"\" diagram=roles element=l0 from=v_root to=v_r0\nblock r1 \"Разработчик\\nСостав и совместимость\" role=generic shape=rectangle\nview v_r1 \"\" diagram=roles element=r1\nlink l1 \"\" from=root kind=association to=r1\nview v_l1 \"\" diagram=roles element=l1 from=v_root to=v_r1\nblock r2 \"Дизайнер\\nИзображения и порядок\" role=generic shape=rectangle\nview v_r2 \"\" diagram=roles element=r2\nlink l2 \"\" from=root kind=association to=r2\nview v_l2 \"\" diagram=roles element=l2 from=v_root to=v_r2\nblock r3 \"Генеральный директор\\nПроверка и утверждение\" role=generic shape=rectangle\nview v_r3 \"\" diagram=roles element=r3\nlink l3 \"\" from=root kind=association to=r3\nview v_l3 \"\" diagram=roles element=l3 from=v_root to=v_r3\n",
+  "layout": {
+    "nodes": {
+      "v_root": {
+        "x": 510,
+        "y": 0,
+        "width": 500,
+        "height": 110,
+        "style": {
+          "fill": "#ffffff",
+          "stroke": "#000000",
+          "color": "#000000",
+          "fontSize": 23
+        }
+      },
+      "v_r0": {
+        "x": 0,
+        "y": 230,
+        "width": 330,
+        "height": 110,
+        "style": {
+          "fill": "#ffffff",
+          "stroke": "#000000",
+          "color": "#000000",
+          "fontSize": 23
+        }
+      },
+      "v_r1": {
+        "x": 390,
+        "y": 230,
+        "width": 330,
+        "height": 110,
+        "style": {
+          "fill": "#ffffff",
+          "stroke": "#000000",
+          "color": "#000000",
+          "fontSize": 23
+        }
+      },
+      "v_r2": {
+        "x": 780,
+        "y": 230,
+        "width": 330,
+        "height": 110,
+        "style": {
+          "fill": "#ffffff",
+          "stroke": "#000000",
+          "color": "#000000",
+          "fontSize": 23
+        }
+      },
+      "v_r3": {
+        "x": 1170,
+        "y": 230,
+        "width": 330,
+        "height": 110,
+        "style": {
+          "fill": "#ffffff",
+          "stroke": "#000000",
+          "color": "#000000",
+          "fontSize": 23
+        }
+      }
+    },
+    "edges": {
+      "v_l0": {
+        "bends": [
+          {
+            "x": 760,
+            "y": 170
+          },
+          {
+            "x": 165,
+            "y": 170
+          }
+        ]
+      },
+      "v_l1": {
+        "bends": [
+          {
+            "x": 760,
+            "y": 170
+          },
+          {
+            "x": 555,
+            "y": 170
+          }
+        ]
+      },
+      "v_l2": {
+        "bends": [
+          {
+            "x": 760,
+            "y": 170
+          },
+          {
+            "x": 945,
+            "y": 170
+          }
+        ]
+      },
+      "v_l3": {
+        "bends": [
+          {
+            "x": 760,
+            "y": 170
+          },
+          {
+            "x": 1335,
+            "y": 170
+          }
+        ]
+      }
+    },
+    "diagrams": {
+      "roles": {}
+    }
+  }
+}

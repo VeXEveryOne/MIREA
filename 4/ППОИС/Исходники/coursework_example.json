@@ -1,0 +1,385 @@
+{
+  "revision": "2026-12-12",
+  "seller_code": "UK-AM5-001",
+  "configuration": "AM5-OFFICE",
+  "version": 1,
+  "card_revision": 1,
+  "classification": "C1-1-1-1-2-2",
+  "title": "Офисный компьютер Юкомс AM5 — AMD Ryzen 5 7600, 32 ГБ DDR5, SSD 1 ТБ",
+  "description": "Системный блок для офисных приложений, браузера и видеосвязи. Точный состав указан ниже. Охлаждение AMD Wraith Stealth входит в BOX-комплект процессора; отдельная видеокарта не установлена. Монитор и периферия приобретаются отдельно.",
+  "calculated_at": "2026-12-12T10:00:00+00:00",
+  "supplier": "SUP-A",
+  "image": "UK-AM5-001-01.png",
+  "example_status": "Проектный оценочный пример. Цены основаны на открытых карточках, проверенных 12.12.2026; отсутствующие и неподтверждённые предложения не считаются доступными для закупки. Остатки SUP-A/SUP-B, времена сценария и массы условные. Исторический SQL-набор ПР7 хранится отдельно.",
+  "policy": {
+    "assembly_rub": "2000",
+    "packaging_rub": "500",
+    "logistics_rub": "700",
+    "markup_rate": "0.20",
+    "commission_rate": "0.15",
+    "round_step_rub": "100",
+    "packaging_mass_kg": "0.800"
+  },
+  "parts": [
+    {
+      "line_no": 1,
+      "sku": "CPU-7600",
+      "role": "CPU",
+      "group": "CPU-AM5",
+      "request": "Группа CPU-AM5",
+      "brand": "AMD",
+      "model": "Ryzen 5 7600 BOX",
+      "part_number": "100-100001015BOX",
+      "name": "AMD Ryzen 5 7600 BOX (100-100001015BOX)",
+      "screen_name": "AMD Ryzen 5 7600 BOX\n100-100001015BOX; Wraith Stealth",
+      "quantity": 1,
+      "unit_price_rub": "20170",
+      "mass_kg": "0.600",
+      "power_w": 65,
+      "socket": "AM5",
+      "note": "6 ядер, 12 потоков; AMD Radeon Graphics; AMD Wraith Stealth включён в эту позицию.",
+      "source": 17,
+      "component_id": "10000000-0000-0000-0000-000000000011",
+      "component_group_id": "10000000-0000-0000-0000-000000000001",
+      "offer_id": "10000000-0000-0000-0000-000000000031",
+      "slot_group_id": "10000000-0000-0000-0000-000000000001",
+      "requested_component_id": null,
+      "price_basis": {
+        "checked_on": "2026-12-12",
+        "seller": "A19",
+        "status": "под заказ",
+        "source": 24,
+        "url": "https://a19.ru/category/komplektuyushchie/amd/?order=asc&page=2&sort=price",
+        "purchasable_confirmed": false
+      }
+    },
+    {
+      "line_no": 2,
+      "sku": "MB-B650",
+      "role": "BOARD",
+      "group": "BOARD-AM5",
+      "request": "Точная модель MB-B650",
+      "brand": "MSI",
+      "model": "PRO B650M-P",
+      "part_number": "PRO B650M-P",
+      "name": "MSI PRO B650M-P",
+      "screen_name": "MSI PRO B650M-P\nAM5, B650, DDR5, mATX",
+      "quantity": 1,
+      "unit_price_rub": "11746",
+      "mass_kg": "0.800",
+      "power_w": 40,
+      "socket": "AM5",
+      "memory_type": "DDR5",
+      "note": "microATX; слоты DDR5 UDIMM; M.2 PCIe 4.0 x4 для NVMe 2280; видеовыходы для процессора с графикой.",
+      "source": 18,
+      "component_id": "10000000-0000-0000-0000-000000000012",
+      "component_group_id": "10000000-0000-0000-0000-000000000002",
+      "offer_id": "10000000-0000-0000-0000-000000000032",
+      "slot_group_id": null,
+      "requested_component_id": "10000000-0000-0000-0000-000000000012",
+      "price_basis": {
+        "checked_on": "2026-12-12",
+        "seller": "KNS",
+        "status": "последняя цена; нет в наличии",
+        "source": 25,
+        "url": "https://www.kns.ru/product/materinskaya-plata-msi-pro-b650m-p/",
+        "purchasable_confirmed": false
+      }
+    },
+    {
+      "line_no": 3,
+      "sku": "RAM-16",
+      "role": "RAM",
+      "group": "RAM-DDR5",
+      "request": "Группа RAM-DDR5",
+      "brand": "Kingston",
+      "model": "ValueRAM",
+      "part_number": "KVR52U42BS8-16",
+      "name": "Kingston ValueRAM KVR52U42BS8-16",
+      "screen_name": "Kingston ValueRAM KVR52U42BS8-16\n16 ГБ DDR5-5200 UDIMM",
+      "quantity": 2,
+      "unit_price_rub": "9590",
+      "mass_kg": "0.050",
+      "power_w": 5,
+      "memory_type": "DDR5",
+      "note": "Одна единица предложения — модуль 16 ГБ, а не комплект 32 ГБ. Два модуля дают 32 ГБ.",
+      "source": 19,
+      "component_id": "10000000-0000-0000-0000-000000000013",
+      "component_group_id": "10000000-0000-0000-0000-000000000003",
+      "offer_id": "10000000-0000-0000-0000-000000000033",
+      "slot_group_id": "10000000-0000-0000-0000-000000000003",
+      "requested_component_id": null,
+      "price_basis": {
+        "checked_on": "2026-12-12",
+        "seller": "AudioHead",
+        "status": "нет в наличии",
+        "source": 26,
+        "url": "https://audiohead.ru/catalog/komplektuyushchie_pk/kingston_ddr5_16gb_5200mhz_pc_41600_cl42_1_1v_kvr52u42bs8_16/",
+        "purchasable_confirmed": false
+      }
+    },
+    {
+      "line_no": 4,
+      "sku": "SSD-1TB",
+      "role": "SSD",
+      "group": "SSD-M2",
+      "request": "Группа SSD-M2",
+      "brand": "Kingston",
+      "model": "NV2 1 ТБ",
+      "part_number": "SNV2S/1000G",
+      "name": "Kingston NV2 1 ТБ SNV2S/1000G",
+      "screen_name": "Kingston NV2 SNV2S/1000G\n1 ТБ, M.2 2280, PCIe 4.0 NVMe",
+      "quantity": 1,
+      "unit_price_rub": "7733",
+      "mass_kg": "0.020",
+      "power_w": 8,
+      "note": "NVMe-накопитель; обозначение M.2 само по себе не означает поддержку SATA.",
+      "source": 19,
+      "component_id": "10000000-0000-0000-0000-000000000014",
+      "component_group_id": "10000000-0000-0000-0000-000000000004",
+      "offer_id": "10000000-0000-0000-0000-000000000034",
+      "slot_group_id": "10000000-0000-0000-0000-000000000004",
+      "requested_component_id": null,
+      "price_basis": {
+        "checked_on": "2026-12-12",
+        "seller": "KNS",
+        "status": "последняя цена; нет более 60 дней",
+        "source": 25,
+        "url": "https://www.kns.ru/product/ssd-disk-kingston-nv2-1tb-snv2s-1000g/",
+        "purchasable_confirmed": false
+      }
+    },
+    {
+      "line_no": 5,
+      "sku": "CASE-ATX",
+      "role": "CASE",
+      "group": "CASE-ATX",
+      "request": "Группа CASE-ATX",
+      "brand": "Zalman",
+      "model": "S2",
+      "part_number": "S2",
+      "name": "Zalman S2",
+      "screen_name": "Zalman S2\nATX Mid Tower; ATX/mATX/Mini-ITX",
+      "quantity": 1,
+      "unit_price_rub": "3499",
+      "mass_kg": "4.000",
+      "power_w": 0,
+      "note": "Поддерживает microATX-плату MSI; максимальная длина БП 180 мм, высота кулера 156 мм, длина видеокарты 330 мм.",
+      "source": 20,
+      "component_id": "10000000-0000-0000-0000-000000000015",
+      "component_group_id": "10000000-0000-0000-0000-000000000005",
+      "offer_id": "10000000-0000-0000-0000-000000000035",
+      "slot_group_id": "10000000-0000-0000-0000-000000000005",
+      "requested_component_id": null,
+      "price_basis": {
+        "checked_on": "2026-12-12",
+        "seller": "DNS",
+        "status": "цена индексируемой карточки; требуется перепроверка",
+        "source": 27,
+        "url": "https://www.dns-shop.ru/product/f5ea4f12fc1f3332/korpus-zalman-s2-cernyj/",
+        "purchasable_confirmed": false
+      }
+    },
+    {
+      "line_no": 6,
+      "sku": "PSU-650",
+      "role": "PSU",
+      "group": "PSU-650",
+      "request": "Группа PSU-650",
+      "brand": "DeepCool",
+      "model": "PK650D",
+      "part_number": "R-PK650D-FA0B-EU",
+      "name": "DeepCool PK650D (R-PK650D-FA0B-EU)",
+      "screen_name": "DeepCool PK650D R-PK650D-FA0B-EU\n650 Вт, ATX; длина 140 мм",
+      "quantity": 1,
+      "unit_price_rub": "6675",
+      "mass_kg": "1.500",
+      "power_w": 650,
+      "note": "140 мм меньше предела корпуса 180 мм. Номинальная мощность не заменяет проверку линий и разъёмов.",
+      "source": 21,
+      "component_id": "10000000-0000-0000-0000-000000000016",
+      "component_group_id": "10000000-0000-0000-0000-000000000006",
+      "offer_id": "10000000-0000-0000-0000-000000000036",
+      "slot_group_id": "10000000-0000-0000-0000-000000000006",
+      "requested_component_id": null,
+      "price_basis": {
+        "checked_on": "2026-12-12",
+        "seller": "e2e4",
+        "status": "цена отображается; поставки артикула прекращены",
+        "source": 28,
+        "url": "https://moscow.e2e4online.ru/catalog/item/blok-pitaniya-650-vt-deepcool-pk650d-120-mm-80-plus-1107406/",
+        "purchasable_confirmed": false
+      }
+    }
+  ],
+  "board_offers": [
+    {
+      "code": "B-01",
+      "model": "MSI PRO B650M-P",
+      "supplier": "SUP-A",
+      "price": "11746",
+      "stock": 10,
+      "observed_at": "2026-12-12T09:00:00+00:00",
+      "decision": "Выбрано: точная модель, есть остаток, возраст 1 ч.",
+      "offer_id": "10000000-0000-0000-0000-000000000032"
+    },
+    {
+      "code": "B-02",
+      "model": "MSI PRO B650M-P",
+      "supplier": "SUP-B",
+      "price": "11546",
+      "stock": 0,
+      "observed_at": "2026-12-12T09:00:00+00:00",
+      "decision": "Отказ: остаток 0 при количестве 1.",
+      "offer_id": "10000000-0000-0000-0000-000000000151"
+    },
+    {
+      "code": "B-03",
+      "model": "MSI PRO B650M-P",
+      "supplier": "SUP-B",
+      "price": "11246",
+      "stock": 10,
+      "observed_at": "2026-12-11T09:00:00+00:00",
+      "decision": "Отказ: наблюдение старше 24 ч (25 ч).",
+      "offer_id": "10000000-0000-0000-0000-000000000152"
+    },
+    {
+      "code": "B-04",
+      "model": "MSI PRO B650M-P",
+      "supplier": "SUP-B",
+      "price": "11646",
+      "stock": 10,
+      "observed_at": "2026-12-12T11:00:00+00:00",
+      "decision": "Отказ: наблюдение из будущего.",
+      "offer_id": "10000000-0000-0000-0000-000000000153"
+    },
+    {
+      "code": "B-05",
+      "model": "MSI PRO B650M-P",
+      "supplier": "SUP-B",
+      "price": "12046",
+      "stock": 10,
+      "observed_at": "2026-12-12T08:00:00+00:00",
+      "decision": "Допустимо, но дороже B-01.",
+      "offer_id": "10000000-0000-0000-0000-000000000154"
+    },
+    {
+      "code": "B-06",
+      "model": "ASUS PRIME B650M-K",
+      "supplier": "SUP-B",
+      "price": "10116",
+      "stock": 10,
+      "observed_at": "2026-12-12T09:00:00+00:00",
+      "decision": "Другая точная модель: не заменяет запрос MB-B650. Для групповой позиции может рассматриваться после проверки совместимости.",
+      "offer_id": "10000000-0000-0000-0000-000000000155"
+    }
+  ],
+  "replacement": {
+    "sku": "MB-B650K",
+    "name": "ASUS PRIME B650M-K",
+    "price": "10116",
+    "mass_kg": "0.800",
+    "source": 22,
+    "price_source": 25,
+    "price_url": "https://www.kns.ru/product/materinskaya-plata-asus-prime-b650m-k/",
+    "availability": "Последняя цена KNS; нет в наличии"
+  },
+  "sources": [
+    {
+      "number": 17,
+      "title": "AMD. Ryzen 5 7600 и платформа Socket AM5",
+      "urls": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+        "https://www.amd.com/en/products/processors/chipsets/am5.html"
+      ]
+    },
+    {
+      "number": 18,
+      "title": "MSI. PRO B650M-P: характеристики и совместимость",
+      "urls": [
+        "https://www.msi.com/Motherboard/PRO-B650M-P/Specification"
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Kingston. Спецификации ValueRAM KVR52U42BS8-16 и NV2 SNV2S/1000G",
+      "urls": [
+        "https://www.kingston.com/datasheets/KVR52U42BS8-16.pdf",
+        "https://www.kingston.com/datasheets/snv2s_en.pdf"
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Zalman. S2: технические характеристики",
+      "urls": [
+        "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=937"
+      ]
+    },
+    {
+      "number": 21,
+      "title": "DeepCool. PK650D: технические характеристики",
+      "urls": [
+        "https://www.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PK650D-80-PLUS-Bronze-Power-Supply/2022/15619.shtml/"
+      ]
+    },
+    {
+      "number": 22,
+      "title": "ASUS. Характеристики PRIME B650M-K, PRIME B760-PLUS и PRIME B760-PLUS D4",
+      "urls": [
+        "https://www.asus.com/uk/motherboards-components/motherboards/prime/prime-b650m-k/techspec/",
+        "https://www.asus.com/motherboards-components/motherboards/prime/prime-b760-plus/techspec/",
+        "https://www.asus.com/motherboards-components/motherboards/all-series/prime-b760-plus-d4/"
+      ]
+    },
+    {
+      "number": 23,
+      "title": "Intel. Core i5-13400F: технические характеристики",
+      "urls": [
+        "https://www.intel.com/content/www/us/en/products/sku/230501/intel-core-i513400f-processor-20m-cache-up-to-4-60-ghz/specifications.html"
+      ]
+    },
+    {
+      "number": 24,
+      "title": "A19. AMD Ryzen 5 7600 BOX 100-100001015BOX: ценовой ориентир, под заказ",
+      "urls": [
+        "https://a19.ru/category/komplektuyushchie/amd/?order=asc&page=2&sort=price"
+      ]
+    },
+    {
+      "number": 25,
+      "title": "KNS. Последние цены MSI PRO B650M-P, Kingston NV2 1 ТБ и ASUS PRIME B650M-K; товары отсутствуют",
+      "urls": [
+        "https://www.kns.ru/product/materinskaya-plata-msi-pro-b650m-p/",
+        "https://www.kns.ru/product/ssd-disk-kingston-nv2-1tb-snv2s-1000g/",
+        "https://www.kns.ru/product/materinskaya-plata-asus-prime-b650m-k/"
+      ]
+    },
+    {
+      "number": 26,
+      "title": "AudioHead. Kingston KVR52U42BS8-16: отображаемая цена, товар отсутствует",
+      "urls": [
+        "https://audiohead.ru/catalog/komplektuyushchie_pk/kingston_ddr5_16gb_5200mhz_pc_41600_cl42_1_1v_kvr52u42bs8_16/"
+      ]
+    },
+    {
+      "number": 27,
+      "title": "DNS. Zalman S2: индексируемая карточка товара; цена требует подтверждения",
+      "urls": [
+        "https://www.dns-shop.ru/product/f5ea4f12fc1f3332/korpus-zalman-s2-cernyj/"
+      ]
+    },
+    {
+      "number": 28,
+      "title": "e2e4. DeepCool PK650D R-PK650D-FA0B-EU: отображаемая цена, поставки артикула прекращены",
+      "urls": [
+        "https://moscow.e2e4online.ru/catalog/item/blok-pitaniya-650-vt-deepcool-pk650d-120-mm-80-plus-1107406/"
+      ]
+    }
+  ],
+  "price_review": {
+    "checked_on": "2026-12-12",
+    "basis": "Открытые карточки российских магазинов, включая последние цены отсутствующих товаров. Это ценовые ориентиры точных моделей, а не актуальная корзина или рыночный минимум.",
+    "availability_note": "Все 6 строк требуют повторного подтверждения цены, остатка и сроков перед реальной закупкой. DNS: цена видна в поисковом индексе, но отсутствует в текущей текстовой выгрузке.",
+    "retail_to_supplier_note": "Розничные цены перенесены в отдельный учебный сценарий SUP-A/SUP-B; его остатки и моменты наблюдения вымышлены. Реальные цены оптовой закупки не подтверждены."
+  }
+}

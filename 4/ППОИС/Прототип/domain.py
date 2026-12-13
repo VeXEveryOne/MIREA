@@ -78,6 +78,7 @@ def resolve(slots: Iterable[Slot], components: Iterable[Component], offers: Iter
     if now.tzinfo is None or max_age.total_seconds() <= 0:
         raise DomainError('Необходимо время с часовым поясом и положительный срок актуальности')
     catalog = {c.id: c for c in components}; offers = list(offers); result = []; seen = set()
+    slots = list(slots)
     for slot in slots:
         if type(slot.line_no) is not int or slot.line_no <= 0 or slot.line_no in seen:
             raise DomainError('Номера позиций должны быть положительными и уникальными')
@@ -86,6 +87,8 @@ def resolve(slots: Iterable[Slot], components: Iterable[Component], offers: Iter
             raise DomainError(f'Позиция {slot.line_no}: количество должно быть целым и положительным')
         if bool(slot.group_id) == bool(slot.requested_component_id):
             raise DomainError(f'Позиция {slot.line_no}: задать группу или точную комплектующую')
+    used = {}
+    for slot in sorted(slots, key=lambda row: row.line_no):
         candidates = []
         for offer in offers:
             component = catalog.get(offer.component_id)
@@ -94,7 +97,7 @@ def resolve(slots: Iterable[Slot], components: Iterable[Component], offers: Iter
             match = component.group_id == slot.group_id if slot.group_id else component.id == slot.requested_component_id
             if not match or offer.observed_at.tzinfo is None:
                 continue
-            if offer.stock < slot.quantity or not now-max_age <= offer.observed_at <= now:
+            if offer.stock - used.get(offer.id, 0) < slot.quantity or not now-max_age <= offer.observed_at <= now:
                 continue
             number(offer.unit_price_rub, 'Цена предложения', strictly_positive=True)
             number(component.mass_kg, 'Масса комплектующей', strictly_positive=True)
@@ -103,6 +106,7 @@ def resolve(slots: Iterable[Slot], components: Iterable[Component], offers: Iter
             raise DomainError(f'Позиция {slot.line_no}: нет актуального предложения с достаточным остатком')
         _, _, _, component, offer = min(candidates, key=lambda x:x[:3])
         result.append(ResolvedSlot(slot, component, offer))
+        used[offer.id] = used.get(offer.id, 0) + slot.quantity
     if not result:
         raise DomainError('Состав пуст')
     return result

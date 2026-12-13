@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-12T02:51:55+03:00",
+  "scope": "Чистая предметная функция resolve: общий остаток предложения и порядок позиций",
+  "command": "python -m unittest discover -s 4/ППОИС/Прототип -p test_selection_stock.py -v",
+  "tests": [
+    "test_selection_stock.SelectionStockTests.test_group_and_exact_position_share_the_offer_budget",
+    "test_selection_stock.SelectionStockTests.test_input_order_does_not_change_selection_priority",
+    "test_selection_stock.SelectionStockTests.test_repeated_offer_cannot_reuse_the_same_stock",
+    "test_selection_stock.SelectionStockTests.test_second_position_can_use_another_offer"
+  ],
+  "tests_run": 4,
+  "passed": true,
+  "failures": 0,
+  "errors": 0,
+  "output": "test_group_and_exact_position_share_the_offer_budget (test_selection_stock.SelectionStockTests.test_group_and_exact_position_share_the_offer_budget) ... ok\ntest_input_order_does_not_change_selection_priority (test_selection_stock.SelectionStockTests.test_input_order_does_not_change_selection_priority) ... ok\ntest_repeated_offer_cannot_reuse_the_same_stock (test_selection_stock.SelectionStockTests.test_repeated_offer_cannot_reuse_the_same_stock) ... ok\ntest_second_position_can_use_another_offer (test_selection_stock.SelectionStockTests.test_second_position_can_use_another_offer) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.000s\n\nOK\n",
+  "source_sha256": {
+    "Прототип/domain.py": "f5d9fa9a9ffe45938973f3d8ccc3f3d692735518025d16eaf5be0e79291eeb62",
+    "Прототип/test_selection_stock.py": "fd7f1940e870853ec7ce7f0de498365b0314db72c2e7abc7e598437966f1f4d2"
+  },
+  "database_verification": {
+    "new_successful_run": false,
+    "last_attempt": "Интеграционный прогон verify_prototype.py завершился с 5 ошибками подключения PostgreSQL (ConnectionTimeout); 8 тестов выполнено.",
+    "historical_protocol": "База_данных/Результаты_проверки.json",
+    "last_attempt_log": ".cache/ppois-coursework-review/all-semantics/prototype-tests-bounded.log"
+  }
+}

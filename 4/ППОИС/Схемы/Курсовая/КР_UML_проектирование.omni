@@ -1,0 +1,3147 @@
+{
+  "formatVersion": 2,
+  "notation": "UML",
+  "profile": "NS-UML-2.5.1-2",
+  "model": {
+    "id": "ppois4",
+    "label": "Модель проектирования ИС карточек ООО «Юкомс»",
+    "elements": [
+      {
+        "id": "UUID",
+        "kind": "datatype",
+        "label": "UUID",
+        "properties": {}
+      },
+      {
+        "id": "String",
+        "kind": "datatype",
+        "label": "String",
+        "properties": {}
+      },
+      {
+        "id": "Integer",
+        "kind": "datatype",
+        "label": "Integer",
+        "properties": {}
+      },
+      {
+        "id": "Decimal",
+        "kind": "datatype",
+        "label": "Decimal",
+        "properties": {}
+      },
+      {
+        "id": "Boolean",
+        "kind": "datatype",
+        "label": "Boolean",
+        "properties": {}
+      },
+      {
+        "id": "DateTime",
+        "kind": "datatype",
+        "label": "DateTime",
+        "properties": {}
+      },
+      {
+        "id": "Void",
+        "kind": "datatype",
+        "label": "Void",
+        "properties": {}
+      },
+      {
+        "id": "CheckResult",
+        "kind": "datatype",
+        "label": "CheckResult",
+        "properties": {}
+      },
+      {
+        "id": "SlotList",
+        "kind": "datatype",
+        "label": "SlotList",
+        "properties": {}
+      },
+      {
+        "id": "RevisionState",
+        "kind": "enumeration",
+        "label": "RevisionState",
+        "properties": {}
+      },
+      {
+        "id": "state_DRAFT",
+        "kind": "literal",
+        "label": "DRAFT",
+        "properties": {
+          "owner": "RevisionState",
+          "order": "0"
+        }
+      },
+      {
+        "id": "state_READY",
+        "kind": "literal",
+        "label": "READY",
+        "properties": {
+          "owner": "RevisionState",
+          "order": "1"
+        }
+      },
+      {
+        "id": "state_STALE",
+        "kind": "literal",
+        "label": "STALE",
+        "properties": {
+          "owner": "RevisionState",
+          "order": "2"
+        }
+      },
+      {
+        "id": "FormRange",
+        "kind": "class",
+        "label": "FormRange",
+        "properties": {
+          "role": "boundary",
+          "description": "Форма состава"
+        }
+      },
+      {
+        "id": "FormRange_a0",
+        "kind": "attribute",
+        "label": "draft",
+        "properties": {
+          "owner": "FormRange",
+          "classifier": "String",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormRange_op0",
+        "kind": "operation",
+        "label": "submit",
+        "properties": {
+          "owner": "FormRange",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormRange_op0_p0",
+        "kind": "parameter",
+        "label": "positions",
+        "properties": {
+          "owner": "FormRange_op0",
+          "classifier": "String",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormRange_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "FormRange_op0",
+          "classifier": "CheckResult",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "FormRange_op1",
+        "kind": "operation",
+        "label": "showResult",
+        "properties": {
+          "owner": "FormRange",
+          "visibility": "public",
+          "order": "1"
+        }
+      },
+      {
+        "id": "FormRange_op1_p0",
+        "kind": "parameter",
+        "label": "result",
+        "properties": {
+          "owner": "FormRange_op1",
+          "classifier": "CheckResult",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormRange_op1_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "FormRange_op1",
+          "classifier": "Void",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "ControlRange",
+        "kind": "class",
+        "label": "ControlRange",
+        "properties": {
+          "role": "control",
+          "description": "Управление составом"
+        }
+      },
+      {
+        "id": "ControlRange_a0",
+        "kind": "attribute",
+        "label": "expectedVersion",
+        "properties": {
+          "owner": "ControlRange",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlRange_op0",
+        "kind": "operation",
+        "label": "check",
+        "properties": {
+          "owner": "ControlRange",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlRange_op0_p0",
+        "kind": "parameter",
+        "label": "version",
+        "properties": {
+          "owner": "ControlRange_op0",
+          "classifier": "Version",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlRange_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "ControlRange_op0",
+          "classifier": "CheckResult",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "ControlRange_op1",
+        "kind": "operation",
+        "label": "save",
+        "properties": {
+          "owner": "ControlRange",
+          "visibility": "public",
+          "order": "1"
+        }
+      },
+      {
+        "id": "ControlRange_op1_p0",
+        "kind": "parameter",
+        "label": "version",
+        "properties": {
+          "owner": "ControlRange_op1",
+          "classifier": "Version",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlRange_op1_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "ControlRange_op1",
+          "classifier": "CheckResult",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "Version",
+        "kind": "class",
+        "label": "Version",
+        "properties": {
+          "role": "entity",
+          "description": "Версия состава"
+        }
+      },
+      {
+        "id": "Version_a0",
+        "kind": "attribute",
+        "label": "configurationId",
+        "properties": {
+          "owner": "Version",
+          "classifier": "UUID",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Version_a1",
+        "kind": "attribute",
+        "label": "number",
+        "properties": {
+          "owner": "Version",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "1"
+        }
+      },
+      {
+        "id": "Version_a2",
+        "kind": "attribute",
+        "label": "createdAt",
+        "properties": {
+          "owner": "Version",
+          "classifier": "DateTime",
+          "visibility": "private",
+          "order": "2"
+        }
+      },
+      {
+        "id": "Version_a3",
+        "kind": "attribute",
+        "label": "state",
+        "properties": {
+          "owner": "Version",
+          "classifier": "VersionState",
+          "visibility": "private",
+          "order": "3"
+        }
+      },
+      {
+        "id": "Version_op0",
+        "kind": "operation",
+        "label": "getSlots",
+        "properties": {
+          "owner": "Version",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Version_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "Version_op0",
+          "classifier": "SlotList",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "Version_op1",
+        "kind": "operation",
+        "label": "save",
+        "properties": {
+          "owner": "Version",
+          "visibility": "public",
+          "order": "1"
+        }
+      },
+      {
+        "id": "Version_op1_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "Version_op1",
+          "classifier": "Integer",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "Slot",
+        "kind": "class",
+        "label": "Slot",
+        "properties": {
+          "role": "entity",
+          "description": "Позиция состава"
+        }
+      },
+      {
+        "id": "Slot_a0",
+        "kind": "attribute",
+        "label": "lineNo",
+        "properties": {
+          "owner": "Slot",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Slot_a1",
+        "kind": "attribute",
+        "label": "componentCode",
+        "properties": {
+          "owner": "Slot",
+          "classifier": "String",
+          "visibility": "private",
+          "order": "1",
+          "derived": "true",
+          "lower": "0",
+          "upper": "1"
+        }
+      },
+      {
+        "id": "Slot_a2",
+        "kind": "attribute",
+        "label": "quantity",
+        "properties": {
+          "owner": "Slot",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "2"
+        }
+      },
+      {
+        "id": "Slot_a3",
+        "kind": "attribute",
+        "label": "unitPrice",
+        "properties": {
+          "owner": "Slot",
+          "classifier": "Decimal",
+          "visibility": "private",
+          "order": "3",
+          "derived": "true",
+          "lower": "0",
+          "upper": "1"
+        }
+      },
+      {
+        "id": "Slot_a4",
+        "kind": "attribute",
+        "label": "massKg",
+        "properties": {
+          "owner": "Slot",
+          "classifier": "Decimal",
+          "visibility": "private",
+          "order": "4",
+          "derived": "true",
+          "lower": "0",
+          "upper": "1"
+        }
+      },
+      {
+        "id": "Slot_op0",
+        "kind": "operation",
+        "label": "cost",
+        "properties": {
+          "owner": "Slot",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Slot_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "Slot_op0",
+          "classifier": "Decimal",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "Slot_op1",
+        "kind": "operation",
+        "label": "mass",
+        "properties": {
+          "owner": "Slot",
+          "visibility": "public",
+          "order": "1"
+        }
+      },
+      {
+        "id": "Slot_op1_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "Slot_op1",
+          "classifier": "Decimal",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "FormCard",
+        "kind": "class",
+        "label": "FormCard",
+        "properties": {
+          "role": "boundary",
+          "description": "Форма карточки"
+        }
+      },
+      {
+        "id": "FormCard_a0",
+        "kind": "attribute",
+        "label": "cardId",
+        "properties": {
+          "owner": "FormCard",
+          "classifier": "UUID",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormCard_op0",
+        "kind": "operation",
+        "label": "submit",
+        "properties": {
+          "owner": "FormCard",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormCard_op0_p0",
+        "kind": "parameter",
+        "label": "title",
+        "properties": {
+          "owner": "FormCard_op0",
+          "classifier": "String",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormCard_op0_p1",
+        "kind": "parameter",
+        "label": "description",
+        "properties": {
+          "owner": "FormCard_op0",
+          "classifier": "String",
+          "direction": "in",
+          "order": "1"
+        }
+      },
+      {
+        "id": "FormCard_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "FormCard_op0",
+          "classifier": "Revision",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "FormCard_op1",
+        "kind": "operation",
+        "label": "showResult",
+        "properties": {
+          "owner": "FormCard",
+          "visibility": "public",
+          "order": "1"
+        }
+      },
+      {
+        "id": "FormCard_op1_p0",
+        "kind": "parameter",
+        "label": "result",
+        "properties": {
+          "owner": "FormCard_op1",
+          "classifier": "CheckResult",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormCard_op1_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "FormCard_op1",
+          "classifier": "Void",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "ControlCard",
+        "kind": "class",
+        "label": "ControlCard",
+        "properties": {
+          "role": "control",
+          "description": "Подготовка карточки"
+        }
+      },
+      {
+        "id": "ControlCard_a0",
+        "kind": "attribute",
+        "label": "markupRate",
+        "properties": {
+          "owner": "ControlCard",
+          "classifier": "Decimal",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlCard_a1",
+        "kind": "attribute",
+        "label": "commissionRate",
+        "properties": {
+          "owner": "ControlCard",
+          "classifier": "Decimal",
+          "visibility": "private",
+          "order": "1"
+        }
+      },
+      {
+        "id": "ControlCard_op0",
+        "kind": "operation",
+        "label": "calculatePrice",
+        "properties": {
+          "owner": "ControlCard",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlCard_op0_p0",
+        "kind": "parameter",
+        "label": "version",
+        "properties": {
+          "owner": "ControlCard_op0",
+          "classifier": "Version",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlCard_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "ControlCard_op0",
+          "classifier": "Decimal",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "ControlCard_op1",
+        "kind": "operation",
+        "label": "calculateMass",
+        "properties": {
+          "owner": "ControlCard",
+          "visibility": "public",
+          "order": "1"
+        }
+      },
+      {
+        "id": "ControlCard_op1_p0",
+        "kind": "parameter",
+        "label": "version",
+        "properties": {
+          "owner": "ControlCard_op1",
+          "classifier": "Version",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlCard_op1_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "ControlCard_op1",
+          "classifier": "Decimal",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "ControlCard_op2",
+        "kind": "operation",
+        "label": "create",
+        "properties": {
+          "owner": "ControlCard",
+          "visibility": "public",
+          "order": "2"
+        }
+      },
+      {
+        "id": "ControlCard_op2_p0",
+        "kind": "parameter",
+        "label": "card",
+        "properties": {
+          "owner": "ControlCard_op2",
+          "classifier": "Card",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlCard_op2_p1",
+        "kind": "parameter",
+        "label": "version",
+        "properties": {
+          "owner": "ControlCard_op2",
+          "classifier": "Version",
+          "direction": "in",
+          "order": "1"
+        }
+      },
+      {
+        "id": "ControlCard_op2_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "ControlCard_op2",
+          "classifier": "Revision",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "Card",
+        "kind": "class",
+        "label": "Card",
+        "properties": {
+          "role": "entity",
+          "description": "Карточка"
+        }
+      },
+      {
+        "id": "Card_a0",
+        "kind": "attribute",
+        "label": "id",
+        "properties": {
+          "owner": "Card",
+          "classifier": "UUID",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Card_a1",
+        "kind": "attribute",
+        "label": "sellerCode",
+        "properties": {
+          "owner": "Card",
+          "classifier": "String",
+          "visibility": "private",
+          "order": "1"
+        }
+      },
+      {
+        "id": "Card_a2",
+        "kind": "attribute",
+        "label": "name",
+        "properties": {
+          "owner": "Card",
+          "classifier": "String",
+          "visibility": "private",
+          "order": "2"
+        }
+      },
+      {
+        "id": "Card_op0",
+        "kind": "operation",
+        "label": "newRevision",
+        "properties": {
+          "owner": "Card",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Card_op0_p0",
+        "kind": "parameter",
+        "label": "version",
+        "properties": {
+          "owner": "Card_op0",
+          "classifier": "Version",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Card_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "Card_op0",
+          "classifier": "Revision",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "Revision",
+        "kind": "class",
+        "label": "Revision",
+        "properties": {
+          "role": "entity",
+          "description": "Ревизия карточки"
+        }
+      },
+      {
+        "id": "Revision_a0",
+        "kind": "attribute",
+        "label": "number",
+        "properties": {
+          "owner": "Revision",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Revision_a1",
+        "kind": "attribute",
+        "label": "title",
+        "properties": {
+          "owner": "Revision",
+          "classifier": "String",
+          "visibility": "private",
+          "order": "1"
+        }
+      },
+      {
+        "id": "Revision_a2",
+        "kind": "attribute",
+        "label": "description",
+        "properties": {
+          "owner": "Revision",
+          "classifier": "String",
+          "visibility": "private",
+          "order": "2"
+        }
+      },
+      {
+        "id": "Revision_a3",
+        "kind": "attribute",
+        "label": "priceRub",
+        "properties": {
+          "owner": "Revision",
+          "classifier": "Decimal",
+          "visibility": "private",
+          "order": "3",
+          "derived": "true"
+        }
+      },
+      {
+        "id": "Revision_a4",
+        "kind": "attribute",
+        "label": "massKg",
+        "properties": {
+          "owner": "Revision",
+          "classifier": "Decimal",
+          "visibility": "private",
+          "order": "4",
+          "derived": "true"
+        }
+      },
+      {
+        "id": "Revision_a5",
+        "kind": "attribute",
+        "label": "state",
+        "properties": {
+          "owner": "Revision",
+          "classifier": "RevisionState",
+          "visibility": "private",
+          "order": "5"
+        }
+      },
+      {
+        "id": "Revision_op0",
+        "kind": "operation",
+        "label": "approve",
+        "properties": {
+          "owner": "Revision",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Revision_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "Revision_op0",
+          "classifier": "Boolean",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "Revision_op1",
+        "kind": "operation",
+        "label": "markStale",
+        "properties": {
+          "owner": "Revision",
+          "visibility": "public",
+          "order": "1"
+        }
+      },
+      {
+        "id": "Revision_op1_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "Revision_op1",
+          "classifier": "Void",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "FormApproval",
+        "kind": "class",
+        "label": "FormApproval",
+        "properties": {
+          "role": "boundary",
+          "description": "Форма согласования"
+        }
+      },
+      {
+        "id": "FormApproval_a0",
+        "kind": "attribute",
+        "label": "revisionNo",
+        "properties": {
+          "owner": "FormApproval",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormApproval_op0",
+        "kind": "operation",
+        "label": "requestCheck",
+        "properties": {
+          "owner": "FormApproval",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormApproval_op0_p0",
+        "kind": "parameter",
+        "label": "revision",
+        "properties": {
+          "owner": "FormApproval_op0",
+          "classifier": "Revision",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormApproval_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "FormApproval_op0",
+          "classifier": "CheckResult",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "FormApproval_op1",
+        "kind": "operation",
+        "label": "showResult",
+        "properties": {
+          "owner": "FormApproval",
+          "visibility": "public",
+          "order": "1"
+        }
+      },
+      {
+        "id": "FormApproval_op1_p0",
+        "kind": "parameter",
+        "label": "result",
+        "properties": {
+          "owner": "FormApproval_op1",
+          "classifier": "CheckResult",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "FormApproval_op1_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "FormApproval_op1",
+          "classifier": "Void",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "ControlApproval",
+        "kind": "class",
+        "label": "ControlApproval",
+        "properties": {
+          "role": "control",
+          "description": "Проверка готовности"
+        }
+      },
+      {
+        "id": "ControlApproval_a0",
+        "kind": "attribute",
+        "label": "requiredImageCount",
+        "properties": {
+          "owner": "ControlApproval",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlApproval_op0",
+        "kind": "operation",
+        "label": "check",
+        "properties": {
+          "owner": "ControlApproval",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlApproval_op0_p0",
+        "kind": "parameter",
+        "label": "revision",
+        "properties": {
+          "owner": "ControlApproval_op0",
+          "classifier": "Revision",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlApproval_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "ControlApproval_op0",
+          "classifier": "CheckResult",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "ControlApproval_op1",
+        "kind": "operation",
+        "label": "approve",
+        "properties": {
+          "owner": "ControlApproval",
+          "visibility": "public",
+          "order": "1"
+        }
+      },
+      {
+        "id": "ControlApproval_op1_p0",
+        "kind": "parameter",
+        "label": "revision",
+        "properties": {
+          "owner": "ControlApproval_op1",
+          "classifier": "Revision",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "ControlApproval_op1_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "ControlApproval_op1",
+          "classifier": "CheckResult",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "Image",
+        "kind": "class",
+        "label": "Image",
+        "properties": {
+          "role": "entity",
+          "description": "Изображение"
+        }
+      },
+      {
+        "id": "Image_a0",
+        "kind": "attribute",
+        "label": "id",
+        "properties": {
+          "owner": "Image",
+          "classifier": "UUID",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Image_a1",
+        "kind": "attribute",
+        "label": "uri",
+        "properties": {
+          "owner": "Image",
+          "classifier": "String",
+          "visibility": "private",
+          "order": "1"
+        }
+      },
+      {
+        "id": "Image_a2",
+        "kind": "attribute",
+        "label": "widthPx",
+        "properties": {
+          "owner": "Image",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "2"
+        }
+      },
+      {
+        "id": "Image_a3",
+        "kind": "attribute",
+        "label": "heightPx",
+        "properties": {
+          "owner": "Image",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "3"
+        }
+      },
+      {
+        "id": "Image_op0",
+        "kind": "operation",
+        "label": "validate",
+        "properties": {
+          "owner": "Image",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Image_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "Image_op0",
+          "classifier": "CheckResult",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "Attempt",
+        "kind": "class",
+        "label": "Attempt",
+        "properties": {
+          "role": "entity",
+          "description": "Попытка публикации"
+        }
+      },
+      {
+        "id": "Attempt_a0",
+        "kind": "attribute",
+        "label": "number",
+        "properties": {
+          "owner": "Attempt",
+          "classifier": "Integer",
+          "visibility": "private",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Attempt_a1",
+        "kind": "attribute",
+        "label": "externalTaskId",
+        "properties": {
+          "owner": "Attempt",
+          "classifier": "String",
+          "visibility": "private",
+          "order": "1",
+          "lower": "0",
+          "upper": "1"
+        }
+      },
+      {
+        "id": "Attempt_a2",
+        "kind": "attribute",
+        "label": "state",
+        "properties": {
+          "owner": "Attempt",
+          "classifier": "AttemptState",
+          "visibility": "private",
+          "order": "2"
+        }
+      },
+      {
+        "id": "Attempt_a3",
+        "kind": "attribute",
+        "label": "createdAt",
+        "properties": {
+          "owner": "Attempt",
+          "classifier": "DateTime",
+          "visibility": "private",
+          "order": "3"
+        }
+      },
+      {
+        "id": "Attempt_op0",
+        "kind": "operation",
+        "label": "recordResult",
+        "properties": {
+          "owner": "Attempt",
+          "visibility": "public",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Attempt_op0_p0",
+        "kind": "parameter",
+        "label": "state",
+        "properties": {
+          "owner": "Attempt_op0",
+          "classifier": "AttemptState",
+          "direction": "in",
+          "order": "0"
+        }
+      },
+      {
+        "id": "Attempt_op0_return",
+        "kind": "parameter",
+        "label": "",
+        "properties": {
+          "owner": "Attempt_op0",
+          "classifier": "Void",
+          "direction": "return",
+          "order": "99"
+        }
+      },
+      {
+        "id": "classes",
+        "kind": "diagram",
+        "label": "Диаграмма классов",
+        "properties": {
+          "type": "class"
+        }
+      },
+      {
+        "id": "v_classes_FormRange",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "FormRange",
+          "compartments": "name"
+        }
+      },
+      {
+        "id": "v_classes_FormApproval",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "FormApproval",
+          "compartments": "name"
+        }
+      },
+      {
+        "id": "v_classes_FormCard",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "FormCard",
+          "compartments": "name"
+        }
+      },
+      {
+        "id": "v_classes_ControlRange",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "ControlRange"
+        }
+      },
+      {
+        "id": "v_classes_ControlApproval",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "ControlApproval"
+        }
+      },
+      {
+        "id": "v_classes_ControlCard",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "ControlCard"
+        }
+      },
+      {
+        "id": "v_classes_Version",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "Version"
+        }
+      },
+      {
+        "id": "v_classes_Revision",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "Revision"
+        }
+      },
+      {
+        "id": "v_classes_Card",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "Card"
+        }
+      },
+      {
+        "id": "v_classes_Slot",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "Slot"
+        }
+      },
+      {
+        "id": "v_classes_Image",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "Image"
+        }
+      },
+      {
+        "id": "v_classes_Attempt",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "Attempt"
+        }
+      },
+      {
+        "id": "r_FormRange_ControlRange",
+        "kind": "dependency",
+        "label": "",
+        "properties": {
+          "from": "FormRange",
+          "to": "ControlRange"
+        }
+      },
+      {
+        "id": "v_classes_r_FormRange_ControlRange",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_FormRange_ControlRange",
+          "from": "v_classes_FormRange",
+          "to": "v_classes_ControlRange"
+        }
+      },
+      {
+        "id": "r_ControlRange_Version",
+        "kind": "dependency",
+        "label": "",
+        "properties": {
+          "from": "ControlRange",
+          "to": "Version"
+        }
+      },
+      {
+        "id": "v_classes_r_ControlRange_Version",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_ControlRange_Version",
+          "from": "v_classes_ControlRange",
+          "to": "v_classes_Version"
+        }
+      },
+      {
+        "id": "r_Version_Slot",
+        "kind": "association",
+        "label": "",
+        "properties": {}
+      },
+      {
+        "id": "r_Version_Slot_0",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Version_Slot",
+          "classifier": "Version",
+          "lower": "1",
+          "upper": "1",
+          "order": "0"
+        }
+      },
+      {
+        "id": "r_Version_Slot_1",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Version_Slot",
+          "classifier": "Slot",
+          "lower": "0",
+          "upper": "*",
+          "order": "1",
+          "aggregation": "composite"
+        }
+      },
+      {
+        "id": "v_classes_r_Version_Slot",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_Version_Slot",
+          "from": "v_classes_Version",
+          "to": "v_classes_Slot"
+        }
+      },
+      {
+        "id": "r_FormCard_ControlCard",
+        "kind": "dependency",
+        "label": "",
+        "properties": {
+          "from": "FormCard",
+          "to": "ControlCard"
+        }
+      },
+      {
+        "id": "v_classes_r_FormCard_ControlCard",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_FormCard_ControlCard",
+          "from": "v_classes_FormCard",
+          "to": "v_classes_ControlCard"
+        }
+      },
+      {
+        "id": "r_ControlCard_Card",
+        "kind": "dependency",
+        "label": "",
+        "properties": {
+          "from": "ControlCard",
+          "to": "Card"
+        }
+      },
+      {
+        "id": "v_classes_r_ControlCard_Card",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_ControlCard_Card",
+          "from": "v_classes_ControlCard",
+          "to": "v_classes_Card"
+        }
+      },
+      {
+        "id": "r_ControlCard_Revision",
+        "kind": "dependency",
+        "label": "",
+        "properties": {
+          "from": "ControlCard",
+          "to": "Revision"
+        }
+      },
+      {
+        "id": "v_classes_r_ControlCard_Revision",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_ControlCard_Revision",
+          "from": "v_classes_ControlCard",
+          "to": "v_classes_Revision"
+        }
+      },
+      {
+        "id": "r_Card_Revision",
+        "kind": "association",
+        "label": "",
+        "properties": {}
+      },
+      {
+        "id": "r_Card_Revision_0",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Card_Revision",
+          "classifier": "Card",
+          "lower": "1",
+          "upper": "1",
+          "order": "0"
+        }
+      },
+      {
+        "id": "r_Card_Revision_1",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Card_Revision",
+          "classifier": "Revision",
+          "lower": "0",
+          "upper": "*",
+          "order": "1",
+          "aggregation": "composite"
+        }
+      },
+      {
+        "id": "v_classes_r_Card_Revision",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_Card_Revision",
+          "from": "v_classes_Card",
+          "to": "v_classes_Revision"
+        }
+      },
+      {
+        "id": "r_Revision_Version",
+        "kind": "association",
+        "label": "",
+        "properties": {}
+      },
+      {
+        "id": "r_Revision_Version_0",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Revision_Version",
+          "classifier": "Revision",
+          "lower": "0",
+          "upper": "*",
+          "order": "1"
+        }
+      },
+      {
+        "id": "r_Revision_Version_1",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Revision_Version",
+          "classifier": "Version",
+          "lower": "1",
+          "upper": "1",
+          "order": "0"
+        }
+      },
+      {
+        "id": "v_classes_r_Revision_Version",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_Revision_Version",
+          "from": "v_classes_Version",
+          "to": "v_classes_Revision"
+        }
+      },
+      {
+        "id": "r_FormApproval_ControlApproval",
+        "kind": "dependency",
+        "label": "",
+        "properties": {
+          "from": "FormApproval",
+          "to": "ControlApproval"
+        }
+      },
+      {
+        "id": "v_classes_r_FormApproval_ControlApproval",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_FormApproval_ControlApproval",
+          "from": "v_classes_FormApproval",
+          "to": "v_classes_ControlApproval"
+        }
+      },
+      {
+        "id": "r_ControlApproval_Revision",
+        "kind": "dependency",
+        "label": "",
+        "properties": {
+          "from": "ControlApproval",
+          "to": "Revision"
+        }
+      },
+      {
+        "id": "v_classes_r_ControlApproval_Revision",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_ControlApproval_Revision",
+          "from": "v_classes_ControlApproval",
+          "to": "v_classes_Revision"
+        }
+      },
+      {
+        "id": "r_Revision_Image",
+        "kind": "association",
+        "label": "",
+        "properties": {}
+      },
+      {
+        "id": "r_Revision_Image_0",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Revision_Image",
+          "classifier": "Revision",
+          "lower": "0",
+          "upper": "*",
+          "order": "0"
+        }
+      },
+      {
+        "id": "r_Revision_Image_1",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Revision_Image",
+          "classifier": "Image",
+          "lower": "0",
+          "upper": "*",
+          "order": "1"
+        }
+      },
+      {
+        "id": "v_classes_r_Revision_Image",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_Revision_Image",
+          "from": "v_classes_Revision",
+          "to": "v_classes_Image"
+        }
+      },
+      {
+        "id": "r_Revision_Attempt",
+        "kind": "association",
+        "label": "",
+        "properties": {}
+      },
+      {
+        "id": "r_Revision_Attempt_0",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Revision_Attempt",
+          "classifier": "Revision",
+          "lower": "1",
+          "upper": "1",
+          "order": "0"
+        }
+      },
+      {
+        "id": "r_Revision_Attempt_1",
+        "kind": "end",
+        "label": "",
+        "properties": {
+          "owner": "r_Revision_Attempt",
+          "classifier": "Attempt",
+          "lower": "0",
+          "upper": "*",
+          "order": "1",
+          "aggregation": "composite"
+        }
+      },
+      {
+        "id": "v_classes_r_Revision_Attempt",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "classes",
+          "element": "r_Revision_Attempt",
+          "from": "v_classes_Revision",
+          "to": "v_classes_Attempt"
+        }
+      },
+      {
+        "id": "work",
+        "kind": "activity",
+        "label": "Подготовка и публикация карточки",
+        "properties": {}
+      },
+      {
+        "id": "activity",
+        "kind": "diagram",
+        "label": "Деятельность",
+        "properties": {
+          "type": "activity",
+          "activity": "work"
+        }
+      },
+      {
+        "id": "manager",
+        "kind": "actor",
+        "label": "Менеджер",
+        "properties": {}
+      },
+      {
+        "id": "manager_lane",
+        "kind": "partition",
+        "label": "МЕНЕДЖЕР",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_manager_lane",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "manager_lane"
+        }
+      },
+      {
+        "id": "developer",
+        "kind": "actor",
+        "label": "Разработчик",
+        "properties": {}
+      },
+      {
+        "id": "developer_lane",
+        "kind": "partition",
+        "label": "РАЗРАБОТЧИК",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_developer_lane",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "developer_lane"
+        }
+      },
+      {
+        "id": "designer",
+        "kind": "actor",
+        "label": "Дизайнер",
+        "properties": {}
+      },
+      {
+        "id": "designer_lane",
+        "kind": "partition",
+        "label": "ДИЗАЙНЕР",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_designer_lane",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "designer_lane"
+        }
+      },
+      {
+        "id": "director",
+        "kind": "actor",
+        "label": "Генеральный директор",
+        "properties": {}
+      },
+      {
+        "id": "director_lane",
+        "kind": "partition",
+        "label": "ГЕНЕРАЛЬНЫЙ ДИРЕКТОР",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_director_lane",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "director_lane"
+        }
+      },
+      {
+        "id": "start",
+        "kind": "initial",
+        "label": "",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_start",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "start",
+          "parent": "v_activity_manager_lane"
+        }
+      },
+      {
+        "id": "member_start",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "manager_lane",
+          "element": "start"
+        }
+      },
+      {
+        "id": "register",
+        "kind": "action",
+        "label": "Создать черновик\nкарточки",
+        "properties": {
+          "owner": "work",
+          "kind": "opaque"
+        }
+      },
+      {
+        "id": "v_activity_register",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "register",
+          "parent": "v_activity_manager_lane"
+        }
+      },
+      {
+        "id": "member_register",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "manager_lane",
+          "element": "register"
+        }
+      },
+      {
+        "id": "merge_compose",
+        "kind": "merge",
+        "label": "",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_merge_compose",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "merge_compose",
+          "parent": "v_activity_developer_lane"
+        }
+      },
+      {
+        "id": "member_merge_compose",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "developer_lane",
+          "element": "merge_compose"
+        }
+      },
+      {
+        "id": "compose",
+        "kind": "action",
+        "label": "Подготовить и\nпроверить состав",
+        "properties": {
+          "owner": "work",
+          "kind": "opaque"
+        }
+      },
+      {
+        "id": "v_activity_compose",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "compose",
+          "parent": "v_activity_developer_lane"
+        }
+      },
+      {
+        "id": "member_compose",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "developer_lane",
+          "element": "compose"
+        }
+      },
+      {
+        "id": "valid",
+        "kind": "decision",
+        "label": "Состав\nкорректен?",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_valid",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "valid",
+          "parent": "v_activity_developer_lane"
+        }
+      },
+      {
+        "id": "member_valid",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "developer_lane",
+          "element": "valid"
+        }
+      },
+      {
+        "id": "fork",
+        "kind": "fork",
+        "label": "",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_fork",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "fork",
+          "parent": "v_activity_manager_lane"
+        }
+      },
+      {
+        "id": "member_fork",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "manager_lane",
+          "element": "fork"
+        }
+      },
+      {
+        "id": "calc",
+        "kind": "action",
+        "label": "Рассчитать\nцену и массу",
+        "properties": {
+          "owner": "work",
+          "kind": "opaque"
+        }
+      },
+      {
+        "id": "v_activity_calc",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "calc",
+          "parent": "v_activity_manager_lane"
+        }
+      },
+      {
+        "id": "member_calc",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "manager_lane",
+          "element": "calc"
+        }
+      },
+      {
+        "id": "images",
+        "kind": "action",
+        "label": "Подготовить\nизображения",
+        "properties": {
+          "owner": "work",
+          "kind": "opaque"
+        }
+      },
+      {
+        "id": "v_activity_images",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "images",
+          "parent": "v_activity_designer_lane"
+        }
+      },
+      {
+        "id": "member_images",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "designer_lane",
+          "element": "images"
+        }
+      },
+      {
+        "id": "join",
+        "kind": "join",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "joinSpec": "and"
+        }
+      },
+      {
+        "id": "v_activity_join",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "join",
+          "parent": "v_activity_manager_lane"
+        }
+      },
+      {
+        "id": "member_join",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "manager_lane",
+          "element": "join"
+        }
+      },
+      {
+        "id": "create",
+        "kind": "action",
+        "label": "Сохранить\nревизию",
+        "properties": {
+          "owner": "work",
+          "kind": "opaque"
+        }
+      },
+      {
+        "id": "v_activity_create",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "create",
+          "parent": "v_activity_manager_lane"
+        }
+      },
+      {
+        "id": "member_create",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "manager_lane",
+          "element": "create"
+        }
+      },
+      {
+        "id": "review",
+        "kind": "action",
+        "label": "Согласовать\nревизию",
+        "properties": {
+          "owner": "work",
+          "kind": "opaque"
+        }
+      },
+      {
+        "id": "v_activity_review",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "review",
+          "parent": "v_activity_director_lane"
+        }
+      },
+      {
+        "id": "member_review",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "director_lane",
+          "element": "review"
+        }
+      },
+      {
+        "id": "approved",
+        "kind": "decision",
+        "label": "Утверждена?",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_approved",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "approved",
+          "parent": "v_activity_director_lane"
+        }
+      },
+      {
+        "id": "member_approved",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "director_lane",
+          "element": "approved"
+        }
+      },
+      {
+        "id": "publish",
+        "kind": "action",
+        "label": "Передать ревизию\nна публикацию",
+        "properties": {
+          "owner": "work",
+          "kind": "opaque"
+        }
+      },
+      {
+        "id": "v_activity_publish",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "publish",
+          "parent": "v_activity_manager_lane"
+        }
+      },
+      {
+        "id": "member_publish",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "manager_lane",
+          "element": "publish"
+        }
+      },
+      {
+        "id": "final",
+        "kind": "activityFinal",
+        "label": "",
+        "properties": {
+          "owner": "work"
+        }
+      },
+      {
+        "id": "v_activity_final",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "final",
+          "parent": "v_activity_manager_lane"
+        }
+      },
+      {
+        "id": "member_final",
+        "kind": "partitionMember",
+        "label": "",
+        "properties": {
+          "owner": "manager_lane",
+          "element": "final"
+        }
+      },
+      {
+        "id": "f1",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "start",
+          "to": "register"
+        }
+      },
+      {
+        "id": "v_activity_f1",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f1",
+          "from": "v_activity_start",
+          "to": "v_activity_register"
+        }
+      },
+      {
+        "id": "f2",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "register",
+          "to": "merge_compose"
+        }
+      },
+      {
+        "id": "v_activity_f2",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f2",
+          "from": "v_activity_register",
+          "to": "v_activity_merge_compose"
+        }
+      },
+      {
+        "id": "f3",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "merge_compose",
+          "to": "compose"
+        }
+      },
+      {
+        "id": "v_activity_f3",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f3",
+          "from": "v_activity_merge_compose",
+          "to": "v_activity_compose"
+        }
+      },
+      {
+        "id": "f4",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "compose",
+          "to": "valid"
+        }
+      },
+      {
+        "id": "v_activity_f4",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f4",
+          "from": "v_activity_compose",
+          "to": "v_activity_valid"
+        }
+      },
+      {
+        "id": "f5",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "valid",
+          "to": "merge_compose",
+          "guard": "нет"
+        }
+      },
+      {
+        "id": "v_activity_f5",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f5",
+          "from": "v_activity_valid",
+          "to": "v_activity_merge_compose"
+        }
+      },
+      {
+        "id": "f6",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "valid",
+          "to": "fork",
+          "guard": "да"
+        }
+      },
+      {
+        "id": "v_activity_f6",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f6",
+          "from": "v_activity_valid",
+          "to": "v_activity_fork"
+        }
+      },
+      {
+        "id": "f8",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "fork",
+          "to": "calc"
+        }
+      },
+      {
+        "id": "v_activity_f8",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f8",
+          "from": "v_activity_fork",
+          "to": "v_activity_calc"
+        }
+      },
+      {
+        "id": "f9",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "fork",
+          "to": "images"
+        }
+      },
+      {
+        "id": "v_activity_f9",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f9",
+          "from": "v_activity_fork",
+          "to": "v_activity_images"
+        }
+      },
+      {
+        "id": "f10",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "calc",
+          "to": "join"
+        }
+      },
+      {
+        "id": "v_activity_f10",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f10",
+          "from": "v_activity_calc",
+          "to": "v_activity_join"
+        }
+      },
+      {
+        "id": "f11",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "images",
+          "to": "join"
+        }
+      },
+      {
+        "id": "v_activity_f11",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f11",
+          "from": "v_activity_images",
+          "to": "v_activity_join"
+        }
+      },
+      {
+        "id": "f12",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "join",
+          "to": "create"
+        }
+      },
+      {
+        "id": "v_activity_f12",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f12",
+          "from": "v_activity_join",
+          "to": "v_activity_create"
+        }
+      },
+      {
+        "id": "f13",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "create",
+          "to": "review"
+        }
+      },
+      {
+        "id": "v_activity_f13",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f13",
+          "from": "v_activity_create",
+          "to": "v_activity_review"
+        }
+      },
+      {
+        "id": "f14",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "review",
+          "to": "approved"
+        }
+      },
+      {
+        "id": "v_activity_f14",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f14",
+          "from": "v_activity_review",
+          "to": "v_activity_approved"
+        }
+      },
+      {
+        "id": "f15",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "approved",
+          "to": "merge_compose",
+          "guard": "нет"
+        }
+      },
+      {
+        "id": "v_activity_f15",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f15",
+          "from": "v_activity_approved",
+          "to": "v_activity_merge_compose"
+        }
+      },
+      {
+        "id": "f16",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "approved",
+          "to": "publish",
+          "guard": "да"
+        }
+      },
+      {
+        "id": "v_activity_f16",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f16",
+          "from": "v_activity_approved",
+          "to": "v_activity_publish"
+        }
+      },
+      {
+        "id": "f17",
+        "kind": "controlFlow",
+        "label": "",
+        "properties": {
+          "owner": "work",
+          "from": "publish",
+          "to": "final"
+        }
+      },
+      {
+        "id": "v_activity_f17",
+        "kind": "view",
+        "label": "",
+        "properties": {
+          "diagram": "activity",
+          "element": "f17",
+          "from": "v_activity_publish",
+          "to": "v_activity_final"
+        }
+      },
+      {
+        "id": "VersionState",
+        "kind": "enumeration",
+        "label": "VersionState",
+        "properties": {}
+      },
+      {
+        "id": "VersionState_DRAFT",
+        "kind": "literal",
+        "label": "DRAFT",
+        "properties": {
+          "owner": "VersionState",
+          "order": "0"
+        }
+      },
+      {
+        "id": "VersionState_CHECKED",
+        "kind": "literal",
+        "label": "CHECKED",
+        "properties": {
+          "owner": "VersionState",
+          "order": "1"
+        }
+      },
+      {
+        "id": "VersionState_FROZEN",
+        "kind": "literal",
+        "label": "FROZEN",
+        "properties": {
+          "owner": "VersionState",
+          "order": "2"
+        }
+      },
+      {
+        "id": "AttemptState",
+        "kind": "enumeration",
+        "label": "AttemptState",
+        "properties": {}
+      },
+      {
+        "id": "AttemptState_NEW",
+        "kind": "literal",
+        "label": "NEW",
+        "properties": {
+          "owner": "AttemptState",
+          "order": "0"
+        }
+      },
+      {
+        "id": "AttemptState_ACCEPTED",
+        "kind": "literal",
+        "label": "ACCEPTED",
+        "properties": {
+          "owner": "AttemptState",
+          "order": "1"
+        }
+      },
+      {
+        "id": "AttemptState_PUBLISHED",
+        "kind": "literal",
+        "label": "PUBLISHED",
+        "properties": {
+          "owner": "AttemptState",
+          "order": "2"
+        }
+      },
+      {
+        "id": "AttemptState_REJECTED",
+        "kind": "literal",
+        "label": "REJECTED",
+        "properties": {
+          "owner": "AttemptState",
+          "order": "3"
+        }
+      },
+      {
+        "id": "AttemptState_TEMP_ERROR",
+        "kind": "literal",
+        "label": "TEMP_ERROR",
+        "properties": {
+          "owner": "AttemptState",
+          "order": "4"
+        }
+      },
+      {
+        "id": "AttemptState_UNKNOWN",
+        "kind": "literal",
+        "label": "UNKNOWN",
+        "properties": {
+          "owner": "AttemptState",
+          "order": "5"
+        }
+      }
+    ]
+  },
+  "source": "uml ppois4 \"Модель проектирования ИС карточек ООО «Юкомс»\"\ndatatype UUID UUID\ndatatype String String\ndatatype Integer Integer\ndatatype Decimal Decimal\ndatatype Boolean Boolean\ndatatype DateTime DateTime\ndatatype Void Void\ndatatype CheckResult CheckResult\ndatatype SlotList SlotList\nenumeration RevisionState RevisionState\nliteral state_DRAFT DRAFT order=0 owner=RevisionState\nliteral state_READY READY order=1 owner=RevisionState\nliteral state_STALE STALE order=2 owner=RevisionState\nclass FormRange FormRange description=\"Форма состава\" role=boundary\nattribute FormRange_a0 draft classifier=String order=0 owner=FormRange visibility=private\noperation FormRange_op0 submit order=0 owner=FormRange visibility=public\nparameter FormRange_op0_p0 positions classifier=String direction=in order=0 owner=FormRange_op0\nparameter FormRange_op0_return \"\" classifier=CheckResult direction=return order=99 owner=FormRange_op0\noperation FormRange_op1 showResult order=1 owner=FormRange visibility=public\nparameter FormRange_op1_p0 result classifier=CheckResult direction=in order=0 owner=FormRange_op1\nparameter FormRange_op1_return \"\" classifier=Void direction=return order=99 owner=FormRange_op1\nclass ControlRange ControlRange description=\"Управление составом\" role=control\nattribute ControlRange_a0 expectedVersion classifier=Integer order=0 owner=ControlRange visibility=private\noperation ControlRange_op0 check order=0 owner=ControlRange visibility=public\nparameter ControlRange_op0_p0 version classifier=Version direction=in order=0 owner=ControlRange_op0\nparameter ControlRange_op0_return \"\" classifier=CheckResult direction=return order=99 owner=ControlRange_op0\noperation ControlRange_op1 save order=1 owner=ControlRange visibility=public\nparameter ControlRange_op1_p0 version classifier=Version direction=in order=0 owner=ControlRange_op1\nparameter ControlRange_op1_return \"\" classifier=CheckResult direction=return order=99 owner=ControlRange_op1\nclass Version Version description=\"Версия состава\" role=entity\nattribute Version_a0 configurationId classifier=UUID order=0 owner=Version visibility=private\nattribute Version_a1 number classifier=Integer order=1 owner=Version visibility=private\nattribute Version_a2 createdAt classifier=DateTime order=2 owner=Version visibility=private\nattribute Version_a3 state classifier=VersionState order=3 owner=Version visibility=private\noperation Version_op0 getSlots order=0 owner=Version visibility=public\nparameter Version_op0_return \"\" classifier=SlotList direction=return order=99 owner=Version_op0\noperation Version_op1 save order=1 owner=Version visibility=public\nparameter Version_op1_return \"\" classifier=Integer direction=return order=99 owner=Version_op1\nclass Slot Slot description=\"Позиция состава\" role=entity\nattribute Slot_a0 lineNo classifier=Integer order=0 owner=Slot visibility=private\nattribute Slot_a1 componentCode classifier=String derived=true lower=0 order=1 owner=Slot upper=1 visibility=private\nattribute Slot_a2 quantity classifier=Integer order=2 owner=Slot visibility=private\nattribute Slot_a3 unitPrice classifier=Decimal derived=true lower=0 order=3 owner=Slot upper=1 visibility=private\nattribute Slot_a4 massKg classifier=Decimal derived=true lower=0 order=4 owner=Slot upper=1 visibility=private\noperation Slot_op0 cost order=0 owner=Slot visibility=public\nparameter Slot_op0_return \"\" classifier=Decimal direction=return order=99 owner=Slot_op0\noperation Slot_op1 mass order=1 owner=Slot visibility=public\nparameter Slot_op1_return \"\" classifier=Decimal direction=return order=99 owner=Slot_op1\nclass FormCard FormCard description=\"Форма карточки\" role=boundary\nattribute FormCard_a0 cardId classifier=UUID order=0 owner=FormCard visibility=private\noperation FormCard_op0 submit order=0 owner=FormCard visibility=public\nparameter FormCard_op0_p0 title classifier=String direction=in order=0 owner=FormCard_op0\nparameter FormCard_op0_p1 description classifier=String direction=in order=1 owner=FormCard_op0\nparameter FormCard_op0_return \"\" classifier=Revision direction=return order=99 owner=FormCard_op0\noperation FormCard_op1 showResult order=1 owner=FormCard visibility=public\nparameter FormCard_op1_p0 result classifier=CheckResult direction=in order=0 owner=FormCard_op1\nparameter FormCard_op1_return \"\" classifier=Void direction=return order=99 owner=FormCard_op1\nclass ControlCard ControlCard description=\"Подготовка карточки\" role=control\nattribute ControlCard_a0 markupRate classifier=Decimal order=0 owner=ControlCard visibility=private\nattribute ControlCard_a1 commissionRate classifier=Decimal order=1 owner=ControlCard visibility=private\noperation ControlCard_op0 calculatePrice order=0 owner=ControlCard visibility=public\nparameter ControlCard_op0_p0 version classifier=Version direction=in order=0 owner=ControlCard_op0\nparameter ControlCard_op0_return \"\" classifier=Decimal direction=return order=99 owner=ControlCard_op0\noperation ControlCard_op1 calculateMass order=1 owner=ControlCard visibility=public\nparameter ControlCard_op1_p0 version classifier=Version direction=in order=0 owner=ControlCard_op1\nparameter ControlCard_op1_return \"\" classifier=Decimal direction=return order=99 owner=ControlCard_op1\noperation ControlCard_op2 create order=2 owner=ControlCard visibility=public\nparameter ControlCard_op2_p0 card classifier=Card direction=in order=0 owner=ControlCard_op2\nparameter ControlCard_op2_p1 version classifier=Version direction=in order=1 owner=ControlCard_op2\nparameter ControlCard_op2_return \"\" classifier=Revision direction=return order=99 owner=ControlCard_op2\nclass Card Card description=Карточка role=entity\nattribute Card_a0 id classifier=UUID order=0 owner=Card visibility=private\nattribute Card_a1 sellerCode classifier=String order=1 owner=Card visibility=private\nattribute Card_a2 name classifier=String order=2 owner=Card visibility=private\noperation Card_op0 newRevision order=0 owner=Card visibility=public\nparameter Card_op0_p0 version classifier=Version direction=in order=0 owner=Card_op0\nparameter Card_op0_return \"\" classifier=Revision direction=return order=99 owner=Card_op0\nclass Revision Revision description=\"Ревизия карточки\" role=entity\nattribute Revision_a0 number classifier=Integer order=0 owner=Revision visibility=private\nattribute Revision_a1 title classifier=String order=1 owner=Revision visibility=private\nattribute Revision_a2 description classifier=String order=2 owner=Revision visibility=private\nattribute Revision_a3 priceRub classifier=Decimal derived=true order=3 owner=Revision visibility=private\nattribute Revision_a4 massKg classifier=Decimal derived=true order=4 owner=Revision visibility=private\nattribute Revision_a5 state classifier=RevisionState order=5 owner=Revision visibility=private\noperation Revision_op0 approve order=0 owner=Revision visibility=public\nparameter Revision_op0_return \"\" classifier=Boolean direction=return order=99 owner=Revision_op0\noperation Revision_op1 markStale order=1 owner=Revision visibility=public\nparameter Revision_op1_return \"\" classifier=Void direction=return order=99 owner=Revision_op1\nclass FormApproval FormApproval description=\"Форма согласования\" role=boundary\nattribute FormApproval_a0 revisionNo classifier=Integer order=0 owner=FormApproval visibility=private\noperation FormApproval_op0 requestCheck order=0 owner=FormApproval visibility=public\nparameter FormApproval_op0_p0 revision classifier=Revision direction=in order=0 owner=FormApproval_op0\nparameter FormApproval_op0_return \"\" classifier=CheckResult direction=return order=99 owner=FormApproval_op0\noperation FormApproval_op1 showResult order=1 owner=FormApproval visibility=public\nparameter FormApproval_op1_p0 result classifier=CheckResult direction=in order=0 owner=FormApproval_op1\nparameter FormApproval_op1_return \"\" classifier=Void direction=return order=99 owner=FormApproval_op1\nclass ControlApproval ControlApproval description=\"Проверка готовности\" role=control\nattribute ControlApproval_a0 requiredImageCount classifier=Integer order=0 owner=ControlApproval visibility=private\noperation ControlApproval_op0 check order=0 owner=ControlApproval visibility=public\nparameter ControlApproval_op0_p0 revision classifier=Revision direction=in order=0 owner=ControlApproval_op0\nparameter ControlApproval_op0_return \"\" classifier=CheckResult direction=return order=99 owner=ControlApproval_op0\noperation ControlApproval_op1 approve order=1 owner=ControlApproval visibility=public\nparameter ControlApproval_op1_p0 revision classifier=Revision direction=in order=0 owner=ControlApproval_op1\nparameter ControlApproval_op1_return \"\" classifier=CheckResult direction=return order=99 owner=ControlApproval_op1\nclass Image Image description=Изображение role=entity\nattribute Image_a0 id classifier=UUID order=0 owner=Image visibility=private\nattribute Image_a1 uri classifier=String order=1 owner=Image visibility=private\nattribute Image_a2 widthPx classifier=Integer order=2 owner=Image visibility=private\nattribute Image_a3 heightPx classifier=Integer order=3 owner=Image visibility=private\noperation Image_op0 validate order=0 owner=Image visibility=public\nparameter Image_op0_return \"\" classifier=CheckResult direction=return order=99 owner=Image_op0\nclass Attempt Attempt description=\"Попытка публикации\" role=entity\nattribute Attempt_a0 number classifier=Integer order=0 owner=Attempt visibility=private\nattribute Attempt_a1 externalTaskId classifier=String lower=0 order=1 owner=Attempt upper=1 visibility=private\nattribute Attempt_a2 state classifier=AttemptState order=2 owner=Attempt visibility=private\nattribute Attempt_a3 createdAt classifier=DateTime order=3 owner=Attempt visibility=private\noperation Attempt_op0 recordResult order=0 owner=Attempt visibility=public\nparameter Attempt_op0_p0 state classifier=AttemptState direction=in order=0 owner=Attempt_op0\nparameter Attempt_op0_return \"\" classifier=Void direction=return order=99 owner=Attempt_op0\ndiagram classes \"Диаграмма классов\" type=class\nview v_classes_FormRange \"\" compartments=name diagram=classes element=FormRange\nview v_classes_FormApproval \"\" compartments=name diagram=classes element=FormApproval\nview v_classes_FormCard \"\" compartments=name diagram=classes element=FormCard\nview v_classes_ControlRange \"\" diagram=classes element=ControlRange\nview v_classes_ControlApproval \"\" diagram=classes element=ControlApproval\nview v_classes_ControlCard \"\" diagram=classes element=ControlCard\nview v_classes_Version \"\" diagram=classes element=Version\nview v_classes_Revision \"\" diagram=classes element=Revision\nview v_classes_Card \"\" diagram=classes element=Card\nview v_classes_Slot \"\" diagram=classes element=Slot\nview v_classes_Image \"\" diagram=classes element=Image\nview v_classes_Attempt \"\" diagram=classes element=Attempt\ndependency r_FormRange_ControlRange \"\" from=FormRange to=ControlRange\nview v_classes_r_FormRange_ControlRange \"\" diagram=classes element=r_FormRange_ControlRange from=v_classes_FormRange to=v_classes_ControlRange\ndependency r_ControlRange_Version \"\" from=ControlRange to=Version\nview v_classes_r_ControlRange_Version \"\" diagram=classes element=r_ControlRange_Version from=v_classes_ControlRange to=v_classes_Version\nassociation r_Version_Slot \"\"\nend r_Version_Slot_0 \"\" classifier=Version lower=1 order=0 owner=r_Version_Slot upper=1\nend r_Version_Slot_1 \"\" aggregation=composite classifier=Slot lower=0 order=1 owner=r_Version_Slot upper=\"*\"\nview v_classes_r_Version_Slot \"\" diagram=classes element=r_Version_Slot from=v_classes_Version to=v_classes_Slot\ndependency r_FormCard_ControlCard \"\" from=FormCard to=ControlCard\nview v_classes_r_FormCard_ControlCard \"\" diagram=classes element=r_FormCard_ControlCard from=v_classes_FormCard to=v_classes_ControlCard\ndependency r_ControlCard_Card \"\" from=ControlCard to=Card\nview v_classes_r_ControlCard_Card \"\" diagram=classes element=r_ControlCard_Card from=v_classes_ControlCard to=v_classes_Card\ndependency r_ControlCard_Revision \"\" from=ControlCard to=Revision\nview v_classes_r_ControlCard_Revision \"\" diagram=classes element=r_ControlCard_Revision from=v_classes_ControlCard to=v_classes_Revision\nassociation r_Card_Revision \"\"\nend r_Card_Revision_0 \"\" classifier=Card lower=1 order=0 owner=r_Card_Revision upper=1\nend r_Card_Revision_1 \"\" aggregation=composite classifier=Revision lower=0 order=1 owner=r_Card_Revision upper=\"*\"\nview v_classes_r_Card_Revision \"\" diagram=classes element=r_Card_Revision from=v_classes_Card to=v_classes_Revision\nassociation r_Revision_Version \"\"\nend r_Revision_Version_0 \"\" classifier=Revision lower=0 order=1 owner=r_Revision_Version upper=\"*\"\nend r_Revision_Version_1 \"\" classifier=Version lower=1 order=0 owner=r_Revision_Version upper=1\nview v_classes_r_Revision_Version \"\" diagram=classes element=r_Revision_Version from=v_classes_Version to=v_classes_Revision\ndependency r_FormApproval_ControlApproval \"\" from=FormApproval to=ControlApproval\nview v_classes_r_FormApproval_ControlApproval \"\" diagram=classes element=r_FormApproval_ControlApproval from=v_classes_FormApproval to=v_classes_ControlApproval\ndependency r_ControlApproval_Revision \"\" from=ControlApproval to=Revision\nview v_classes_r_ControlApproval_Revision \"\" diagram=classes element=r_ControlApproval_Revision from=v_classes_ControlApproval to=v_classes_Revision\nassociation r_Revision_Image \"\"\nend r_Revision_Image_0 \"\" classifier=Revision lower=0 order=0 owner=r_Revision_Image upper=\"*\"\nend r_Revision_Image_1 \"\" classifier=Image lower=0 order=1 owner=r_Revision_Image upper=\"*\"\nview v_classes_r_Revision_Image \"\" diagram=classes element=r_Revision_Image from=v_classes_Revision to=v_classes_Image\nassociation r_Revision_Attempt \"\"\nend r_Revision_Attempt_0 \"\" classifier=Revision lower=1 order=0 owner=r_Revision_Attempt upper=1\nend r_Revision_Attempt_1 \"\" aggregation=composite classifier=Attempt lower=0 order=1 owner=r_Revision_Attempt upper=\"*\"\nview v_classes_r_Revision_Attempt \"\" diagram=classes element=r_Revision_Attempt from=v_classes_Revision to=v_classes_Attempt\nactivity work \"Подготовка и публикация карточки\"\ndiagram activity Деятельность activity=work type=activity\nactor manager Менеджер\npartition manager_lane МЕНЕДЖЕР owner=work\nview v_activity_manager_lane \"\" diagram=activity element=manager_lane\nactor developer Разработчик\npartition developer_lane РАЗРАБОТЧИК owner=work\nview v_activity_developer_lane \"\" diagram=activity element=developer_lane\nactor designer Дизайнер\npartition designer_lane ДИЗАЙНЕР owner=work\nview v_activity_designer_lane \"\" diagram=activity element=designer_lane\nactor director \"Генеральный директор\"\npartition director_lane \"ГЕНЕРАЛЬНЫЙ ДИРЕКТОР\" owner=work\nview v_activity_director_lane \"\" diagram=activity element=director_lane\ninitial start \"\" owner=work\nview v_activity_start \"\" diagram=activity element=start parent=v_activity_manager_lane\npartitionMember member_start \"\" element=start owner=manager_lane\naction register \"Создать черновик\\nкарточки\" kind=opaque owner=work\nview v_activity_register \"\" diagram=activity element=register parent=v_activity_manager_lane\npartitionMember member_register \"\" element=register owner=manager_lane\nmerge merge_compose \"\" owner=work\nview v_activity_merge_compose \"\" diagram=activity element=merge_compose parent=v_activity_developer_lane\npartitionMember member_merge_compose \"\" element=merge_compose owner=developer_lane\naction compose \"Подготовить и\\nпроверить состав\" kind=opaque owner=work\nview v_activity_compose \"\" diagram=activity element=compose parent=v_activity_developer_lane\npartitionMember member_compose \"\" element=compose owner=developer_lane\ndecision valid \"Состав\\nкорректен?\" owner=work\nview v_activity_valid \"\" diagram=activity element=valid parent=v_activity_developer_lane\npartitionMember member_valid \"\" element=valid owner=developer_lane\nfork fork \"\" owner=work\nview v_activity_fork \"\" diagram=activity element=fork parent=v_activity_manager_lane\npartitionMember member_fork \"\" element=fork owner=manager_lane\naction calc \"Рассчитать\\nцену и массу\" kind=opaque owner=work\nview v_activity_calc \"\" diagram=activity element=calc parent=v_activity_manager_lane\npartitionMember member_calc \"\" element=calc owner=manager_lane\naction images \"Подготовить\\nизображения\" kind=opaque owner=work\nview v_activity_images \"\" diagram=activity element=images parent=v_activity_designer_lane\npartitionMember member_images \"\" element=images owner=designer_lane\njoin join \"\" joinSpec=and owner=work\nview v_activity_join \"\" diagram=activity element=join parent=v_activity_manager_lane\npartitionMember member_join \"\" element=join owner=manager_lane\naction create \"Сохранить\\nревизию\" kind=opaque owner=work\nview v_activity_create \"\" diagram=activity element=create parent=v_activity_manager_lane\npartitionMember member_create \"\" element=create owner=manager_lane\naction review \"Согласовать\\nревизию\" kind=opaque owner=work\nview v_activity_review \"\" diagram=activity element=review parent=v_activity_director_lane\npartitionMember member_review \"\" element=review owner=director_lane\ndecision approved \"Утверждена?\" owner=work\nview v_activity_approved \"\" diagram=activity element=approved parent=v_activity_director_lane\npartitionMember member_approved \"\" element=approved owner=director_lane\naction publish \"Передать ревизию\\nна публикацию\" kind=opaque owner=work\nview v_activity_publish \"\" diagram=activity element=publish parent=v_activity_manager_lane\npartitionMember member_publish \"\" element=publish owner=manager_lane\nactivityFinal final \"\" owner=work\nview v_activity_final \"\" diagram=activity element=final parent=v_activity_manager_lane\npartitionMember member_final \"\" element=final owner=manager_lane\ncontrolFlow f1 \"\" from=start owner=work to=register\nview v_activity_f1 \"\" diagram=activity element=f1 from=v_activity_start to=v_activity_register\ncontrolFlow f2 \"\" from=register owner=work to=merge_compose\nview v_activity_f2 \"\" diagram=activity element=f2 from=v_activity_register to=v_activity_merge_compose\ncontrolFlow f3 \"\" from=merge_compose owner=work to=compose\nview v_activity_f3 \"\" diagram=activity element=f3 from=v_activity_merge_compose to=v_activity_compose\ncontrolFlow f4 \"\" from=compose owner=work to=valid\nview v_activity_f4 \"\" diagram=activity element=f4 from=v_activity_compose to=v_activity_valid\ncontrolFlow f5 \"\" from=valid guard=нет owner=work to=merge_compose\nview v_activity_f5 \"\" diagram=activity element=f5 from=v_activity_valid to=v_activity_merge_compose\ncontrolFlow f6 \"\" from=valid guard=да owner=work to=fork\nview v_activity_f6 \"\" diagram=activity element=f6 from=v_activity_valid to=v_activity_fork\ncontrolFlow f8 \"\" from=fork owner=work to=calc\nview v_activity_f8 \"\" diagram=activity element=f8 from=v_activity_fork to=v_activity_calc\ncontrolFlow f9 \"\" from=fork owner=work to=images\nview v_activity_f9 \"\" diagram=activity element=f9 from=v_activity_fork to=v_activity_images\ncontrolFlow f10 \"\" from=calc owner=work to=join\nview v_activity_f10 \"\" diagram=activity element=f10 from=v_activity_calc to=v_activity_join\ncontrolFlow f11 \"\" from=images owner=work to=join\nview v_activity_f11 \"\" diagram=activity element=f11 from=v_activity_images to=v_activity_join\ncontrolFlow f12 \"\" from=join owner=work to=create\nview v_activity_f12 \"\" diagram=activity element=f12 from=v_activity_join to=v_activity_create\ncontrolFlow f13 \"\" from=create owner=work to=review\nview v_activity_f13 \"\" diagram=activity element=f13 from=v_activity_create to=v_activity_review\ncontrolFlow f14 \"\" from=review owner=work to=approved\nview v_activity_f14 \"\" diagram=activity element=f14 from=v_activity_review to=v_activity_approved\ncontrolFlow f15 \"\" from=approved guard=нет owner=work to=merge_compose\nview v_activity_f15 \"\" diagram=activity element=f15 from=v_activity_approved to=v_activity_merge_compose\ncontrolFlow f16 \"\" from=approved guard=да owner=work to=publish\nview v_activity_f16 \"\" diagram=activity element=f16 from=v_activity_approved to=v_activity_publish\ncontrolFlow f17 \"\" from=publish owner=work to=final\nview v_activity_f17 \"\" diagram=activity element=f17 from=v_activity_publish to=v_activity_final\nenumeration VersionState VersionState\nliteral VersionState_DRAFT DRAFT order=0 owner=VersionState\nliteral VersionState_CHECKED CHECKED order=1 owner=VersionState\nliteral VersionState_FROZEN FROZEN order=2 owner=VersionState\nenumeration AttemptState AttemptState\nliteral AttemptState_NEW NEW order=0 owner=AttemptState\nliteral AttemptState_ACCEPTED ACCEPTED order=1 owner=AttemptState\nliteral AttemptState_PUBLISHED PUBLISHED order=2 owner=AttemptState\nliteral AttemptState_REJECTED REJECTED order=3 owner=AttemptState\nliteral AttemptState_TEMP_ERROR TEMP_ERROR order=4 owner=AttemptState\nliteral AttemptState_UNKNOWN UNKNOWN order=5 owner=AttemptState\n",
+  "draft": "uml ppois4 \"Модель проектирования ИС карточек ООО «Юкомс»\"\ndatatype UUID UUID\ndatatype String String\ndatatype Integer Integer\ndatatype Decimal Decimal\ndatatype Boolean Boolean\ndatatype DateTime DateTime\ndatatype Void Void\ndatatype CheckResult CheckResult\ndatatype SlotList SlotList\nenumeration RevisionState RevisionState\nliteral state_DRAFT DRAFT order=0 owner=RevisionState\nliteral state_READY READY order=1 owner=RevisionState\nliteral state_STALE STALE order=2 owner=RevisionState\nclass FormRange FormRange description=\"Форма состава\" role=boundary\nattribute FormRange_a0 draft classifier=String order=0 owner=FormRange visibility=private\noperation FormRange_op0 submit order=0 owner=FormRange visibility=public\nparameter FormRange_op0_p0 positions classifier=String direction=in order=0 owner=FormRange_op0\nparameter FormRange_op0_return \"\" classifier=CheckResult direction=return order=99 owner=FormRange_op0\noperation FormRange_op1 showResult order=1 owner=FormRange visibility=public\nparameter FormRange_op1_p0 result classifier=CheckResult direction=in order=0 owner=FormRange_op1\nparameter FormRange_op1_return \"\" classifier=Void direction=return order=99 owner=FormRange_op1\nclass ControlRange ControlRange description=\"Управление составом\" role=control\nattribute ControlRange_a0 expectedVersion classifier=Integer order=0 owner=ControlRange visibility=private\noperation ControlRange_op0 check order=0 owner=ControlRange visibility=public\nparameter ControlRange_op0_p0 version classifier=Version direction=in order=0 owner=ControlRange_op0\nparameter ControlRange_op0_return \"\" classifier=CheckResult direction=return order=99 owner=ControlRange_op0\noperation ControlRange_op1 save order=1 owner=ControlRange visibility=public\nparameter ControlRange_op1_p0 version classifier=Version direction=in order=0 owner=ControlRange_op1\nparameter ControlRange_op1_return \"\" classifier=CheckResult direction=return order=99 owner=ControlRange_op1\nclass Version Version description=\"Версия состава\" role=entity\nattribute Version_a0 configurationId classifier=UUID order=0 owner=Version visibility=private\nattribute Version_a1 number classifier=Integer order=1 owner=Version visibility=private\nattribute Version_a2 createdAt classifier=DateTime order=2 owner=Version visibility=private\nattribute Version_a3 state classifier=VersionState order=3 owner=Version visibility=private\noperation Version_op0 getSlots order=0 owner=Version visibility=public\nparameter Version_op0_return \"\" classifier=SlotList direction=return order=99 owner=Version_op0\noperation Version_op1 save order=1 owner=Version visibility=public\nparameter Version_op1_return \"\" classifier=Integer direction=return order=99 owner=Version_op1\nclass Slot Slot description=\"Позиция состава\" role=entity\nattribute Slot_a0 lineNo classifier=Integer order=0 owner=Slot visibility=private\nattribute Slot_a1 componentCode classifier=String derived=true lower=0 order=1 owner=Slot upper=1 visibility=private\nattribute Slot_a2 quantity classifier=Integer order=2 owner=Slot visibility=private\nattribute Slot_a3 unitPrice classifier=Decimal derived=true lower=0 order=3 owner=Slot upper=1 visibility=private\nattribute Slot_a4 massKg classifier=Decimal derived=true lower=0 order=4 owner=Slot upper=1 visibility=private\noperation Slot_op0 cost order=0 owner=Slot visibility=public\nparameter Slot_op0_return \"\" classifier=Decimal direction=return order=99 owner=Slot_op0\noperation Slot_op1 mass order=1 owner=Slot visibility=public\nparameter Slot_op1_return \"\" classifier=Decimal direction=return order=99 owner=Slot_op1\nclass FormCard FormCard description=\"Форма карточки\" role=boundary\nattribute FormCard_a0 cardId classifier=UUID order=0 owner=FormCard visibility=private\noperation FormCard_op0 submit order=0 owner=FormCard visibility=public\nparameter FormCard_op0_p0 title classifier=String direction=in order=0 owner=FormCard_op0\nparameter FormCard_op0_p1 description classifier=String direction=in order=1 owner=FormCard_op0\nparameter FormCard_op0_return \"\" classifier=Revision direction=return order=99 owner=FormCard_op0\noperation FormCard_op1 showResult order=1 owner=FormCard visibility=public\nparameter FormCard_op1_p0 result classifier=CheckResult direction=in order=0 owner=FormCard_op1\nparameter FormCard_op1_return \"\" classifier=Void direction=return order=99 owner=FormCard_op1\nclass ControlCard ControlCard description=\"Подготовка карточки\" role=control\nattribute ControlCard_a0 markupRate classifier=Decimal order=0 owner=ControlCard visibility=private\nattribute ControlCard_a1 commissionRate classifier=Decimal order=1 owner=ControlCard visibility=private\noperation ControlCard_op0 calculatePrice order=0 owner=ControlCard visibility=public\nparameter ControlCard_op0_p0 version classifier=Version direction=in order=0 owner=ControlCard_op0\nparameter ControlCard_op0_return \"\" classifier=Decimal direction=return order=99 owner=ControlCard_op0\noperation ControlCard_op1 calculateMass order=1 owner=ControlCard visibility=public\nparameter ControlCard_op1_p0 version classifier=Version direction=in order=0 owner=ControlCard_op1\nparameter ControlCard_op1_return \"\" classifier=Decimal direction=return order=99 owner=ControlCard_op1\noperation ControlCard_op2 create order=2 owner=ControlCard visibility=public\nparameter ControlCard_op2_p0 card classifier=Card direction=in order=0 owner=ControlCard_op2\nparameter ControlCard_op2_p1 version classifier=Version direction=in order=1 owner=ControlCard_op2\nparameter ControlCard_op2_return \"\" classifier=Revision direction=return order=99 owner=ControlCard_op2\nclass Card Card description=Карточка role=entity\nattribute Card_a0 id classifier=UUID order=0 owner=Card visibility=private\nattribute Card_a1 sellerCode classifier=String order=1 owner=Card visibility=private\nattribute Card_a2 name classifier=String order=2 owner=Card visibility=private\noperation Card_op0 newRevision order=0 owner=Card visibility=public\nparameter Card_op0_p0 version classifier=Version direction=in order=0 owner=Card_op0\nparameter Card_op0_return \"\" classifier=Revision direction=return order=99 owner=Card_op0\nclass Revision Revision description=\"Ревизия карточки\" role=entity\nattribute Revision_a0 number classifier=Integer order=0 owner=Revision visibility=private\nattribute Revision_a1 title classifier=String order=1 owner=Revision visibility=private\nattribute Revision_a2 description classifier=String order=2 owner=Revision visibility=private\nattribute Revision_a3 priceRub classifier=Decimal derived=true order=3 owner=Revision visibility=private\nattribute Revision_a4 massKg classifier=Decimal derived=true order=4 owner=Revision visibility=private\nattribute Revision_a5 state classifier=RevisionState order=5 owner=Revision visibility=private\noperation Revision_op0 approve order=0 owner=Revision visibility=public\nparameter Revision_op0_return \"\" classifier=Boolean direction=return order=99 owner=Revision_op0\noperation Revision_op1 markStale order=1 owner=Revision visibility=public\nparameter Revision_op1_return \"\" classifier=Void direction=return order=99 owner=Revision_op1\nclass FormApproval FormApproval description=\"Форма согласования\" role=boundary\nattribute FormApproval_a0 revisionNo classifier=Integer order=0 owner=FormApproval visibility=private\noperation FormApproval_op0 requestCheck order=0 owner=FormApproval visibility=public\nparameter FormApproval_op0_p0 revision classifier=Revision direction=in order=0 owner=FormApproval_op0\nparameter FormApproval_op0_return \"\" classifier=CheckResult direction=return order=99 owner=FormApproval_op0\noperation FormApproval_op1 showResult order=1 owner=FormApproval visibility=public\nparameter FormApproval_op1_p0 result classifier=CheckResult direction=in order=0 owner=FormApproval_op1\nparameter FormApproval_op1_return \"\" classifier=Void direction=return order=99 owner=FormApproval_op1\nclass ControlApproval ControlApproval description=\"Проверка готовности\" role=control\nattribute ControlApproval_a0 requiredImageCount classifier=Integer order=0 owner=ControlApproval visibility=private\noperation ControlApproval_op0 check order=0 owner=ControlApproval visibility=public\nparameter ControlApproval_op0_p0 revision classifier=Revision direction=in order=0 owner=ControlApproval_op0\nparameter ControlApproval_op0_return \"\" classifier=CheckResult direction=return order=99 owner=ControlApproval_op0\noperation ControlApproval_op1 approve order=1 owner=ControlApproval visibility=public\nparameter ControlApproval_op1_p0 revision classifier=Revision direction=in order=0 owner=ControlApproval_op1\nparameter ControlApproval_op1_return \"\" classifier=CheckResult direction=return order=99 owner=ControlApproval_op1\nclass Image Image description=Изображение role=entity\nattribute Image_a0 id classifier=UUID order=0 owner=Image visibility=private\nattribute Image_a1 uri classifier=String order=1 owner=Image visibility=private\nattribute Image_a2 widthPx classifier=Integer order=2 owner=Image visibility=private\nattribute Image_a3 heightPx classifier=Integer order=3 owner=Image visibility=private\noperation Image_op0 validate order=0 owner=Image visibility=public\nparameter Image_op0_return \"\" classifier=CheckResult direction=return order=99 owner=Image_op0\nclass Attempt Attempt description=\"Попытка публикации\" role=entity\nattribute Attempt_a0 number classifier=Integer order=0 owner=Attempt visibility=private\nattribute Attempt_a1 externalTaskId classifier=String lower=0 order=1 owner=Attempt upper=1 visibility=private\nattribute Attempt_a2 state classifier=AttemptState order=2 owner=Attempt visibility=private\nattribute Attempt_a3 createdAt classifier=DateTime order=3 owner=Attempt visibility=private\noperation Attempt_op0 recordResult order=0 owner=Attempt visibility=public\nparameter Attempt_op0_p0 state classifier=AttemptState direction=in order=0 owner=Attempt_op0\nparameter Attempt_op0_return \"\" classifier=Void direction=return order=99 owner=Attempt_op0\ndiagram classes \"Диаграмма классов\" type=class\nview v_classes_FormRange \"\" compartments=name diagram=classes element=FormRange\nview v_classes_FormApproval \"\" compartments=name diagram=classes element=FormApproval\nview v_classes_FormCard \"\" compartments=name diagram=classes element=FormCard\nview v_classes_ControlRange \"\" diagram=classes element=ControlRange\nview v_classes_ControlApproval \"\" diagram=classes element=ControlApproval\nview v_classes_ControlCard \"\" diagram=classes element=ControlCard\nview v_classes_Version \"\" diagram=classes element=Version\nview v_classes_Revision \"\" diagram=classes element=Revision\nview v_classes_Card \"\" diagram=classes element=Card\nview v_classes_Slot \"\" diagram=classes element=Slot\nview v_classes_Image \"\" diagram=classes element=Image\nview v_classes_Attempt \"\" diagram=classes element=Attempt\ndependency r_FormRange_ControlRange \"\" from=FormRange to=ControlRange\nview v_classes_r_FormRange_ControlRange \"\" diagram=classes element=r_FormRange_ControlRange from=v_classes_FormRange to=v_classes_ControlRange\ndependency r_ControlRange_Version \"\" from=ControlRange to=Version\nview v_classes_r_ControlRange_Version \"\" diagram=classes element=r_ControlRange_Version from=v_classes_ControlRange to=v_classes_Version\nassociation r_Version_Slot \"\"\nend r_Version_Slot_0 \"\" classifier=Version lower=1 order=0 owner=r_Version_Slot upper=1\nend r_Version_Slot_1 \"\" aggregation=composite classifier=Slot lower=0 order=1 owner=r_Version_Slot upper=\"*\"\nview v_classes_r_Version_Slot \"\" diagram=classes element=r_Version_Slot from=v_classes_Version to=v_classes_Slot\ndependency r_FormCard_ControlCard \"\" from=FormCard to=ControlCard\nview v_classes_r_FormCard_ControlCard \"\" diagram=classes element=r_FormCard_ControlCard from=v_classes_FormCard to=v_classes_ControlCard\ndependency r_ControlCard_Card \"\" from=ControlCard to=Card\nview v_classes_r_ControlCard_Card \"\" diagram=classes element=r_ControlCard_Card from=v_classes_ControlCard to=v_classes_Card\ndependency r_ControlCard_Revision \"\" from=ControlCard to=Revision\nview v_classes_r_ControlCard_Revision \"\" diagram=classes element=r_ControlCard_Revision from=v_classes_ControlCard to=v_classes_Revision\nassociation r_Card_Revision \"\"\nend r_Card_Revision_0 \"\" classifier=Card lower=1 order=0 owner=r_Card_Revision upper=1\nend r_Card_Revision_1 \"\" aggregation=composite classifier=Revision lower=0 order=1 owner=r_Card_Revision upper=\"*\"\nview v_classes_r_Card_Revision \"\" diagram=classes element=r_Card_Revision from=v_classes_Card to=v_classes_Revision\nassociation r_Revision_Version \"\"\nend r_Revision_Version_0 \"\" classifier=Revision lower=0 order=1 owner=r_Revision_Version upper=\"*\"\nend r_Revision_Version_1 \"\" classifier=Version lower=1 order=0 owner=r_Revision_Version upper=1\nview v_classes_r_Revision_Version \"\" diagram=classes element=r_Revision_Version from=v_classes_Version to=v_classes_Revision\ndependency r_FormApproval_ControlApproval \"\" from=FormApproval to=ControlApproval\nview v_classes_r_FormApproval_ControlApproval \"\" diagram=classes element=r_FormApproval_ControlApproval from=v_classes_FormApproval to=v_classes_ControlApproval\ndependency r_ControlApproval_Revision \"\" from=ControlApproval to=Revision\nview v_classes_r_ControlApproval_Revision \"\" diagram=classes element=r_ControlApproval_Revision from=v_classes_ControlApproval to=v_classes_Revision\nassociation r_Revision_Image \"\"\nend r_Revision_Image_0 \"\" classifier=Revision lower=0 order=0 owner=r_Revision_Image upper=\"*\"\nend r_Revision_Image_1 \"\" classifier=Image lower=0 order=1 owner=r_Revision_Image upper=\"*\"\nview v_classes_r_Revision_Image \"\" diagram=classes element=r_Revision_Image from=v_classes_Revision to=v_classes_Image\nassociation r_Revision_Attempt \"\"\nend r_Revision_Attempt_0 \"\" classifier=Revision lower=1 order=0 owner=r_Revision_Attempt upper=1\nend r_Revision_Attempt_1 \"\" aggregation=composite classifier=Attempt lower=0 order=1 owner=r_Revision_Attempt upper=\"*\"\nview v_classes_r_Revision_Attempt \"\" diagram=classes element=r_Revision_Attempt from=v_classes_Revision to=v_classes_Attempt\nactivity work \"Подготовка и публикация карточки\"\ndiagram activity Деятельность activity=work type=activity\nactor manager Менеджер\npartition manager_lane МЕНЕДЖЕР owner=work\nview v_activity_manager_lane \"\" diagram=activity element=manager_lane\nactor developer Разработчик\npartition developer_lane РАЗРАБОТЧИК owner=work\nview v_activity_developer_lane \"\" diagram=activity element=developer_lane\nactor designer Дизайнер\npartition designer_lane ДИЗАЙНЕР owner=work\nview v_activity_designer_lane \"\" diagram=activity element=designer_lane\nactor director \"Генеральный директор\"\npartition director_lane \"ГЕНЕРАЛЬНЫЙ ДИРЕКТОР\" owner=work\nview v_activity_director_lane \"\" diagram=activity element=director_lane\ninitial start \"\" owner=work\nview v_activity_start \"\" diagram=activity element=start parent=v_activity_manager_lane\npartitionMember member_start \"\" element=start owner=manager_lane\naction register \"Создать черновик\\nкарточки\" kind=opaque owner=work\nview v_activity_register \"\" diagram=activity element=register parent=v_activity_manager_lane\npartitionMember member_register \"\" element=register owner=manager_lane\nmerge merge_compose \"\" owner=work\nview v_activity_merge_compose \"\" diagram=activity element=merge_compose parent=v_activity_developer_lane\npartitionMember member_merge_compose \"\" element=merge_compose owner=developer_lane\naction compose \"Подготовить и\\nпроверить состав\" kind=opaque owner=work\nview v_activity_compose \"\" diagram=activity element=compose parent=v_activity_developer_lane\npartitionMember member_compose \"\" element=compose owner=developer_lane\ndecision valid \"Состав\\nкорректен?\" owner=work\nview v_activity_valid \"\" diagram=activity element=valid parent=v_activity_developer_lane\npartitionMember member_valid \"\" element=valid owner=developer_lane\nfork fork \"\" owner=work\nview v_activity_fork \"\" diagram=activity element=fork parent=v_activity_manager_lane\npartitionMember member_fork \"\" element=fork owner=manager_lane\naction calc \"Рассчитать\\nцену и массу\" kind=opaque owner=work\nview v_activity_calc \"\" diagram=activity element=calc parent=v_activity_manager_lane\npartitionMember member_calc \"\" element=calc owner=manager_lane\naction images \"Подготовить\\nизображения\" kind=opaque owner=work\nview v_activity_images \"\" diagram=activity element=images parent=v_activity_designer_lane\npartitionMember member_images \"\" element=images owner=designer_lane\njoin join \"\" joinSpec=and owner=work\nview v_activity_join \"\" diagram=activity element=join parent=v_activity_manager_lane\npartitionMember member_join \"\" element=join owner=manager_lane\naction create \"Сохранить\\nревизию\" kind=opaque owner=work\nview v_activity_create \"\" diagram=activity element=create parent=v_activity_manager_lane\npartitionMember member_create \"\" element=create owner=manager_lane\naction review \"Согласовать\\nревизию\" kind=opaque owner=work\nview v_activity_review \"\" diagram=activity element=review parent=v_activity_director_lane\npartitionMember member_review \"\" element=review owner=director_lane\ndecision approved \"Утверждена?\" owner=work\nview v_activity_approved \"\" diagram=activity element=approved parent=v_activity_director_lane\npartitionMember member_approved \"\" element=approved owner=director_lane\naction publish \"Передать ревизию\\nна публикацию\" kind=opaque owner=work\nview v_activity_publish \"\" diagram=activity element=publish parent=v_activity_manager_lane\npartitionMember member_publish \"\" element=publish owner=manager_lane\nactivityFinal final \"\" owner=work\nview v_activity_final \"\" diagram=activity element=final parent=v_activity_manager_lane\npartitionMember member_final \"\" element=final owner=manager_lane\ncontrolFlow f1 \"\" from=start owner=work to=register\nview v_activity_f1 \"\" diagram=activity element=f1 from=v_activity_start to=v_activity_register\ncontrolFlow f2 \"\" from=register owner=work to=merge_compose\nview v_activity_f2 \"\" diagram=activity element=f2 from=v_activity_register to=v_activity_merge_compose\ncontrolFlow f3 \"\" from=merge_compose owner=work to=compose\nview v_activity_f3 \"\" diagram=activity element=f3 from=v_activity_merge_compose to=v_activity_compose\ncontrolFlow f4 \"\" from=compose owner=work to=valid\nview v_activity_f4 \"\" diagram=activity element=f4 from=v_activity_compose to=v_activity_valid\ncontrolFlow f5 \"\" from=valid guard=нет owner=work to=merge_compose\nview v_activity_f5 \"\" diagram=activity element=f5 from=v_activity_valid to=v_activity_merge_compose\ncontrolFlow f6 \"\" from=valid guard=да owner=work to=fork\nview v_activity_f6 \"\" diagram=activity element=f6 from=v_activity_valid to=v_activity_fork\ncontrolFlow f8 \"\" from=fork owner=work to=calc\nview v_activity_f8 \"\" diagram=activity element=f8 from=v_activity_fork to=v_activity_calc\ncontrolFlow f9 \"\" from=fork owner=work to=images\nview v_activity_f9 \"\" diagram=activity element=f9 from=v_activity_fork to=v_activity_images\ncontrolFlow f10 \"\" from=calc owner=work to=join\nview v_activity_f10 \"\" diagram=activity element=f10 from=v_activity_calc to=v_activity_join\ncontrolFlow f11 \"\" from=images owner=work to=join\nview v_activity_f11 \"\" diagram=activity element=f11 from=v_activity_images to=v_activity_join\ncontrolFlow f12 \"\" from=join owner=work to=create\nview v_activity_f12 \"\" diagram=activity element=f12 from=v_activity_join to=v_activity_create\ncontrolFlow f13 \"\" from=create owner=work to=review\nview v_activity_f13 \"\" diagram=activity element=f13 from=v_activity_create to=v_activity_review\ncontrolFlow f14 \"\" from=review owner=work to=approved\nview v_activity_f14 \"\" diagram=activity element=f14 from=v_activity_review to=v_activity_approved\ncontrolFlow f15 \"\" from=approved guard=нет owner=work to=merge_compose\nview v_activity_f15 \"\" diagram=activity element=f15 from=v_activity_approved to=v_activity_merge_compose\ncontrolFlow f16 \"\" from=approved guard=да owner=work to=publish\nview v_activity_f16 \"\" diagram=activity element=f16 from=v_activity_approved to=v_activity_publish\ncontrolFlow f17 \"\" from=publish owner=work to=final\nview v_activity_f17 \"\" diagram=activity element=f17 from=v_activity_publish to=v_activity_final\nenumeration VersionState VersionState\nliteral VersionState_DRAFT DRAFT order=0 owner=VersionState\nliteral VersionState_CHECKED CHECKED order=1 owner=VersionState\nliteral VersionState_FROZEN FROZEN order=2 owner=VersionState\nenumeration AttemptState AttemptState\nliteral AttemptState_NEW NEW order=0 owner=AttemptState\nliteral AttemptState_ACCEPTED ACCEPTED order=1 owner=AttemptState\nliteral AttemptState_PUBLISHED PUBLISHED order=2 owner=AttemptState\nliteral AttemptState_REJECTED REJECTED order=3 owner=AttemptState\nliteral AttemptState_TEMP_ERROR TEMP_ERROR order=4 owner=AttemptState\nliteral AttemptState_UNKNOWN UNKNOWN order=5 owner=AttemptState\n",
+  "layout": {
+    "nodes": {
+      "v_classes_FormRange": {
+        "x": 0,
+        "y": 0,
+        "width": 350,
+        "height": 60
+      },
+      "v_classes_FormApproval": {
+        "x": 602,
+        "y": 0,
+        "width": 350,
+        "height": 60
+      },
+      "v_classes_FormCard": {
+        "x": 1204,
+        "y": 0,
+        "width": 390,
+        "height": 60
+      },
+      "v_classes_ControlRange": {
+        "x": 0,
+        "y": 90,
+        "width": 350,
+        "height": 150
+      },
+      "v_classes_ControlApproval": {
+        "x": 602,
+        "y": 90,
+        "width": 350,
+        "height": 150
+      },
+      "v_classes_ControlCard": {
+        "x": 1204,
+        "y": 90,
+        "width": 390,
+        "height": 180
+      },
+      "v_classes_Version": {
+        "x": 0,
+        "y": 310,
+        "width": 350,
+        "height": 225
+      },
+      "v_classes_Revision": {
+        "x": 602,
+        "y": 310,
+        "width": 350,
+        "height": 225
+      },
+      "v_classes_Card": {
+        "x": 1204,
+        "y": 310,
+        "width": 390,
+        "height": 225
+      },
+      "v_classes_Slot": {
+        "x": 0,
+        "y": 655,
+        "width": 350,
+        "height": 205
+      },
+      "v_classes_Image": {
+        "x": 602,
+        "y": 655,
+        "width": 350,
+        "height": 170
+      },
+      "v_classes_Attempt": {
+        "x": 1204,
+        "y": 655,
+        "width": 390,
+        "height": 170
+      },
+      "v_classes_r_FormRange_ControlRange": {
+        "x": 112,
+        "y": 620,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_ControlRange_Version": {
+        "x": 461.99999999999994,
+        "y": 620,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_Version_Slot": {
+        "x": 812,
+        "y": 620,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_FormCard_ControlCard": {
+        "x": 1162,
+        "y": 620,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_ControlCard_Card": {
+        "x": 112,
+        "y": 800,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_ControlCard_Revision": {
+        "x": 461.99999999999994,
+        "y": 800,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_Card_Revision": {
+        "x": 812,
+        "y": 800,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_Revision_Version": {
+        "x": 1162,
+        "y": 800,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_FormApproval_ControlApproval": {
+        "x": 112,
+        "y": 980,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_ControlApproval_Revision": {
+        "x": 461.99999999999994,
+        "y": 980,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_Revision_Image": {
+        "x": 812,
+        "y": 980,
+        "width": 220,
+        "height": 140
+      },
+      "v_classes_r_Revision_Attempt": {
+        "x": 1162,
+        "y": 980,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_manager_lane": {
+        "x": 0,
+        "y": 0,
+        "width": 220,
+        "height": 1140,
+        "orientation": "vertical"
+      },
+      "v_activity_developer_lane": {
+        "x": 220,
+        "y": 0,
+        "width": 220,
+        "height": 1140,
+        "orientation": "vertical"
+      },
+      "v_activity_designer_lane": {
+        "x": 440,
+        "y": 0,
+        "width": 220,
+        "height": 1140,
+        "orientation": "vertical"
+      },
+      "v_activity_director_lane": {
+        "x": 660,
+        "y": 0,
+        "width": 220,
+        "height": 1140,
+        "orientation": "vertical"
+      },
+      "v_activity_start": {
+        "x": 95,
+        "y": 70,
+        "width": 30,
+        "height": 30
+      },
+      "v_activity_register": {
+        "x": 30,
+        "y": 140,
+        "width": 160,
+        "height": 106
+      },
+      "v_activity_merge_compose": {
+        "x": 315,
+        "y": 90,
+        "width": 30,
+        "height": 30
+      },
+      "v_activity_compose": {
+        "x": 250,
+        "y": 180,
+        "width": 160,
+        "height": 88
+      },
+      "v_activity_valid": {
+        "x": 270,
+        "y": 310,
+        "width": 120,
+        "height": 70
+      },
+      "v_activity_fork": {
+        "x": 55,
+        "y": 485,
+        "width": 110,
+        "height": 12
+      },
+      "v_activity_calc": {
+        "x": 30,
+        "y": 560,
+        "width": 160,
+        "height": 88
+      },
+      "v_activity_images": {
+        "x": 470,
+        "y": 560,
+        "width": 160,
+        "height": 88
+      },
+      "v_activity_join": {
+        "x": 55,
+        "y": 710,
+        "width": 110,
+        "height": 12
+      },
+      "v_activity_create": {
+        "x": 30,
+        "y": 790,
+        "width": 160,
+        "height": 88
+      },
+      "v_activity_review": {
+        "x": 690,
+        "y": 790,
+        "width": 160,
+        "height": 88
+      },
+      "v_activity_approved": {
+        "x": 715,
+        "y": 930,
+        "width": 110,
+        "height": 70
+      },
+      "v_activity_publish": {
+        "x": 30,
+        "y": 930,
+        "width": 160,
+        "height": 106
+      },
+      "v_activity_final": {
+        "x": 95,
+        "y": 1080,
+        "width": 30,
+        "height": 30
+      },
+      "v_activity_f1": {
+        "x": 1162,
+        "y": 800,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f2": {
+        "x": 112,
+        "y": 980,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f3": {
+        "x": 461.99999999999994,
+        "y": 980,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f4": {
+        "x": 812,
+        "y": 980,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f5": {
+        "x": 1162,
+        "y": 980,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f6": {
+        "x": 112,
+        "y": 1160,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f8": {
+        "x": 812,
+        "y": 1160,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f9": {
+        "x": 1162,
+        "y": 1160,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f10": {
+        "x": 112,
+        "y": 1340,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f11": {
+        "x": 461.99999999999994,
+        "y": 1340,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f12": {
+        "x": 812,
+        "y": 1340,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f13": {
+        "x": 1162,
+        "y": 1340,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f14": {
+        "x": 112,
+        "y": 1520,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f15": {
+        "x": 461.99999999999994,
+        "y": 1520,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f16": {
+        "x": 812,
+        "y": 1520,
+        "width": 220,
+        "height": 140
+      },
+      "v_activity_f17": {
+        "x": 1162,
+        "y": 1520,
+        "width": 220,
+        "height": 140
+      }
+    },
+    "edges": {
+      "v_classes_r_ControlCard_Revision": {
+        "bends": [
+          {
+            "x": 1302,
+            "y": 285
+          },
+          {
+            "x": 993.9999999999999,
+            "y": 285
+          }
+        ]
+      },
+      "v_classes_r_Revision_Attempt": {
+        "bends": [
+          {
+            "x": 1007.9999999999999,
+            "y": 560
+          },
+          {
+            "x": 1477,
+            "y": 560
+          }
+        ]
+      },
+      "v_activity_f1": {
+        "bends": []
+      },
+      "v_activity_f2": {
+        "bends": [
+          {
+            "x": 225,
+            "y": 193
+          },
+          {
+            "x": 225,
+            "y": 105
+          },
+          {
+            "x": 285,
+            "y": 105
+          }
+        ]
+      },
+      "v_activity_f3": {
+        "bends": []
+      },
+      "v_activity_f4": {
+        "bends": []
+      },
+      "v_activity_f5": {
+        "label": {
+          "x": 480,
+          "y": 245
+        },
+        "bends": [
+          {
+            "x": 420,
+            "y": 345
+          },
+          {
+            "x": 420,
+            "y": 105
+          },
+          {
+            "x": 375,
+            "y": 105
+          }
+        ]
+      },
+      "v_activity_f6": {
+        "label": {
+          "x": 270,
+          "y": 390
+        },
+        "bends": [
+          {
+            "x": 330,
+            "y": 400
+          },
+          {
+            "x": 110,
+            "y": 400
+          }
+        ]
+      },
+      "v_activity_f8": {
+        "bends": []
+      },
+      "v_activity_f9": {
+        "bends": [
+          {
+            "x": 140,
+            "y": 530
+          },
+          {
+            "x": 550,
+            "y": 530
+          }
+        ]
+      },
+      "v_activity_f10": {
+        "bends": []
+      },
+      "v_activity_f11": {
+        "bends": [
+          {
+            "x": 550,
+            "y": 680
+          },
+          {
+            "x": 140,
+            "y": 680
+          },
+          {
+            "x": 140,
+            "y": 695
+          }
+        ]
+      },
+      "v_activity_f12": {
+        "bends": []
+      },
+      "v_activity_f13": {
+        "bends": []
+      },
+      "v_activity_f14": {
+        "bends": []
+      },
+      "v_activity_f15": {
+        "label": {
+          "x": 853,
+          "y": 950
+        },
+        "bends": [
+          {
+            "x": 930,
+            "y": 965
+          },
+          {
+            "x": 930,
+            "y": 70
+          },
+          {
+            "x": 330,
+            "y": 70
+          }
+        ]
+      },
+      "v_activity_f16": {
+        "label": {
+          "x": 500,
+          "y": 950
+        },
+        "bends": [
+          {
+            "x": 450,
+            "y": 965
+          }
+        ]
+      },
+      "v_activity_f17": {
+        "bends": []
+      }
+    }
+  }
+}
