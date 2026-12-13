@@ -213,12 +213,22 @@ def speech(baseline,output,kind):
     for p in d.paragraphs:
         if p.text=='ОТЧЕТ ПО ПРАКТИЧЕСКИМ РАБОТАМ':set_text(p,'ДОКЛАД')
         elif p.text.startswith('Тема «'):set_text(p,'Тема «'+spec['title']+'»')
-        elif p.text.startswith('Отчет представлен'):set_text(p,'Доклад подготовлен 7 декабря 2026 г.')
+        elif p.text.startswith('Отчет представлен'):set_text(p,'Доклад подготовлен '+CONTENT.get('short_speech_updated_label','7 декабря 2026')+' г.')
     h=head(d,'Текст доклада',major=True)
-    paragraph(d,f'{spec["subtitle"]}. Продолжительность выступления: {spec["duration"]}.')
+    duration=spec.get('short_duration',spec['duration'])
+    intro=f'{spec["subtitle"]}. Продолжительность выступления: {duration}.'
+    if 'short_duration' in spec:
+        intro+=' Ориентир — около 125 слов в минуту с короткими паузами. Зачитываются только тексты под заголовками слайдов; заголовки, отметки времени, источники и ответы на вопросы в пять минут не входят.'
+    paragraph(d,intro)
+    elapsed=0
     for n,s in enumerate(spec['slides'],1):
-        head(d,f'Слайд {n}. '+s['title'].replace('\n',' '))
-        paragraph(d,s['speech'])
+        title=f'Слайд {n}. '+s['title'].replace('\n',' ')
+        if 'short_speech_seconds' in s:
+            end=elapsed+s['short_speech_seconds']
+            title=f'Слайд {n} ({elapsed//60}:{elapsed%60:02d}–{end//60}:{end%60:02d}). '+s['title'].replace('\n',' ')
+            elapsed=end
+        head(d,title)
+        paragraph(d,s.get('short_speech',s['speech']))
         # A compact source citation is kept with the spoken passage.
         if kind=='thematic' and n in [2,3,4,6,7,8,10]:
             used=', '.join(dict.fromkeys({'ibm':'IBM','atlassian':'Atlassian','incident':'Atlassian','change':'Atlassian','sber':'СберФакторинг','cern':'CERN','portal':'CERN','report':'отчёт ИМ'}[x] for x in s['sources']))
@@ -239,9 +249,10 @@ def speech(baseline,output,kind):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--baseline',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
+    p.add_argument('--speeches-only',action='store_true',help='Rebuild only the two speeches without changing the unified report')
     args=p.parse_args();args.output.mkdir(parents=True,exist_ok=True)
-    finish_report(args.baseline,args.output)
+    if not args.speeches_only:finish_report(args.baseline,args.output)
     for kind in ['thematic','project']:speech(args.baseline,args.output,kind)
-    print('Built report 1–16 and two speech documents in',args.output)
+    print('Built two speeches'+('' if args.speeches_only else ' and report 1–16')+' in',args.output)
 
 if __name__=='__main__':main()
